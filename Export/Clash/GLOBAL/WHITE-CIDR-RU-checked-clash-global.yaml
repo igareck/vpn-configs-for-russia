@@ -2,8 +2,8 @@
 # Igareck Mihomo Subscription
 # Источник/Source: WHITE-CIDR-RU-checked.txt
 # 🏳️ БЕЛЫЕ СПИСКИ 🏳️ WHITE LISTS | CIDR | Только VK, Yandex, CDNvideo, Beeline
-# Количество/Quantity: 31
-# Date/Time: 2026-12-04 / 13:22 (Moscow)
+# Количество/Quantity: 32
+# Date/Time: 2026-12-04 / 15:16 (Moscow)
 #
 # Режим / Mode:
 # - Автоматический Выбор лучшего прокси / Igareck Auto Select;
@@ -151,7 +151,7 @@ sniffer:
       ports: [443, 8443]
 
 proxies:
-- name: Igareck Node 001 | 🇧🇬 Bulgaria [*CIDR] CDN
+- name: Igareck Node 001 | .𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR] CDN
   type: vless
   server: "\x34\x36\x2e\x32\x34\x33\x2e\x32\x33\x34\x2e\x32\x34\x38"
   port: 8443
@@ -159,25 +159,26 @@ proxies:
   udp: true
   tls: true
   servername: "\x6d\x69\x73\x74\x79\x70\x65\x6c\x69\x63\x61\x6e\x2e\x63\x6f\x6d"
-  client-fingerprint: firefox
+  alpn:
+  - http/1.1
+  client-fingerprint: ios
   network: ws
   ws-opts:
     path: /api/v2/events
-- name: Igareck Node 002 | 🇳🇱 The Netherlands | 🌐 [*CIDR] VK
+- name: Igareck Node 002 | 🇧🇬 Bulgaria [*CIDR] CDN
   type: vless
-  server: "\x32\x31\x32\x2e\x32\x33\x33\x2e\x38\x39\x2e\x31\x30\x35"
-  port: 443
-  uuid: "\x61\x64\x36\x64\x30\x64\x33\x32\x2d\x30\x34\x64\x63\x2d\x34\x62\x38\x34\x2d\x38\x31\x37\x37\x2d\x36\x30\x62\x62\x35\x36\x64\x66\x32\x66\x62\x62"
+  server: "\x33\x37\x2e\x31\x38\x2e\x31\x35\x2e\x31\x32\x37"
+  port: 444
+  uuid: "\x37\x64\x64\x36\x39\x30\x34\x37\x2d\x30\x34\x37\x65\x2d\x34\x32\x32\x65\x2d\x61\x32\x62\x61\x2d\x65\x64\x37\x37\x33\x63\x33\x34\x66\x64\x31\x61"
   udp: true
   tls: true
-  servername: "\x61\x64\x36\x64\x30\x64\x33\x32\x2e\x66\x65\x72\x72\x69\x6e\x2e\x75\x6b"
-  alpn:
-  - h2
+  servername: "\x70\x61\x73\x73\x70\x6f\x72\x74\x2e\x79\x61\x6e\x64\x65\x78\x2e\x72\x75"
   client-fingerprint: firefox
-  network: xhttp
-  xhttp-opts:
-    path: /
-    mode: auto
+  reality-opts:
+    public-key: VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA
+  network: grpc
+  grpc-opts:
+    grpc-service-name: grpc
 - name: Igareck Node 003 | 🇳🇱 The Netherlands | 🌐 [*CIDR] VK
   type: vless
   server: "\x32\x31\x32\x2e\x32\x33\x33\x2e\x38\x39\x2e\x31\x30\x35"
@@ -188,7 +189,7 @@ proxies:
   servername: "\x61\x64\x36\x64\x30\x64\x33\x32\x2e\x66\x65\x72\x72\x69\x6e\x2e\x75\x6b"
   alpn:
   - h2
-  client-fingerprint: ios
+  client-fingerprint: firefox
   network: xhttp
   xhttp-opts:
     path: /
@@ -203,7 +204,7 @@ proxies:
   servername: "\x61\x64\x36\x64\x30\x64\x33\x32\x2e\x66\x65\x72\x72\x69\x6e\x2e\x75\x6b"
   alpn:
   - h2
-  client-fingerprint: random
+  client-fingerprint: ios
   network: xhttp
   xhttp-opts:
     path: /
@@ -218,7 +219,7 @@ proxies:
   servername: "\x61\x64\x36\x64\x30\x64\x33\x32\x2e\x66\x65\x72\x72\x69\x6e\x2e\x75\x6b"
   alpn:
   - h2
-  client-fingerprint: safari
+  client-fingerprint: random
   network: xhttp
   xhttp-opts:
     path: /
@@ -231,62 +232,56 @@ proxies:
   udp: true
   tls: true
   servername: "\x61\x64\x36\x64\x30\x64\x33\x32\x2e\x66\x65\x72\x72\x69\x6e\x2e\x75\x6b"
+  alpn:
+  - h2
+  client-fingerprint: safari
+  network: xhttp
+  xhttp-opts:
+    path: /
+    mode: auto
+- name: Igareck Node 007 | 🇳🇱 The Netherlands | 🌐 [*CIDR] VK
+  type: vless
+  server: "\x32\x31\x32\x2e\x32\x33\x33\x2e\x38\x39\x2e\x31\x30\x35"
+  port: 443
+  uuid: "\x61\x64\x36\x64\x30\x64\x33\x32\x2d\x30\x34\x64\x63\x2d\x34\x62\x38\x34\x2d\x38\x31\x37\x37\x2d\x36\x30\x62\x62\x35\x36\x64\x66\x32\x66\x62\x62"
+  udp: true
+  tls: true
+  servername: "\x61\x64\x36\x64\x30\x64\x33\x32\x2e\x66\x65\x72\x72\x69\x6e\x2e\x75\x6b"
   client-fingerprint: firefox
   network: xhttp
   xhttp-opts:
     mode: auto
-- name: Igareck Node 007 | 🇷🇺 Russia [*CIDR] VK
+- name: Igareck Node 008 | 🇳🇱 The Netherlands [*CIDR] VK
   type: vless
-  server: "\x32\x31\x32\x2e\x32\x33\x33\x2e\x39\x30\x2e\x37\x38"
+  server: "\x31\x38\x35\x2e\x38\x36\x2e\x31\x34\x35\x2e\x31\x38\x33"
   port: 443
-  uuid: "\x39\x35\x34\x38\x65\x66\x38\x34\x2d\x62\x35\x34\x64\x2d\x34\x31\x64\x63\x2d\x62\x31\x37\x63\x2d\x39\x64\x61\x32\x31\x64\x35\x32\x62\x61\x38\x32"
+  uuid: "\x39\x34\x38\x36\x36\x32\x64\x39\x2d\x35\x33\x63\x63\x2d\x34\x62\x30\x62\x2d\x39\x38\x66\x37\x2d\x36\x38\x62\x36\x37\x37\x36\x64\x30\x35\x65\x37"
   udp: true
-  flow: xtls-rprx-vision
   tls: true
-  servername: "\x62\x69\x72\x63\x68\x2d\x6c\x65\x64\x67\x65\x72\x2e\x6a\x75\x73\x74\x65\x78\x74\x2e\x73\x70\x61\x63\x65"
+  servername: "\x61\x70\x69\x77\x73\x2e\x77\x79\x74\x79\x73\x2e\x72\x75"
   alpn:
-  - h2
   - http/1.1
   client-fingerprint: edge
-  reality-opts:
-    public-key: FwPphm8xGAKY6u74WDRVrcVye3A7GdLDfJoNSDWFsFQ
-    short-id: "2c6df23e"
-  network: tcp
-- name: Igareck Node 008 | 🇷🇺 Russia [*CIDR] VK
+  network: ws
+  ws-opts:
+    path: /nl7ws
+    headers:
+      Host: apiws.wytys.ru
+- name: Igareck Node 009 | 🇷🇺 Russia | 🌐 [*CIDR] CDN
   type: vless
-  server: "\x32\x31\x32\x2e\x32\x33\x33\x2e\x39\x30\x2e\x37\x38"
-  port: 443
-  uuid: "\x39\x35\x34\x38\x65\x66\x38\x34\x2d\x62\x35\x34\x64\x2d\x34\x31\x64\x63\x2d\x62\x31\x37\x63\x2d\x39\x64\x61\x32\x31\x64\x35\x32\x62\x61\x38\x32"
+  server: "\x34\x36\x2e\x32\x34\x33\x2e\x32\x33\x34\x2e\x32\x33\x30"
+  port: 2053
+  uuid: "\x65\x63\x66\x38\x65\x63\x61\x61\x2d\x32\x61\x31\x31\x2d\x34\x33\x61\x63\x2d\x39\x33\x66\x62\x2d\x38\x62\x30\x32\x61\x31\x31\x66\x34\x36\x36\x38"
   udp: true
-  flow: xtls-rprx-vision
   tls: true
-  servername: "\x62\x69\x72\x63\x68\x2d\x6c\x65\x64\x67\x65\x72\x2e\x6a\x75\x73\x74\x65\x78\x74\x2e\x73\x70\x61\x63\x65"
+  servername: "\x62\x75\x72\x73\x74\x77\x65\x2e\x6e\x65\x74"
   alpn:
-  - h2
   - http/1.1
-  client-fingerprint: random
-  reality-opts:
-    public-key: FwPphm8xGAKY6u74WDRVrcVye3A7GdLDfJoNSDWFsFQ
-    short-id: "2c6df23e"
-  network: tcp
-- name: Igareck Node 009 | 🇷🇺 Russia [*CIDR] VK
-  type: vless
-  server: "\x32\x31\x32\x2e\x32\x33\x33\x2e\x39\x30\x2e\x37\x38"
-  port: 443
-  uuid: "\x39\x35\x34\x38\x65\x66\x38\x34\x2d\x62\x35\x34\x64\x2d\x34\x31\x64\x63\x2d\x62\x31\x37\x63\x2d\x39\x64\x61\x32\x31\x64\x35\x32\x62\x61\x38\x32"
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: "\x62\x69\x72\x63\x68\x2d\x6c\x65\x64\x67\x65\x72\x2e\x6a\x75\x73\x74\x65\x78\x74\x2e\x73\x70\x61\x63\x65"
-  alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: edge
-  reality-opts:
-    public-key: FwPphm8xGAKY6u74WDRVrcVye3A7GdLDfJoNSDWFsFQ
-    short-id: "2c6df23e"
-  network: tcp
-  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /api/v2/events
+    headers:
+      Host: burstwe.net
 - name: Igareck Node 010 | 🇷🇺 Russia [*CIDR] VK
   type: vless
   server: "\x32\x31\x32\x2e\x32\x33\x33\x2e\x39\x30\x2e\x37\x38"
@@ -299,12 +294,11 @@ proxies:
   alpn:
   - h2
   - http/1.1
-  client-fingerprint: firefox
+  client-fingerprint: edge
   reality-opts:
     public-key: FwPphm8xGAKY6u74WDRVrcVye3A7GdLDfJoNSDWFsFQ
     short-id: "2c6df23e"
   network: tcp
-  skip-cert-verify: true
 - name: Igareck Node 011 | 🇷🇺 Russia [*CIDR] VK
   type: vless
   server: "\x32\x31\x32\x2e\x32\x33\x33\x2e\x39\x30\x2e\x37\x38"
@@ -317,12 +311,11 @@ proxies:
   alpn:
   - h2
   - http/1.1
-  client-fingerprint: ios
+  client-fingerprint: firefox
   reality-opts:
     public-key: FwPphm8xGAKY6u74WDRVrcVye3A7GdLDfJoNSDWFsFQ
     short-id: "2c6df23e"
   network: tcp
-  skip-cert-verify: true
 - name: Igareck Node 012 | 🇷🇺 Russia [*CIDR] VK
   type: vless
   server: "\x32\x31\x32\x2e\x32\x33\x33\x2e\x39\x30\x2e\x37\x38"
@@ -335,7 +328,7 @@ proxies:
   alpn:
   - h2
   - http/1.1
-  client-fingerprint: random
+  client-fingerprint: firefox
   reality-opts:
     public-key: FwPphm8xGAKY6u74WDRVrcVye3A7GdLDfJoNSDWFsFQ
     short-id: "2c6df23e"
@@ -353,7 +346,7 @@ proxies:
   alpn:
   - h2
   - http/1.1
-  client-fingerprint: safari
+  client-fingerprint: ios
   reality-opts:
     public-key: FwPphm8xGAKY6u74WDRVrcVye3A7GdLDfJoNSDWFsFQ
     short-id: "2c6df23e"
@@ -371,11 +364,12 @@ proxies:
   alpn:
   - h2
   - http/1.1
-  client-fingerprint: safari
+  client-fingerprint: random
   reality-opts:
     public-key: FwPphm8xGAKY6u74WDRVrcVye3A7GdLDfJoNSDWFsFQ
     short-id: "2c6df23e"
   network: tcp
+  skip-cert-verify: true
 - name: Igareck Node 015 | 🇷🇺 Russia [*CIDR] VK
   type: vless
   server: "\x32\x31\x32\x2e\x32\x33\x33\x2e\x39\x30\x2e\x37\x38"
@@ -385,11 +379,15 @@ proxies:
   flow: xtls-rprx-vision
   tls: true
   servername: "\x62\x69\x72\x63\x68\x2d\x6c\x65\x64\x67\x65\x72\x2e\x6a\x75\x73\x74\x65\x78\x74\x2e\x73\x70\x61\x63\x65"
-  client-fingerprint: edge
+  alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: safari
   reality-opts:
     public-key: FwPphm8xGAKY6u74WDRVrcVye3A7GdLDfJoNSDWFsFQ
     short-id: "2c6df23e"
   network: tcp
+  skip-cert-verify: true
 - name: Igareck Node 016 | 🇷🇺 Russia [*CIDR] VK
   type: vless
   server: "\x32\x31\x32\x2e\x32\x33\x33\x2e\x39\x30\x2e\x37\x38"
@@ -399,7 +397,10 @@ proxies:
   flow: xtls-rprx-vision
   tls: true
   servername: "\x62\x69\x72\x63\x68\x2d\x6c\x65\x64\x67\x65\x72\x2e\x6a\x75\x73\x74\x65\x78\x74\x2e\x73\x70\x61\x63\x65"
-  client-fingerprint: firefox
+  alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: ios
   reality-opts:
     public-key: FwPphm8xGAKY6u74WDRVrcVye3A7GdLDfJoNSDWFsFQ
     short-id: "2c6df23e"
@@ -413,7 +414,10 @@ proxies:
   flow: xtls-rprx-vision
   tls: true
   servername: "\x62\x69\x72\x63\x68\x2d\x6c\x65\x64\x67\x65\x72\x2e\x6a\x75\x73\x74\x65\x78\x74\x2e\x73\x70\x61\x63\x65"
-  client-fingerprint: ios
+  alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: safari
   reality-opts:
     public-key: FwPphm8xGAKY6u74WDRVrcVye3A7GdLDfJoNSDWFsFQ
     short-id: "2c6df23e"
@@ -427,7 +431,7 @@ proxies:
   flow: xtls-rprx-vision
   tls: true
   servername: "\x62\x69\x72\x63\x68\x2d\x6c\x65\x64\x67\x65\x72\x2e\x6a\x75\x73\x74\x65\x78\x74\x2e\x73\x70\x61\x63\x65"
-  client-fingerprint: random
+  client-fingerprint: edge
   reality-opts:
     public-key: FwPphm8xGAKY6u74WDRVrcVye3A7GdLDfJoNSDWFsFQ
     short-id: "2c6df23e"
@@ -441,7 +445,7 @@ proxies:
   flow: xtls-rprx-vision
   tls: true
   servername: "\x62\x69\x72\x63\x68\x2d\x6c\x65\x64\x67\x65\x72\x2e\x6a\x75\x73\x74\x65\x78\x74\x2e\x73\x70\x61\x63\x65"
-  client-fingerprint: safari
+  client-fingerprint: firefox
   reality-opts:
     public-key: FwPphm8xGAKY6u74WDRVrcVye3A7GdLDfJoNSDWFsFQ
     short-id: "2c6df23e"
@@ -455,7 +459,7 @@ proxies:
   flow: xtls-rprx-vision
   tls: true
   servername: "\x62\x69\x72\x63\x68\x2d\x6c\x65\x64\x67\x65\x72\x2e\x6a\x75\x73\x74\x65\x78\x74\x2e\x73\x70\x61\x63\x65"
-  client-fingerprint: chrome
+  client-fingerprint: ios
   reality-opts:
     public-key: FwPphm8xGAKY6u74WDRVrcVye3A7GdLDfJoNSDWFsFQ
     short-id: "2c6df23e"
@@ -469,7 +473,7 @@ proxies:
   flow: xtls-rprx-vision
   tls: true
   servername: "\x62\x69\x72\x63\x68\x2d\x6c\x65\x64\x67\x65\x72\x2e\x6a\x75\x73\x74\x65\x78\x74\x2e\x73\x70\x61\x63\x65"
-  client-fingerprint: edge
+  client-fingerprint: safari
   reality-opts:
     public-key: FwPphm8xGAKY6u74WDRVrcVye3A7GdLDfJoNSDWFsFQ
     short-id: "2c6df23e"
@@ -483,7 +487,7 @@ proxies:
   flow: xtls-rprx-vision
   tls: true
   servername: "\x62\x69\x72\x63\x68\x2d\x6c\x65\x64\x67\x65\x72\x2e\x6a\x75\x73\x74\x65\x78\x74\x2e\x73\x70\x61\x63\x65"
-  client-fingerprint: firefox
+  client-fingerprint: chrome
   reality-opts:
     public-key: FwPphm8xGAKY6u74WDRVrcVye3A7GdLDfJoNSDWFsFQ
     short-id: "2c6df23e"
@@ -497,7 +501,7 @@ proxies:
   flow: xtls-rprx-vision
   tls: true
   servername: "\x62\x69\x72\x63\x68\x2d\x6c\x65\x64\x67\x65\x72\x2e\x6a\x75\x73\x74\x65\x78\x74\x2e\x73\x70\x61\x63\x65"
-  client-fingerprint: ios
+  client-fingerprint: edge
   reality-opts:
     public-key: FwPphm8xGAKY6u74WDRVrcVye3A7GdLDfJoNSDWFsFQ
     short-id: "2c6df23e"
@@ -511,7 +515,7 @@ proxies:
   flow: xtls-rprx-vision
   tls: true
   servername: "\x62\x69\x72\x63\x68\x2d\x6c\x65\x64\x67\x65\x72\x2e\x6a\x75\x73\x74\x65\x78\x74\x2e\x73\x70\x61\x63\x65"
-  client-fingerprint: random
+  client-fingerprint: firefox
   reality-opts:
     public-key: FwPphm8xGAKY6u74WDRVrcVye3A7GdLDfJoNSDWFsFQ
     short-id: "2c6df23e"
@@ -525,7 +529,7 @@ proxies:
   flow: xtls-rprx-vision
   tls: true
   servername: "\x62\x69\x72\x63\x68\x2d\x6c\x65\x64\x67\x65\x72\x2e\x6a\x75\x73\x74\x65\x78\x74\x2e\x73\x70\x61\x63\x65"
-  client-fingerprint: safari
+  client-fingerprint: ios
   reality-opts:
     public-key: FwPphm8xGAKY6u74WDRVrcVye3A7GdLDfJoNSDWFsFQ
     short-id: "2c6df23e"
@@ -539,54 +543,40 @@ proxies:
   flow: xtls-rprx-vision
   tls: true
   servername: "\x62\x69\x72\x63\x68\x2d\x6c\x65\x64\x67\x65\x72\x2e\x6a\x75\x73\x74\x65\x78\x74\x2e\x73\x70\x61\x63\x65"
+  client-fingerprint: random
+  reality-opts:
+    public-key: FwPphm8xGAKY6u74WDRVrcVye3A7GdLDfJoNSDWFsFQ
+    short-id: "2c6df23e"
+  network: tcp
+- name: Igareck Node 027 | 🇷🇺 Russia [*CIDR] VK
+  type: vless
+  server: "\x32\x31\x32\x2e\x32\x33\x33\x2e\x39\x30\x2e\x37\x38"
+  port: 443
+  uuid: "\x39\x35\x34\x38\x65\x66\x38\x34\x2d\x62\x35\x34\x64\x2d\x34\x31\x64\x63\x2d\x62\x31\x37\x63\x2d\x39\x64\x61\x32\x31\x64\x35\x32\x62\x61\x38\x32"
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: "\x62\x69\x72\x63\x68\x2d\x6c\x65\x64\x67\x65\x72\x2e\x6a\x75\x73\x74\x65\x78\x74\x2e\x73\x70\x61\x63\x65"
+  client-fingerprint: safari
+  reality-opts:
+    public-key: FwPphm8xGAKY6u74WDRVrcVye3A7GdLDfJoNSDWFsFQ
+    short-id: "2c6df23e"
+  network: tcp
+- name: Igareck Node 028 | 🇷🇺 Russia [*CIDR] VK
+  type: vless
+  server: "\x32\x31\x32\x2e\x32\x33\x33\x2e\x39\x30\x2e\x37\x38"
+  port: 443
+  uuid: "\x39\x35\x34\x38\x65\x66\x38\x34\x2d\x62\x35\x34\x64\x2d\x34\x31\x64\x63\x2d\x62\x31\x37\x63\x2d\x39\x64\x61\x32\x31\x64\x35\x32\x62\x61\x38\x32"
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: "\x62\x69\x72\x63\x68\x2d\x6c\x65\x64\x67\x65\x72\x2e\x6a\x75\x73\x74\x65\x78\x74\x2e\x73\x70\x61\x63\x65"
   client-fingerprint: chrome
   reality-opts:
     public-key: FwPphm8xGAKY6u74WDRVrcVye3A7GdLDfJoNSDWFsFQ
     short-id: "2c6df23e"
   network: tcp
-- name: Igareck Node 027 | 🌐 Anycast-IP | 🇩🇪 🇳🇱 [*CIDR] CDN
-  type: vless
-  server: "\x34\x36\x2e\x32\x34\x33\x2e\x32\x33\x34\x2e\x37\x35"
-  port: 41443
-  uuid: "\x34\x63\x64\x31\x30\x39\x31\x63\x2d\x65\x66\x61\x37\x2d\x34\x34\x65\x66\x2d\x61\x32\x34\x64\x2d\x62\x65\x34\x63\x30\x65\x63\x36\x33\x66\x36\x34"
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: "\x72\x65\x61\x6c\x69\x74\x79\x2d\x6c\x6f\x63\x61\x6c\x2d\x31\x2e\x63\x6f\x6e\x63\x65\x70\x74\x37\x2e\x72\x75"
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: KEZ93Y9VgoirI18wIpcfS3z8I9GiaiFe-GKqGdEPMmg
-    short-id: "d4735e3a265e"
-  network: tcp
-- name: Igareck Node 028 | 🌐 Anycast-IP | 🇩🇪 🇳🇱 [*CIDR] CDN
-  type: vless
-  server: "\x34\x36\x2e\x32\x34\x33\x2e\x32\x33\x34\x2e\x37\x35"
-  port: 41443
-  uuid: "\x34\x63\x64\x31\x30\x39\x31\x63\x2d\x65\x66\x61\x37\x2d\x34\x34\x65\x66\x2d\x61\x32\x34\x64\x2d\x62\x65\x34\x63\x30\x65\x63\x36\x33\x66\x36\x34"
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: "\x72\x65\x61\x6c\x69\x74\x79\x2d\x6c\x6f\x63\x61\x6c\x2d\x31\x2e\x63\x6f\x6e\x63\x65\x70\x74\x37\x2e\x72\x75"
-  client-fingerprint: random
-  reality-opts:
-    public-key: KEZ93Y9VgoirI18wIpcfS3z8I9GiaiFe-GKqGdEPMmg
-    short-id: "d4735e3a265e"
-  network: tcp
 - name: Igareck Node 029 | 🌐 Anycast-IP | 🇩🇪 🇳🇱 [*CIDR] CDN
-  type: vless
-  server: "\x34\x36\x2e\x32\x34\x33\x2e\x32\x33\x34\x2e\x37\x35"
-  port: 41443
-  uuid: "\x34\x63\x64\x31\x30\x39\x31\x63\x2d\x65\x66\x61\x37\x2d\x34\x34\x65\x66\x2d\x61\x32\x34\x64\x2d\x62\x65\x34\x63\x30\x65\x63\x36\x33\x66\x36\x34"
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: "\x72\x65\x61\x6c\x69\x74\x79\x2d\x6c\x6f\x63\x61\x6c\x2d\x31\x2e\x63\x6f\x6e\x63\x65\x70\x74\x37\x2e\x72\x75"
-  client-fingerprint: safari
-  reality-opts:
-    public-key: KEZ93Y9VgoirI18wIpcfS3z8I9GiaiFe-GKqGdEPMmg
-    short-id: "d4735e3a265e"
-  network: tcp
-- name: Igareck Node 030 | 🌐 Anycast-IP | 🇩🇪 🇳🇱 🇷🇺 [*CIDR] CDN
   type: vless
   server: "\x34\x36\x2e\x32\x34\x33\x2e\x32\x33\x34\x2e\x37\x35"
   port: 41443
@@ -600,7 +590,7 @@ proxies:
     public-key: KEZ93Y9VgoirI18wIpcfS3z8I9GiaiFe-GKqGdEPMmg
     short-id: "d4735e3a265e"
   network: tcp
-- name: Igareck Node 031 | 🌐 Anycast-IP | 🇳🇱 🇷🇺 [*CIDR] CDN
+- name: Igareck Node 030 | 🌐 Anycast-IP | 🇩🇪 🇳🇱 [*CIDR] CDN
   type: vless
   server: "\x34\x36\x2e\x32\x34\x33\x2e\x32\x33\x34\x2e\x37\x35"
   port: 41443
@@ -610,6 +600,34 @@ proxies:
   tls: true
   servername: "\x72\x65\x61\x6c\x69\x74\x79\x2d\x6c\x6f\x63\x61\x6c\x2d\x31\x2e\x63\x6f\x6e\x63\x65\x70\x74\x37\x2e\x72\x75"
   client-fingerprint: ios
+  reality-opts:
+    public-key: KEZ93Y9VgoirI18wIpcfS3z8I9GiaiFe-GKqGdEPMmg
+    short-id: "d4735e3a265e"
+  network: tcp
+- name: Igareck Node 031 | 🌐 Anycast-IP | 🇳🇱 [*CIDR] CDN
+  type: vless
+  server: "\x34\x36\x2e\x32\x34\x33\x2e\x32\x33\x34\x2e\x37\x35"
+  port: 41443
+  uuid: "\x34\x63\x64\x31\x30\x39\x31\x63\x2d\x65\x66\x61\x37\x2d\x34\x34\x65\x66\x2d\x61\x32\x34\x64\x2d\x62\x65\x34\x63\x30\x65\x63\x36\x33\x66\x36\x34"
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: "\x72\x65\x61\x6c\x69\x74\x79\x2d\x6c\x6f\x63\x61\x6c\x2d\x31\x2e\x63\x6f\x6e\x63\x65\x70\x74\x37\x2e\x72\x75"
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: KEZ93Y9VgoirI18wIpcfS3z8I9GiaiFe-GKqGdEPMmg
+    short-id: "d4735e3a265e"
+  network: tcp
+- name: Igareck Node 032 | 🌐 Anycast-IP | 🇳🇱 [*CIDR] CDN
+  type: vless
+  server: "\x34\x36\x2e\x32\x34\x33\x2e\x32\x33\x34\x2e\x37\x35"
+  port: 41443
+  uuid: "\x34\x63\x64\x31\x30\x39\x31\x63\x2d\x65\x66\x61\x37\x2d\x34\x34\x65\x66\x2d\x61\x32\x34\x64\x2d\x62\x65\x34\x63\x30\x65\x63\x36\x33\x66\x36\x34"
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: "\x72\x65\x61\x6c\x69\x74\x79\x2d\x6c\x6f\x63\x61\x6c\x2d\x31\x2e\x63\x6f\x6e\x63\x65\x70\x74\x37\x2e\x72\x75"
+  client-fingerprint: safari
   reality-opts:
     public-key: KEZ93Y9VgoirI18wIpcfS3z8I9GiaiFe-GKqGdEPMmg
     short-id: "d4735e3a265e"
