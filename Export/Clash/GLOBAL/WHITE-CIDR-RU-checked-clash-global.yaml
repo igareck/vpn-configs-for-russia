@@ -3,7 +3,7 @@
 # Источник/Source: WHITE-CIDR-RU-checked.txt
 # 🏳️ БЕЛЫЕ СПИСКИ 🏳️ WHITE LISTS | CIDR | Только VK, Yandex, CDNvideo, Beeline
 # Количество/Quantity: 21
-# Date/Time: 2026-12-06 / 05:23 (Moscow)
+# Date/Time: 2026-12-06 / 07:09 (Moscow)
 #
 # Режим / Mode:
 # - Автоматический Выбор лучшего прокси / Igareck Auto Select;
@@ -160,15 +160,11 @@ proxies:
   flow: xtls-rprx-vision
   tls: true
   servername: "\x62\x69\x72\x63\x68\x2d\x6c\x65\x64\x67\x65\x72\x2e\x6a\x75\x73\x74\x65\x78\x74\x2e\x73\x70\x61\x63\x65"
-  alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: ios
+  client-fingerprint: random
   reality-opts:
     public-key: FwPphm8xGAKY6u74WDRVrcVye3A7GdLDfJoNSDWFsFQ
     short-id: "2c6df23e"
   network: tcp
-  skip-cert-verify: true
 - name: Igareck Node 002 | .𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR] VK
   type: vless
   server: "\x32\x31\x32\x2e\x32\x33\x33\x2e\x39\x30\x2e\x37\x38"
@@ -178,15 +174,11 @@ proxies:
   flow: xtls-rprx-vision
   tls: true
   servername: "\x62\x69\x72\x63\x68\x2d\x6c\x65\x64\x67\x65\x72\x2e\x6a\x75\x73\x74\x65\x78\x74\x2e\x73\x70\x61\x63\x65"
-  alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: random
+  client-fingerprint: safari
   reality-opts:
     public-key: FwPphm8xGAKY6u74WDRVrcVye3A7GdLDfJoNSDWFsFQ
     short-id: "2c6df23e"
   network: tcp
-  skip-cert-verify: true
 - name: Igareck Node 003 | 🇧🇬 Bulgaria [*CIDR] CDN
   type: vless
   server: "\x33\x37\x2e\x31\x38\x2e\x31\x35\x2e\x31\x32\x37"
@@ -195,7 +187,7 @@ proxies:
   udp: true
   tls: true
   servername: "\x70\x61\x73\x73\x70\x6f\x72\x74\x2e\x79\x61\x6e\x64\x65\x78\x2e\x72\x75"
-  client-fingerprint: safari
+  client-fingerprint: edge
   reality-opts:
     public-key: VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA
   network: grpc
@@ -344,11 +336,15 @@ proxies:
   flow: xtls-rprx-vision
   tls: true
   servername: "\x62\x69\x72\x63\x68\x2d\x6c\x65\x64\x67\x65\x72\x2e\x6a\x75\x73\x74\x65\x78\x74\x2e\x73\x70\x61\x63\x65"
-  client-fingerprint: chrome
+  alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: firefox
   reality-opts:
     public-key: FwPphm8xGAKY6u74WDRVrcVye3A7GdLDfJoNSDWFsFQ
     short-id: "2c6df23e"
   network: tcp
+  skip-cert-verify: true
 - name: Igareck Node 015 | 🇷🇺 Russia [*CIDR] VK
   type: vless
   server: "\x32\x31\x32\x2e\x32\x33\x33\x2e\x39\x30\x2e\x37\x38"
@@ -366,6 +362,7 @@ proxies:
     public-key: FwPphm8xGAKY6u74WDRVrcVye3A7GdLDfJoNSDWFsFQ
     short-id: "2c6df23e"
   network: tcp
+  skip-cert-verify: true
 - name: Igareck Node 016 | 🇷🇺 Russia [*CIDR] VK
   type: vless
   server: "\x32\x31\x32\x2e\x32\x33\x33\x2e\x39\x30\x2e\x37\x38"
@@ -408,21 +405,7 @@ proxies:
     public-key: FwPphm8xGAKY6u74WDRVrcVye3A7GdLDfJoNSDWFsFQ
     short-id: "2c6df23e"
   network: tcp
-- name: Igareck Node 019 | 🇷🇺 Russia [*CIDR] VK
-  type: vless
-  server: "\x32\x31\x32\x2e\x32\x33\x33\x2e\x39\x30\x2e\x37\x38"
-  port: 443
-  uuid: "\x39\x35\x34\x38\x65\x66\x38\x34\x2d\x62\x35\x34\x64\x2d\x34\x31\x64\x63\x2d\x62\x31\x37\x63\x2d\x39\x64\x61\x32\x31\x64\x35\x32\x62\x61\x38\x32"
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: "\x62\x69\x72\x63\x68\x2d\x6c\x65\x64\x67\x65\x72\x2e\x6a\x75\x73\x74\x65\x78\x74\x2e\x73\x70\x61\x63\x65"
-  client-fingerprint: random
-  reality-opts:
-    public-key: FwPphm8xGAKY6u74WDRVrcVye3A7GdLDfJoNSDWFsFQ
-    short-id: "2c6df23e"
-  network: tcp
-- name: Igareck Node 020 | 🇸🇪 Sweden | 🌐 [*CIDR] VK
+- name: Igareck Node 019 | 🇸🇪 Sweden | 🌐 [*CIDR] VK
   type: trojan
   server: "\x31\x38\x35\x2e\x38\x36\x2e\x31\x34\x35\x2e\x32\x32\x33"
   port: 8449
@@ -434,7 +417,19 @@ proxies:
   - http/1.1
   client-fingerprint: firefox
   network: tcp
-- name: Igareck Node 021 | 🇸🇪 Sweden | 🌐 [*CIDR] VK
+- name: Igareck Node 020 | 🇸🇪 Sweden | 🌐 [*CIDR] VK
+  type: trojan
+  server: "\x31\x38\x35\x2e\x38\x36\x2e\x31\x34\x37\x2e\x31\x30\x38"
+  port: 7447
+  password: 96Kz7fDeXH61D1-Cmab2ohzNr5FkyhFY
+  udp: true
+  sni: nodesw102.cheapgo.cc
+  alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: firefox
+  network: tcp
+- name: Igareck Node 021 | 🇸🇪 Sweden [*CIDR] VK
   type: trojan
   server: "\x31\x38\x35\x2e\x38\x36\x2e\x31\x34\x37\x2e\x31\x37\x30"
   port: 24764
