@@ -8,7 +8,7 @@
     ],
     "client": "Happ",
     "source": "BLACK_VLESS_RUS_mobile.txt",
-    "source_datetime": "2026-12-07 21:02 Moscow"
+    "source_datetime": "2026-12-07 23:15 Moscow"
   },
   "log": {
     "loglevel": "warning"
@@ -373,7 +373,7 @@
       "settings": {
         "vnext": [
           {
-            "address": "assets2.plumstatic.com",
+            "address": "mirror.plumstatic.com",
             "port": 443,
             "users": [
               {
@@ -397,7 +397,8 @@
         },
         "security": "tls",
         "tlsSettings": {
-          "serverName": "assets2.plumstatic.com"
+          "serverName": "mirror.plumstatic.com",
+          "fingerprint": "chrome"
         }
       }
     },
@@ -431,8 +432,7 @@
         },
         "security": "tls",
         "tlsSettings": {
-          "serverName": "mirror.plumstatic.com",
-          "fingerprint": "chrome"
+          "serverName": "mirror.plumstatic.com"
         }
       }
     },
@@ -442,45 +442,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "mirror.plumstatic.com",
+            "address": "212.57.118.202",
             "port": 443,
             "users": [
               {
-                "id": "eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "ws",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "wsSettings": {
-          "path": "/ws",
-          "headers": {}
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "mirror.plumstatic.com"
-        }
-      }
-    },
-    {
-      "tag": "igareck-node-005",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "132.243.65.72",
-            "port": 443,
-            "users": [
-              {
-                "id": "2b884bbc-5674-4360-a782-62189b5ec314",
+                "id": "{UUID}",
                 "encryption": "none"
               }
             ]
@@ -494,58 +460,26 @@
           "tcpKeepAliveInterval": 60
         },
         "xhttpSettings": {
-          "path": "/",
-          "mode": "auto"
-        },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "player.vimeo.com",
-          "fingerprint": "firefox",
-          "publicKey": "UZKrOusu0M0i3gnqDanh2yXXkTibNEjj41Hsvah2XlI"
-        }
-      }
-    },
-    {
-      "tag": "igareck-node-006",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "92.243.66.216",
-            "port": 443,
-            "users": [
-              {
-                "id": "45e66283-51ea-4184-8104-bef27b73b989",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "raw",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "rawSettings": {
-          "header": {
-            "type": "none"
+          "path": "/api/v2/catalog/list",
+          "host": "www.wildberries.ru",
+          "mode": "auto",
+          "extra": {
+            "mode": "auto",
+            "xPaddingBytes": "100-1000"
           }
         },
         "security": "reality",
         "realitySettings": {
-          "serverName": "9a7c6ct.msk5.hopnode.icu",
-          "fingerprint": "firefox",
-          "publicKey": "lVM40OLZvRWajtVCTFyPY7fZpy0xtAO_w39kNS52Wj4",
-          "shortId": "2c88f347d4db6b6c"
+          "serverName": "www.wildberries.ru",
+          "fingerprint": "chrome",
+          "publicKey": "Yw7WaKzvdY-HLfslaRt1610wn63_qmZ2kAIwpYsqIAU",
+          "shortId": "8dd38dec801ac659",
+          "spiderX": "/"
         }
       }
     },
     {
-      "tag": "igareck-node-007",
+      "tag": "igareck-node-005",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -579,7 +513,7 @@
       }
     },
     {
-      "tag": "igareck-node-008",
+      "tag": "igareck-node-006",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -614,7 +548,7 @@
       }
     },
     {
-      "tag": "igareck-node-009",
+      "tag": "igareck-node-007",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -649,7 +583,221 @@
       }
     },
     {
+      "tag": "igareck-node-008",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "upload.plumstatic.com",
+            "port": 443,
+            "users": [
+              {
+                "id": "eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "ws",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
+        },
+        "wsSettings": {
+          "path": "/ws",
+          "headers": {}
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "upload.plumstatic.com"
+        }
+      }
+    },
+    {
+      "tag": "igareck-node-009",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "185.31.40.28",
+            "port": 443,
+            "users": [
+              {
+                "id": "5efabea4-f6d4-91fd-b8f0-17e004c89c60",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "ws",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
+        },
+        "wsSettings": {
+          "path": "/node/5efabea4",
+          "headers": {
+            "Host": "proxy999.alwaysdata.net"
+          }
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "proxy999.alwaysdata.net",
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
       "tag": "igareck-node-010",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "proxy999.alwaysdata.net",
+            "port": 443,
+            "users": [
+              {
+                "id": "5efabea4-f6d4-91fd-b8f0-17e004c89c60",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "ws",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
+        },
+        "wsSettings": {
+          "path": "/node/5efabea4",
+          "headers": {
+            "Host": "proxy999.alwaysdata.net"
+          }
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "proxy999.alwaysdata.net",
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "igareck-node-011",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "proxy999.alwaysdata.net",
+            "port": 443,
+            "users": [
+              {
+                "id": "5efabea4-f6d4-91fd-b8f0-17e004c89c60",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "ws",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
+        },
+        "wsSettings": {
+          "path": "/node/5efabea4fp=chrome",
+          "headers": {
+            "Host": "proxy999.alwaysdata.net"
+          }
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "proxy999.alwaysdata.net"
+        }
+      }
+    },
+    {
+      "tag": "igareck-node-012",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "proxy999.alwaysdata.net",
+            "port": 443,
+            "users": [
+              {
+                "id": "5efabea4-f6d4-91fd-b8f0-17e004c89c60",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "ws",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
+        },
+        "wsSettings": {
+          "path": "/node/5efabea4fp=chrome",
+          "headers": {}
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "proxy999.alwaysdata.net"
+        }
+      }
+    },
+    {
+      "tag": "igareck-node-013",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "proxy999.alwaysdata.net",
+            "port": 443,
+            "users": [
+              {
+                "id": "5efabea4-f6d4-91fd-b8f0-17e004c89c60",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "ws",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
+        },
+        "wsSettings": {
+          "path": "/node/5efabea4",
+          "headers": {
+            "Host": "proxy999.alwaysdata.net"
+          }
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "proxy999.alwaysdata.net"
+        }
+      }
+    },
+    {
+      "tag": "igareck-node-014",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -686,194 +834,12 @@
       }
     },
     {
-      "tag": "igareck-node-011",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "104.17.145.145",
-            "port": 2083,
-            "users": [
-              {
-                "id": "bd6c11e0-0233-4fb1-ba97-8d5f16d7155f",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "ws",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "wsSettings": {
-          "path": "/",
-          "headers": {
-            "Host": "site.check-looks.space"
-          }
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "site.check-looks.space",
-          "fingerprint": "ios"
-        }
-      }
-    },
-    {
-      "tag": "igareck-node-012",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "104.17.145.43",
-            "port": 2083,
-            "users": [
-              {
-                "id": "bd6c11e0-0233-4fb1-ba97-8d5f16d7155f",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "ws",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "wsSettings": {
-          "path": "/",
-          "headers": {
-            "Host": "site.check-looks.space"
-          }
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "site.check-looks.space",
-          "fingerprint": "ios"
-        }
-      }
-    },
-    {
-      "tag": "igareck-node-013",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "104.17.145.43",
-            "port": 2083,
-            "users": [
-              {
-                "id": "bd6c11e0-0233-4fb1-ba97-8d5f16d7155f",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "ws",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "wsSettings": {
-          "path": "/",
-          "headers": {
-            "Host": "site.check-looks.space"
-          }
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "site.check-looks.space"
-        }
-      }
-    },
-    {
-      "tag": "igareck-node-014",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "104.24.9.103",
-            "port": 2083,
-            "users": [
-              {
-                "id": "bd6c11e0-0233-4fb1-ba97-8d5f16d7155f",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "ws",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "wsSettings": {
-          "path": "/",
-          "headers": {
-            "Host": "site.check-looks.space"
-          }
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "site.check-looks.space"
-        }
-      }
-    },
-    {
       "tag": "igareck-node-015",
       "protocol": "vless",
       "settings": {
         "vnext": [
           {
-            "address": "104.26.14.111",
-            "port": 2083,
-            "users": [
-              {
-                "id": "bd6c11e0-0233-4fb1-ba97-8d5f16d7155f",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "ws",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "wsSettings": {
-          "path": "/",
-          "headers": {
-            "Host": "site.check-looks.space"
-          }
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "site.check-looks.space"
-        }
-      }
-    },
-    {
-      "tag": "igareck-node-016",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "162.159.152.118",
+            "address": "104.17.145.145",
             "port": 2083,
             "users": [
               {
@@ -905,159 +871,12 @@
       }
     },
     {
-      "tag": "igareck-node-017",
+      "tag": "igareck-node-016",
       "protocol": "vless",
       "settings": {
         "vnext": [
           {
-            "address": "162.159.152.118",
-            "port": 2083,
-            "users": [
-              {
-                "id": "bd6c11e0-0233-4fb1-ba97-8d5f16d7155f",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "ws",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "wsSettings": {
-          "path": "/",
-          "headers": {
-            "Host": "site.check-looks.space"
-          }
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "site.check-looks.space"
-        }
-      }
-    },
-    {
-      "tag": "igareck-node-018",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "162.159.152.118",
-            "port": 2083,
-            "users": [
-              {
-                "id": "bd6c11e0-0233-4fb1-ba97-8d5f16d7155f",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "ws",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "wsSettings": {
-          "path": "/",
-          "headers": {
-            "Host": "site.check-looks.space"
-          }
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "site.check-looks.space",
-          "fingerprint": "edge"
-        }
-      }
-    },
-    {
-      "tag": "igareck-node-019",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "162.159.152.118",
-            "port": 2083,
-            "users": [
-              {
-                "id": "bd6c11e0-0233-4fb1-ba97-8d5f16d7155f",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "ws",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "wsSettings": {
-          "path": "/",
-          "headers": {
-            "Host": "site.check-looks.space"
-          }
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "site.check-looks.space",
-          "fingerprint": "chrome"
-        }
-      }
-    },
-    {
-      "tag": "igareck-node-020",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "172.64.150.13",
-            "port": 2083,
-            "users": [
-              {
-                "id": "bd6c11e0-0233-4fb1-ba97-8d5f16d7155f",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "ws",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "wsSettings": {
-          "path": "/",
-          "headers": {
-            "Host": "site.check-looks.space"
-          }
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "site.check-looks.space",
-          "fingerprint": "edge"
-        }
-      }
-    },
-    {
-      "tag": "igareck-node-021",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "172.64.150.205",
+            "address": "104.17.145.145",
             "port": 2083,
             "users": [
               {
@@ -1089,12 +908,49 @@
       }
     },
     {
-      "tag": "igareck-node-022",
+      "tag": "igareck-node-017",
       "protocol": "vless",
       "settings": {
         "vnext": [
           {
-            "address": "172.64.150.205",
+            "address": "104.17.145.145",
+            "port": 2083,
+            "users": [
+              {
+                "id": "bd6c11e0-0233-4fb1-ba97-8d5f16d7155f",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "ws",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
+        },
+        "wsSettings": {
+          "path": "/",
+          "headers": {
+            "Host": "site.check-looks.space"
+          }
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "site.check-looks.space",
+          "fingerprint": "safari"
+        }
+      }
+    },
+    {
+      "tag": "igareck-node-018",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "104.17.145.145",
             "port": 2083,
             "users": [
               {
@@ -1126,7 +982,227 @@
       }
     },
     {
+      "tag": "igareck-node-019",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "104.17.145.43",
+            "port": 2083,
+            "users": [
+              {
+                "id": "bd6c11e0-0233-4fb1-ba97-8d5f16d7155f",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "ws",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
+        },
+        "wsSettings": {
+          "path": "/",
+          "headers": {
+            "Host": "site.check-looks.space"
+          }
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "site.check-looks.space",
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "tag": "igareck-node-020",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "104.17.145.43",
+            "port": 2083,
+            "users": [
+              {
+                "id": "bd6c11e0-0233-4fb1-ba97-8d5f16d7155f",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "ws",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
+        },
+        "wsSettings": {
+          "path": "/",
+          "headers": {
+            "Host": "site.check-looks.space"
+          }
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "site.check-looks.space"
+        }
+      }
+    },
+    {
+      "tag": "igareck-node-021",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "104.17.145.43",
+            "port": 2083,
+            "users": [
+              {
+                "id": "bd6c11e0-0233-4fb1-ba97-8d5f16d7155f",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "ws",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
+        },
+        "wsSettings": {
+          "path": "/",
+          "headers": {
+            "Host": "site.check-looks.space"
+          }
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "site.check-looks.space",
+          "fingerprint": "edge"
+        }
+      }
+    },
+    {
+      "tag": "igareck-node-022",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "162.159.152.118",
+            "port": 2083,
+            "users": [
+              {
+                "id": "bd6c11e0-0233-4fb1-ba97-8d5f16d7155f",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "ws",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
+        },
+        "wsSettings": {
+          "path": "/",
+          "headers": {
+            "Host": "site.check-looks.space"
+          }
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "site.check-looks.space",
+          "fingerprint": "safari"
+        }
+      }
+    },
+    {
       "tag": "igareck-node-023",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "172.64.150.205",
+            "port": 2083,
+            "users": [
+              {
+                "id": "bd6c11e0-0233-4fb1-ba97-8d5f16d7155f",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "ws",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
+        },
+        "wsSettings": {
+          "path": "/",
+          "headers": {
+            "Host": "site.check-looks.space"
+          }
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "site.check-looks.space",
+          "fingerprint": "safari"
+        }
+      }
+    },
+    {
+      "tag": "igareck-node-024",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "172.67.74.177",
+            "port": 2083,
+            "users": [
+              {
+                "id": "bd6c11e0-0233-4fb1-ba97-8d5f16d7155f",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "ws",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
+        },
+        "wsSettings": {
+          "path": "/",
+          "headers": {
+            "Host": "site.check-looks.space"
+          }
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "site.check-looks.space"
+        }
+      }
+    },
+    {
+      "tag": "igareck-node-025",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -1163,7 +1239,46 @@
       }
     },
     {
-      "tag": "igareck-node-024",
+      "tag": "igareck-node-026",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "191.44.108.172",
+            "port": 443,
+            "users": [
+              {
+                "id": "1b62ebfb-0329-42c5-b26c-358c9efa8a14",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "raw",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
+        },
+        "rawSettings": {
+          "header": {
+            "type": "none"
+          }
+        },
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "www.bing.com",
+          "fingerprint": "firefox",
+          "publicKey": "6B80eGvZTu3nok29MYn4INX5PGYYreEMi_Y6uuxVaBA",
+          "shortId": "be7988e8"
+        }
+      }
+    },
+    {
+      "tag": "igareck-node-027",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -1197,7 +1312,7 @@
       }
     },
     {
-      "tag": "igareck-node-025",
+      "tag": "igareck-node-028",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -1232,7 +1347,7 @@
       }
     },
     {
-      "tag": "igareck-node-026",
+      "tag": "igareck-node-029",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -1267,7 +1382,7 @@
       }
     },
     {
-      "tag": "igareck-node-027",
+      "tag": "igareck-node-030",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -1301,12 +1416,81 @@
       }
     },
     {
-      "tag": "igareck-node-028",
+      "tag": "igareck-node-031",
       "protocol": "vless",
       "settings": {
         "vnext": [
           {
-            "address": "40.80.94.58",
+            "address": "wallweb-fae2.shipzo.tech",
+            "port": 443,
+            "users": [
+              {
+                "id": "6b08d5f8-26dc-4188-9367-08383530a4a2",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "ws",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
+        },
+        "wsSettings": {
+          "path": "/vless",
+          "headers": {}
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "wallweb-fae2.shipzo.tech",
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "igareck-node-032",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "wallweb-fae2.shipzo.tech",
+            "port": 443,
+            "users": [
+              {
+                "id": "6b08d5f8-26dc-4188-9367-08383530a4a2",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "ws",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
+        },
+        "wsSettings": {
+          "path": "/vless",
+          "headers": {}
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "wallweb-fae2.shipzo.tech"
+        }
+      }
+    },
+    {
+      "tag": "igareck-node-033",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "wallweb-fae2.shipzo.tech",
             "port": 443,
             "users": [
               {
@@ -1338,16 +1522,16 @@
       }
     },
     {
-      "tag": "igareck-node-029",
+      "tag": "igareck-node-034",
       "protocol": "vless",
       "settings": {
         "vnext": [
           {
-            "address": "audio.plumstatic.com",
+            "address": "40.80.94.58",
             "port": 443,
             "users": [
               {
-                "id": "eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf",
+                "id": "781d1198-acd2-4aa9-a823-6452b469a330",
                 "encryption": "none"
               }
             ]
@@ -1362,27 +1546,29 @@
           "dialerProxy": "fragment"
         },
         "wsSettings": {
-          "path": "/ws",
-          "headers": {}
+          "path": "/vless",
+          "headers": {
+            "Host": "wallweb-f078.shipzo.tech"
+          }
         },
         "security": "tls",
         "tlsSettings": {
-          "serverName": "audio.plumstatic.com",
+          "serverName": "wallweb-f078.shipzo.tech",
           "fingerprint": "chrome"
         }
       }
     },
     {
-      "tag": "igareck-node-030",
+      "tag": "igareck-node-035",
       "protocol": "vless",
       "settings": {
         "vnext": [
           {
-            "address": "audio.plumstatic.com",
+            "address": "wallweb-f078.shipzo.tech",
             "port": 443,
             "users": [
               {
-                "id": "eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf",
+                "id": "781d1198-acd2-4aa9-a823-6452b469a330",
                 "encryption": "none"
               }
             ]
@@ -1397,17 +1583,126 @@
           "dialerProxy": "fragment"
         },
         "wsSettings": {
-          "path": "/ws",
+          "path": "/vless",
           "headers": {}
         },
         "security": "tls",
         "tlsSettings": {
-          "serverName": "audio.plumstatic.com"
+          "serverName": "wallweb-f078.shipzo.tech",
+          "fingerprint": "chrome"
         }
       }
     },
     {
-      "tag": "igareck-node-031",
+      "tag": "igareck-node-036",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "wallweb-f078.shipzo.tech",
+            "port": 443,
+            "users": [
+              {
+                "id": "781d1198-acd2-4aa9-a823-6452b469a330",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "ws",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
+        },
+        "wsSettings": {
+          "path": "/vless",
+          "headers": {
+            "Host": "wallweb-f078.shipzo.tech"
+          }
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "wallweb-f078.shipzo.tech",
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "tag": "igareck-node-037",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "wallweb-f078.shipzo.tech",
+            "port": 443,
+            "users": [
+              {
+                "id": "781d1198-acd2-4aa9-a823-6452b469a330",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "ws",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
+        },
+        "wsSettings": {
+          "path": "/vless",
+          "headers": {
+            "Host": "wallweb-f078.shipzo.tech"
+          }
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "wallweb-f078.shipzo.tech",
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "igareck-node-038",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "wallweb-f078.shipzo.tech",
+            "port": 443,
+            "users": [
+              {
+                "id": "781d1198-acd2-4aa9-a823-6452b469a330",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "ws",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
+        },
+        "wsSettings": {
+          "path": "/vless",
+          "headers": {}
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "wallweb-f078.shipzo.tech"
+        }
+      }
+    },
+    {
+      "tag": "igareck-node-039",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -1442,7 +1737,7 @@
       }
     },
     {
-      "tag": "igareck-node-032",
+      "tag": "igareck-node-040",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -1476,7 +1771,7 @@
       }
     },
     {
-      "tag": "igareck-node-033",
+      "tag": "igareck-node-041",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -1511,7 +1806,7 @@
       }
     },
     {
-      "tag": "igareck-node-034",
+      "tag": "igareck-node-042",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -1545,16 +1840,16 @@
       }
     },
     {
-      "tag": "igareck-node-035",
+      "tag": "igareck-node-043",
       "protocol": "vless",
       "settings": {
         "vnext": [
           {
-            "address": "s3.plumstatic.com",
+            "address": "8.6.112.0",
             "port": 443,
             "users": [
               {
-                "id": "eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf",
+                "id": "2e52995e-daf9-55cf-8040-117616f60ef5",
                 "encryption": "none"
               }
             ]
@@ -1569,61 +1864,24 @@
           "dialerProxy": "fragment"
         },
         "wsSettings": {
-          "path": "/ws",
-          "headers": {}
+          "path": "/vless",
+          "headers": {
+            "Host": "pl1.v2less.site"
+          }
         },
         "security": "tls",
         "tlsSettings": {
-          "serverName": "s3.plumstatic.com",
-          "fingerprint": "chrome"
+          "serverName": "pl1.v2less.site"
         }
       }
     },
     {
-      "tag": "igareck-node-036",
+      "tag": "igareck-node-044",
       "protocol": "vless",
       "settings": {
         "vnext": [
           {
-            "address": "bdc5a0t.lt1.h1clayd.click",
-            "port": 443,
-            "users": [
-              {
-                "id": "891f0db1-7a8c-40b5-9c47-39f540e12c64",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "raw",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "rawSettings": {
-          "header": {
-            "type": "none"
-          }
-        },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "bdc5a0t.lt1.h1clayd.click",
-          "fingerprint": "firefox",
-          "publicKey": "I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo",
-          "shortId": "0b7a02ad3ef5b4e3"
-        }
-      }
-    },
-    {
-      "tag": "igareck-node-037",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "150.40.126.36",
+            "address": "150.40.126.35",
             "port": 443,
             "users": [
               {
@@ -1635,27 +1893,25 @@
         ]
       },
       "streamSettings": {
-        "network": "grpc",
+        "network": "xhttp",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
           "tcpKeepAliveInterval": 60
         },
-        "grpcSettings": {
-          "serviceName": "mobile.api.Event",
-          "multiMode": false
+        "xhttpSettings": {
+          "path": "/api/v1/media/upload/",
+          "host": "media-w7r2.sagereef.org",
+          "mode": "auto"
         },
         "security": "tls",
         "tlsSettings": {
-          "serverName": "static-7wpa.sagereef.org",
-          "fingerprint": "firefox",
-          "alpn": [
-            "h2"
-          ]
+          "serverName": "media-w7r2.sagereef.org",
+          "fingerprint": "firefox"
         }
       }
     },
     {
-      "tag": "igareck-node-038",
+      "tag": "igareck-node-045",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -1692,7 +1948,7 @@
       }
     },
     {
-      "tag": "igareck-node-039",
+      "tag": "igareck-node-046",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -1727,7 +1983,7 @@
       }
     },
     {
-      "tag": "igareck-node-040",
+      "tag": "igareck-node-047",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -1764,7 +2020,44 @@
       }
     },
     {
-      "tag": "igareck-node-041",
+      "tag": "igareck-node-048",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "cloudzy.tvbs747.eu.cc",
+            "port": 443,
+            "users": [
+              {
+                "id": "3efb8794-e226-4e87-a3df-0eddf5f5b17d",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "ws",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
+        },
+        "wsSettings": {
+          "path": "/vless",
+          "headers": {
+            "Host": "cloudzy.tvbs747.eu.cc"
+          }
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "cloudzy.tvbs747.eu.cc",
+          "fingerprint": "safari"
+        }
+      }
+    },
+    {
+      "tag": "igareck-node-049",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -1800,7 +2093,7 @@
       }
     },
     {
-      "tag": "igareck-node-042",
+      "tag": "igareck-node-050",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -1834,7 +2127,117 @@
       }
     },
     {
-      "tag": "igareck-node-043",
+      "tag": "igareck-node-051",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "170.114.52.2",
+            "port": 443,
+            "users": [
+              {
+                "id": "b19c62cc-f2c2-4895-aee1-978a0f58f8c8",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "ws",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
+        },
+        "wsSettings": {
+          "path": "/",
+          "headers": {
+            "Host": "matrix.phonicsindia.mobi"
+          }
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "matrix.phonicsindia.mobi"
+        }
+      }
+    },
+    {
+      "tag": "igareck-node-052",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "www.zoom.us",
+            "port": 443,
+            "users": [
+              {
+                "id": "b19c62cc-f2c2-4895-aee1-978a0f58f8c8",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "ws",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
+        },
+        "wsSettings": {
+          "path": "/",
+          "headers": {
+            "Host": "matrix.phonicsindia.mobi"
+          }
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "matrix.phonicsindia.mobi",
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "tag": "igareck-node-053",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "www.zoom.us",
+            "port": 443,
+            "users": [
+              {
+                "id": "b19c62cc-f2c2-4895-aee1-978a0f58f8c8",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "ws",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
+        },
+        "wsSettings": {
+          "path": "/",
+          "headers": {
+            "Host": "matrix.phonicsindia.mobi"
+          }
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "matrix.phonicsindia.mobi",
+          "fingerprint": "android"
+        }
+      }
+    },
+    {
+      "tag": "igareck-node-054",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -1868,451 +2271,16 @@
       }
     },
     {
-      "tag": "igareck-node-044",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "demsnp.welnax.ir",
-            "port": 2087,
-            "users": [
-              {
-                "id": "235a314a-d480-520e-fcd2-9820cc7b57b9",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "xhttp",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
-        },
-        "xhttpSettings": {
-          "path": "/945746c7d0",
-          "host": "demsnp.welnax.ir",
-          "mode": "auto",
-          "extra": {
-            "xPaddingBytes": "100-1000"
-          }
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "demsnp.welnax.ir",
-          "fingerprint": "chrome",
-          "alpn": [
-            "h2",
-            "http/1.1"
-          ]
-        }
-      }
-    },
-    {
-      "tag": "igareck-node-045",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "demsnp.welnax.ir",
-            "port": 2087,
-            "users": [
-              {
-                "id": "235a314a-d480-520e-fcd2-9820cc7b57b9",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "xhttp",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
-        },
-        "xhttpSettings": {
-          "path": "/945746c7d0"
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "demsnp.welnax.ir",
-          "fingerprint": "chrome"
-        }
-      }
-    },
-    {
-      "tag": "igareck-node-046",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "104.21.50.146",
-            "port": 2087,
-            "users": [
-              {
-                "id": "31824124-1c4b-fa74-1498-d265bc34eb18",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "xhttp",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
-        },
-        "xhttpSettings": {
-          "path": "/945746c7d0",
-          "host": "demsnp.welnax.ir",
-          "mode": "auto",
-          "extra": {
-            "xPaddingBytes": "100-1000"
-          }
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "demsnp.welnax.ir",
-          "fingerprint": "chrome",
-          "alpn": [
-            "h2",
-            "http/1.1"
-          ]
-        }
-      }
-    },
-    {
-      "tag": "igareck-node-047",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "172.67.207.3",
-            "port": 2087,
-            "users": [
-              {
-                "id": "31824124-1c4b-fa74-1498-d265bc34eb18",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "xhttp",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
-        },
-        "xhttpSettings": {
-          "path": "/945746c7d0",
-          "host": "demsnp.welnax.ir",
-          "mode": "auto",
-          "extra": {
-            "xPaddingBytes": "100-1000"
-          }
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "demsnp.welnax.ir",
-          "fingerprint": "unsafe",
-          "alpn": [
-            "h2",
-            "http/1.1"
-          ]
-        }
-      }
-    },
-    {
-      "tag": "igareck-node-048",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "172.67.207.3",
-            "port": 2087,
-            "users": [
-              {
-                "id": "31824124-1c4b-fa74-1498-d265bc34eb18",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "xhttp",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
-        },
-        "xhttpSettings": {
-          "path": "/945746c7d0"
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "demsnp.welnax.ir",
-          "fingerprint": "chrome"
-        }
-      }
-    },
-    {
-      "tag": "igareck-node-049",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "demsnp.welnax.ir",
-            "port": 2087,
-            "users": [
-              {
-                "id": "31824124-1c4b-fa74-1498-d265bc34eb18",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "xhttp",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
-        },
-        "xhttpSettings": {
-          "path": "/945746c7d0",
-          "host": "demsnp.welnax.ir",
-          "mode": "auto",
-          "extra": {
-            "xPaddingBytes": "100-1000"
-          }
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "demsnp.welnax.ir",
-          "fingerprint": "chrome",
-          "alpn": [
-            "h2",
-            "http/1.1"
-          ]
-        }
-      }
-    },
-    {
-      "tag": "igareck-node-050",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "172.67.207.3",
-            "port": 2087,
-            "users": [
-              {
-                "id": "4b4c75c8-d676-5215-e937-512446a5638b",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "xhttp",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
-        },
-        "xhttpSettings": {
-          "path": "/945746c7d0"
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "demsnp.welnax.ir",
-          "fingerprint": "chrome"
-        }
-      }
-    },
-    {
-      "tag": "igareck-node-051",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "demsnp.welnax.ir",
-            "port": 2087,
-            "users": [
-              {
-                "id": "4b4c75c8-d676-5215-e937-512446a5638b",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "xhttp",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
-        },
-        "xhttpSettings": {
-          "path": "/945746c7d0",
-          "host": "demsnp.welnax.ir",
-          "mode": "auto",
-          "extra": {
-            "xPaddingBytes": "100-1000"
-          }
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "demsnp.welnax.ir",
-          "fingerprint": "firefox",
-          "alpn": [
-            "h2",
-            "http/1.1"
-          ]
-        }
-      }
-    },
-    {
-      "tag": "igareck-node-052",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "demsnp.welnax.ir",
-            "port": 2087,
-            "users": [
-              {
-                "id": "4b4c75c8-d676-5215-e937-512446a5638b",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "xhttp",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
-        },
-        "xhttpSettings": {
-          "path": "/945746c7d0",
-          "host": "demsnp.welnax.ir",
-          "mode": "auto",
-          "extra": {
-            "xPaddingBytes": "100-1000"
-          }
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "demsnp.welnax.ir",
-          "fingerprint": "ios",
-          "alpn": [
-            "h2",
-            "http/1.1"
-          ]
-        }
-      }
-    },
-    {
-      "tag": "igareck-node-053",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "demsnp.welnax.ir",
-            "port": 2087,
-            "users": [
-              {
-                "id": "4b4c75c8-d676-5215-e937-512446a5638b",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "xhttp",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
-        },
-        "xhttpSettings": {
-          "path": "/945746c7d0",
-          "host": "demsnp.welnax.ir",
-          "mode": "auto",
-          "extra": {
-            "xPaddingBytes": "100-1000"
-          }
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "demsnp.welnax.ir",
-          "fingerprint": "safari",
-          "alpn": [
-            "h2",
-            "http/1.1"
-          ]
-        }
-      }
-    },
-    {
-      "tag": "igareck-node-054",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "104.21.50.146",
-            "port": 2087,
-            "users": [
-              {
-                "id": "6e19662f-5f17-187a-5675-3d09fd6e2d21",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "xhttp",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
-        },
-        "xhttpSettings": {
-          "path": "/945746c7d0",
-          "host": "demsnp.welnax.ir",
-          "mode": "auto",
-          "extra": {
-            "xPaddingBytes": "100-1000"
-          }
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "demsnp.welnax.ir",
-          "fingerprint": "unsafe",
-          "alpn": [
-            "h2",
-            "http/1.1"
-          ]
-        }
-      }
-    },
-    {
       "tag": "igareck-node-055",
       "protocol": "vless",
       "settings": {
         "vnext": [
           {
-            "address": "104.21.50.146",
-            "port": 2087,
+            "address": "153.51.169.98",
+            "port": 443,
             "users": [
               {
-                "id": "6e19662f-5f17-187a-5675-3d09fd6e2d21",
+                "id": "93cd9d9c-5cb8-4377-8604-0c366d424282",
                 "encryption": "none"
               }
             ]
@@ -2326,21 +2294,13 @@
           "tcpKeepAliveInterval": 60
         },
         "xhttpSettings": {
-          "path": "/945746c7d0",
-          "host": "demsnp.welnax.ir",
-          "mode": "auto",
-          "extra": {
-            "xPaddingBytes": "100-1000"
-          }
+          "path": "/api/v1/media/upload/",
+          "mode": "auto"
         },
         "security": "tls",
         "tlsSettings": {
-          "serverName": "demsnp.welnax.ir",
-          "fingerprint": "chrome",
-          "alpn": [
-            "h2",
-            "http/1.1"
-          ]
+          "serverName": "ybs5.santexsaratov.com",
+          "fingerprint": "qq"
         }
       }
     },
@@ -2350,11 +2310,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "104.21.50.146",
-            "port": 2087,
+            "address": "fcbda2g.ch1.h1clayd.click",
+            "port": 443,
             "users": [
               {
-                "id": "6e19662f-5f17-187a-5675-3d09fd6e2d21",
+                "id": "e3a5bf36-5607-4fc7-bd56-a11d335e204b",
                 "encryption": "none"
               }
             ]
@@ -2362,18 +2322,22 @@
         ]
       },
       "streamSettings": {
-        "network": "xhttp",
+        "network": "grpc",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
           "tcpKeepAliveInterval": 60
         },
-        "xhttpSettings": {
-          "path": "/945746c7d0"
+        "grpcSettings": {
+          "serviceName": "e5095a920705",
+          "multiMode": false
         },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "demsnp.welnax.ir",
-          "fingerprint": "chrome"
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "fcbda2g.ch1.h1clayd.click",
+          "fingerprint": "safari",
+          "publicKey": "4-wFukWF_9gseyS__CzzRXpnMDXFQUVUGoMVzipFQjk",
+          "shortId": "382b3627f689eb99",
+          "spiderX": "/"
         }
       }
     },
@@ -2387,7 +2351,7 @@
             "port": 2087,
             "users": [
               {
-                "id": "6e19662f-5f17-187a-5675-3d09fd6e2d21",
+                "id": "31824124-1c4b-fa74-1498-d265bc34eb18",
                 "encryption": "none"
               }
             ]
@@ -2429,7 +2393,7 @@
             "port": 2087,
             "users": [
               {
-                "id": "6e19662f-5f17-187a-5675-3d09fd6e2d21",
+                "id": "4b4c75c8-d676-5215-e937-512446a5638b",
                 "encryption": "none"
               }
             ]
@@ -2444,11 +2408,7 @@
         },
         "xhttpSettings": {
           "path": "/945746c7d0",
-          "host": "demsnp.welnax.ir",
-          "mode": "auto",
-          "extra": {
-            "xPaddingBytes": "100-1000"
-          }
+          "host": "demsnp.welnax.ir"
         },
         "security": "tls",
         "tlsSettings": {
@@ -2471,7 +2431,7 @@
             "port": 2087,
             "users": [
               {
-                "id": "6e19662f-5f17-187a-5675-3d09fd6e2d21",
+                "id": "4b4c75c8-d676-5215-e937-512446a5638b",
                 "encryption": "none"
               }
             ]
@@ -2495,7 +2455,7 @@
         "security": "tls",
         "tlsSettings": {
           "serverName": "demsnp.welnax.ir",
-          "fingerprint": "chrome",
+          "fingerprint": "edge",
           "alpn": [
             "h2",
             "http/1.1"
@@ -2509,43 +2469,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "demsnp.welnax.ir",
+            "address": "104.21.50.146",
             "port": 2087,
             "users": [
               {
                 "id": "6e19662f-5f17-187a-5675-3d09fd6e2d21",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "xhttp",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
-        },
-        "xhttpSettings": {
-          "path": "/945746c7d0",
-          "host": "demsnp.welnax.ir",
-          "mode": "auto"
-        },
-        "security": "tls",
-        "tlsSettings": {}
-      }
-    },
-    {
-      "tag": "igareck-node-061",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "demsnp.welnax.ir",
-            "port": 2087,
-            "users": [
-              {
-                "id": "cf333cda-0935-5b11-3b59-2617f7f59afd",
                 "encryption": "none"
               }
             ]
@@ -2569,7 +2497,7 @@
         "security": "tls",
         "tlsSettings": {
           "serverName": "demsnp.welnax.ir",
-          "fingerprint": "chrome",
+          "fingerprint": "unsafe",
           "alpn": [
             "h2",
             "http/1.1"
@@ -2578,16 +2506,16 @@
       }
     },
     {
-      "tag": "igareck-node-062",
+      "tag": "igareck-node-061",
       "protocol": "vless",
       "settings": {
         "vnext": [
           {
-            "address": "93.189.231.58",
+            "address": "2.27.12.161",
             "port": 443,
             "users": [
               {
-                "id": "IMBAVPN_ebe820b6_1_2",
+                "id": "1b62ebfb-0329-42c5-b26c-358c9efa8a14",
                 "encryption": "none",
                 "flow": "xtls-rprx-vision"
               }
@@ -2607,15 +2535,89 @@
             "type": "none"
           }
         },
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "www.bing.com",
+          "fingerprint": "firefox",
+          "publicKey": "6B80eGvZTu3nok29MYn4INX5PGYYreEMi_Y6uuxVaBA",
+          "shortId": "be7988e8"
+        }
+      }
+    },
+    {
+      "tag": "igareck-node-062",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "50.7.95.195",
+            "port": 443,
+            "users": [
+              {
+                "id": "eb6f652f-ea57-4058-9b00-ab765cd695a0",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "grpc",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60
+        },
+        "grpcSettings": {
+          "serviceName": "tronglob.api.v1.Media",
+          "multiMode": false
+        },
         "security": "tls",
         "tlsSettings": {
-          "serverName": "93.189.231.58",
-          "fingerprint": "chrome"
+          "serverName": "app.tronglob3.net",
+          "fingerprint": "firefox",
+          "alpn": [
+            "h2",
+            "http/1.1"
+          ]
         }
       }
     },
     {
       "tag": "igareck-node-063",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "50.7.95.195",
+            "port": 443,
+            "users": [
+              {
+                "id": "eb6f652f-ea57-4058-9b00-ab765cd695a0",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "grpc",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60
+        },
+        "grpcSettings": {
+          "serviceName": "tronglob.api.v1.Media",
+          "multiMode": false
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "app.tronglob3.net",
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "tag": "igareck-node-064",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -2650,7 +2652,7 @@
       }
     },
     {
-      "tag": "igareck-node-064",
+      "tag": "igareck-node-065",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -2684,7 +2686,7 @@
       }
     },
     {
-      "tag": "igareck-node-065",
+      "tag": "igareck-node-066",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -2719,7 +2721,7 @@
       }
     },
     {
-      "tag": "igareck-node-066",
+      "tag": "igareck-node-067",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -2753,7 +2755,7 @@
       }
     },
     {
-      "tag": "igareck-node-067",
+      "tag": "igareck-node-068",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -2783,43 +2785,6 @@
         "tlsSettings": {
           "serverName": "lond-1.turbo-tunnel.com",
           "fingerprint": "firefox"
-        }
-      }
-    },
-    {
-      "tag": "igareck-node-068",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "lond-1.turbo-tunnel.com",
-            "port": 443,
-            "users": [
-              {
-                "id": "afaa13a7-f578-4d29-9396-caf1cc7fe49b",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "grpc",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
-        },
-        "grpcSettings": {
-          "serviceName": "assets0949de8b9829",
-          "multiMode": false
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "lond-1.turbo-tunnel.com",
-          "fingerprint": "chrome",
-          "alpn": [
-            "h2"
-          ]
         }
       }
     },
@@ -2898,11 +2863,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "res.plumstatic.com",
+            "address": "content.plumstatic.com",
             "port": 443,
             "users": [
               {
-                "id": "397ed0a1-5afd-472b-b3d8-3112146bceef",
+                "id": "eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf",
                 "encryption": "none"
               }
             ]
@@ -2918,11 +2883,14 @@
         },
         "wsSettings": {
           "path": "/ws",
-          "headers": {}
+          "headers": {
+            "Host": "content.plumstatic.com"
+          }
         },
         "security": "tls",
         "tlsSettings": {
-          "serverName": "res.plumstatic.com"
+          "serverName": "content.plumstatic.com",
+          "fingerprint": "chrome"
         }
       }
     },
@@ -2952,9 +2920,7 @@
         },
         "wsSettings": {
           "path": "/ws",
-          "headers": {
-            "Host": "content.plumstatic.com"
-          }
+          "headers": {}
         },
         "security": "tls",
         "tlsSettings": {
@@ -2993,557 +2959,12 @@
         },
         "security": "tls",
         "tlsSettings": {
-          "serverName": "content.plumstatic.com",
-          "fingerprint": "chrome"
-        }
-      }
-    },
-    {
-      "tag": "igareck-node-074",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "content.plumstatic.com",
-            "port": 443,
-            "users": [
-              {
-                "id": "eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "ws",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "wsSettings": {
-          "path": "/ws",
-          "headers": {}
-        },
-        "security": "tls",
-        "tlsSettings": {
           "serverName": "content.plumstatic.com"
         }
       }
     },
     {
-      "tag": "igareck-node-075",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "104.224.47.144",
-            "port": 443,
-            "users": [
-              {
-                "id": "3fca127d-f515-4afe-8742-32478fc784e4",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "raw",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "rawSettings": {
-          "header": {
-            "type": "none"
-          }
-        },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "crops-video.download",
-          "fingerprint": "firefox",
-          "publicKey": "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc"
-        }
-      }
-    },
-    {
-      "tag": "igareck-node-076",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "qqqqqqq.33-02.kdns.fr",
-            "port": 443,
-            "users": [
-              {
-                "id": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "httpupgrade",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "httpupgradeSettings": {
-          "path": "/WszDPCAg5aSGUcUART0iRzqa"
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "qqqqqqq.33-02.kdns.fr",
-          "fingerprint": "chrome"
-        }
-      }
-    },
-    {
-      "tag": "igareck-node-077",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "8.6.112.0",
-            "port": 443,
-            "users": [
-              {
-                "id": "320d3e8e-59d7-4389-90cf-da4a9be248bf",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "ws",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "wsSettings": {
-          "path": "/",
-          "headers": {
-            "Host": "worker3.gogimi1942.workers.dev"
-          }
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
-      "tag": "igareck-node-078",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "104.17.111.164",
-            "port": 2096,
-            "users": [
-              {
-                "id": "2ff4039e-7c80-4cbf-97ac-2a1da573199a",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "ws",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "wsSettings": {
-          "path": "/",
-          "headers": {
-            "Host": "proxytunnel-5h3.pages.dev"
-          }
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "proxytunnel-5h3.pages.dev",
-          "fingerprint": "chrome"
-        }
-      }
-    },
-    {
-      "tag": "igareck-node-079",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "104.20.30.190",
-            "port": 2053,
-            "users": [
-              {
-                "id": "2ff4039e-7c80-4cbf-97ac-2a1da573199a",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "ws",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "wsSettings": {
-          "path": "/",
-          "headers": {
-            "Host": "proxytunnel-dze.pages.dev"
-          }
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "proxytunnel-dze.pages.dev",
-          "fingerprint": "chrome"
-        }
-      }
-    },
-    {
-      "tag": "igareck-node-080",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "104.20.0.89",
-            "port": 2053,
-            "users": [
-              {
-                "id": "5f4e9bd0-4c9a-416b-92c3-ca43174728de",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "ws",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "wsSettings": {
-          "path": "/",
-          "headers": {
-            "Host": "farsnewsir.pages.dev"
-          }
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "farsnewsir.pages.dev",
-          "fingerprint": "safari"
-        }
-      }
-    },
-    {
-      "tag": "igareck-node-081",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "104.20.0.89",
-            "port": 2053,
-            "users": [
-              {
-                "id": "5f4e9bd0-4c9a-416b-92c3-ca43174728de",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "ws",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "wsSettings": {
-          "path": "/",
-          "headers": {
-            "Host": "farsnewsir.pages.dev"
-          }
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "farsnewsir.pages.dev",
-          "fingerprint": "chrome"
-        }
-      }
-    },
-    {
-      "tag": "igareck-node-082",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "104.20.0.89",
-            "port": 2053,
-            "users": [
-              {
-                "id": "5f4e9bd0-4c9a-416b-92c3-ca43174728de",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "ws",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "wsSettings": {
-          "path": "/fp=firefox",
-          "headers": {
-            "Host": "farsnewsir.pages.dev"
-          }
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "farsnewsir.pages.dev"
-        }
-      }
-    },
-    {
-      "tag": "igareck-node-083",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "104.20.0.89",
-            "port": 2053,
-            "users": [
-              {
-                "id": "5f4e9bd0-4c9a-416b-92c3-ca43174728de",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "ws",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "wsSettings": {
-          "path": "/?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560",
-          "headers": {
-            "Host": "farsnewsir.pages.dev"
-          }
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "farsnewsir.pages.dev",
-          "fingerprint": "chrome"
-        }
-      }
-    },
-    {
-      "tag": "igareck-node-084",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "104.20.0.89",
-            "port": 2053,
-            "users": [
-              {
-                "id": "5f4e9bd0-4c9a-416b-92c3-ca43174728de",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "ws",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "wsSettings": {
-          "path": "/",
-          "headers": {
-            "Host": "farsnewsir.pages.dev"
-          }
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "farsnewsir.pages.dev"
-        }
-      }
-    },
-    {
-      "tag": "igareck-node-085",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "104.20.0.89",
-            "port": 2053,
-            "users": [
-              {
-                "id": "5f4e9bd0-4c9a-416b-92c3-ca43174728de",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "ws",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "wsSettings": {
-          "path": "/",
-          "headers": {
-            "Host": "farsnewsir.pages.dev"
-          }
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "fingerprint": "chrome"
-        }
-      }
-    },
-    {
-      "tag": "igareck-node-086",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "104.20.0.89",
-            "port": 2053,
-            "users": [
-              {
-                "id": "5f4e9bd0-4c9a-416b-92c3-ca43174728de",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "ws",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "wsSettings": {
-          "path": "/",
-          "headers": {
-            "Host": "farsnewsir.pages.dev"
-          }
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "fingerprint": "edge"
-        }
-      }
-    },
-    {
-      "tag": "igareck-node-087",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "104.20.0.89",
-            "port": 2053,
-            "users": [
-              {
-                "id": "5f4e9bd0-4c9a-416b-92c3-ca43174728de",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "ws",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "wsSettings": {
-          "path": "/",
-          "headers": {
-            "Host": "farsnewsir.pages.dev"
-          }
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
-      "tag": "igareck-node-088",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "104.20.0.89",
-            "port": 2053,
-            "users": [
-              {
-                "id": "5f4e9bd0-4c9a-416b-92c3-ca43174728de",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "ws",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "wsSettings": {
-          "path": "/",
-          "headers": {
-            "Host": "farsnewsir.pages.dev"
-          }
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "farsnewsir.pages.dev",
-          "fingerprint": "edge"
-        }
-      }
-    },
-    {
-      "tag": "igareck-node-089",
+      "tag": "igareck-node-074",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -3580,7 +3001,7 @@
       }
     },
     {
-      "tag": "igareck-node-090",
+      "tag": "igareck-node-075",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -3604,19 +3025,20 @@
           "dialerProxy": "fragment"
         },
         "wsSettings": {
-          "path": "/?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=512",
+          "path": "/",
           "headers": {
             "Host": "farsnewsir.pages.dev"
           }
         },
         "security": "tls",
         "tlsSettings": {
-          "serverName": "farsnewsir.pages.dev"
+          "serverName": "farsnewsir.pages.dev",
+          "fingerprint": "safari"
         }
       }
     },
     {
-      "tag": "igareck-node-091",
+      "tag": "igareck-node-076",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -3640,7 +3062,44 @@
           "dialerProxy": "fragment"
         },
         "wsSettings": {
-          "path": "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET",
+          "path": "/",
+          "headers": {
+            "Host": "farsnewsir.pages.dev"
+          }
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "farsnewsir.pages.dev",
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "igareck-node-077",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "104.20.0.89",
+            "port": 2053,
+            "users": [
+              {
+                "id": "5f4e9bd0-4c9a-416b-92c3-ca43174728de",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "ws",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
+        },
+        "wsSettings": {
+          "path": "/fp=firefox",
           "headers": {
             "Host": "farsnewsir.pages.dev"
           }
@@ -3652,7 +3111,43 @@
       }
     },
     {
-      "tag": "igareck-node-092",
+      "tag": "igareck-node-078",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "104.20.0.89",
+            "port": 2053,
+            "users": [
+              {
+                "id": "5f4e9bd0-4c9a-416b-92c3-ca43174728de",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "ws",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
+        },
+        "wsSettings": {
+          "path": "/",
+          "headers": {
+            "Host": "farsnewsir.pages.dev"
+          }
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "farsnewsir.pages.dev"
+        }
+      }
+    },
+    {
+      "tag": "igareck-node-079",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -3689,7 +3184,7 @@
       }
     },
     {
-      "tag": "igareck-node-093",
+      "tag": "igareck-node-080",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -3726,7 +3221,7 @@
       }
     },
     {
-      "tag": "igareck-node-094",
+      "tag": "igareck-node-081",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -3763,13 +3258,49 @@
       }
     },
     {
-      "tag": "igareck-node-095",
+      "tag": "igareck-node-082",
       "protocol": "vless",
       "settings": {
         "vnext": [
           {
-            "address": "104.16.218.241",
-            "port": 2087,
+            "address": "104.20.0.89",
+            "port": 2053,
+            "users": [
+              {
+                "id": "5f4e9bd0-4c9a-416b-92c3-ca43174728de",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "ws",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
+        },
+        "wsSettings": {
+          "path": "/",
+          "headers": {
+            "Host": "farsnewsir.pages.dev"
+          }
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "tag": "igareck-node-083",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "104.17.106.63",
+            "port": 2053,
             "users": [
               {
                 "id": "2ff4039e-7c80-4cbf-97ac-2a1da573199a",
@@ -3789,18 +3320,310 @@
         "wsSettings": {
           "path": "/",
           "headers": {
-            "Host": "proxytunnel-5xs.pages.dev"
+            "Host": "proxytunnel-ndm.pages.dev"
           }
         },
         "security": "tls",
         "tlsSettings": {
-          "serverName": "proxytunnel-5xs.pages.dev",
+          "serverName": "proxytunnel-ndm.pages.dev",
           "fingerprint": "chrome"
         }
       }
     },
     {
-      "tag": "igareck-node-096",
+      "tag": "igareck-node-084",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "104.17.111.164",
+            "port": 2096,
+            "users": [
+              {
+                "id": "2ff4039e-7c80-4cbf-97ac-2a1da573199a",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "ws",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
+        },
+        "wsSettings": {
+          "path": "/",
+          "headers": {
+            "Host": "proxytunnel-5h3.pages.dev"
+          }
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "proxytunnel-5h3.pages.dev",
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "igareck-node-085",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "104.20.30.190",
+            "port": 2053,
+            "users": [
+              {
+                "id": "2ff4039e-7c80-4cbf-97ac-2a1da573199a",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "ws",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
+        },
+        "wsSettings": {
+          "path": "/",
+          "headers": {
+            "Host": "proxytunnel-dze.pages.dev"
+          }
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "proxytunnel-dze.pages.dev",
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "igareck-node-086",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "104.20.0.89",
+            "port": 2053,
+            "users": [
+              {
+                "id": "5f4e9bd0-4c9a-416b-92c3-ca43174728de",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "ws",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
+        },
+        "wsSettings": {
+          "path": "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET",
+          "headers": {
+            "Host": "farsnewsir.pages.dev"
+          }
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "farsnewsir.pages.dev",
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "igareck-node-087",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "104.20.0.89",
+            "port": 2053,
+            "users": [
+              {
+                "id": "5f4e9bd0-4c9a-416b-92c3-ca43174728de",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "ws",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
+        },
+        "wsSettings": {
+          "path": "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET",
+          "headers": {
+            "Host": "farsnewsir.pages.dev"
+          }
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "farsnewsir.pages.dev"
+        }
+      }
+    },
+    {
+      "tag": "igareck-node-088",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "104.20.0.89",
+            "port": 2053,
+            "users": [
+              {
+                "id": "5f4e9bd0-4c9a-416b-92c3-ca43174728de",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "ws",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
+        },
+        "wsSettings": {
+          "path": "/?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560",
+          "headers": {
+            "Host": "farsnewsir.pages.dev"
+          }
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "farsnewsir.pages.dev",
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "igareck-node-089",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "104.20.0.89",
+            "port": 2053,
+            "users": [
+              {
+                "id": "5f4e9bd0-4c9a-416b-92c3-ca43174728de",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "ws",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
+        },
+        "wsSettings": {
+          "path": "/?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=512",
+          "headers": {
+            "Host": "farsnewsir.pages.dev"
+          }
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "farsnewsir.pages.dev"
+        }
+      }
+    },
+    {
+      "tag": "igareck-node-090",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "104.20.0.89",
+            "port": 2053,
+            "users": [
+              {
+                "id": "5f4e9bd0-4c9a-416b-92c3-ca43174728de",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "ws",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
+        },
+        "wsSettings": {
+          "path": "/",
+          "headers": {
+            "Host": "farsnewsir.pages.dev"
+          }
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "igareck-node-091",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "104.20.0.89",
+            "port": 2053,
+            "users": [
+              {
+                "id": "5f4e9bd0-4c9a-416b-92c3-ca43174728de",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "ws",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
+        },
+        "wsSettings": {
+          "path": "/",
+          "headers": {
+            "Host": "farsnewsir.pages.dev"
+          }
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "fingerprint": "edge"
+        }
+      }
+    },
+    {
+      "tag": "igareck-node-092",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -3837,7 +3660,44 @@
       }
     },
     {
-      "tag": "igareck-node-097",
+      "tag": "igareck-node-093",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "104.17.168.121",
+            "port": 2096,
+            "users": [
+              {
+                "id": "2ff4039e-7c80-4cbf-97ac-2a1da573199a",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "ws",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
+        },
+        "wsSettings": {
+          "path": "/",
+          "headers": {
+            "Host": "proxytunnel-dc5.pages.dev"
+          }
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "proxytunnel-dc5.pages.dev",
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "igareck-node-094",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -3874,44 +3734,7 @@
       }
     },
     {
-      "tag": "igareck-node-098",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "172.66.208.49",
-            "port": 8443,
-            "users": [
-              {
-                "id": "2ff4039e-7c80-4cbf-97ac-2a1da573199a",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "ws",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "wsSettings": {
-          "path": "/",
-          "headers": {
-            "Host": "proxytunnel-b10.pages.dev"
-          }
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "proxytunnel-b10.pages.dev",
-          "fingerprint": "chrome"
-        }
-      }
-    },
-    {
-      "tag": "igareck-node-099",
+      "tag": "igareck-node-095",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -3943,6 +3766,154 @@
         "security": "tls",
         "tlsSettings": {
           "serverName": "proxytunnel-bv3.pages.dev",
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "igareck-node-096",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "104.17.171.100",
+            "port": 8443,
+            "users": [
+              {
+                "id": "2ff4039e-7c80-4cbf-97ac-2a1da573199a",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "ws",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
+        },
+        "wsSettings": {
+          "path": "/",
+          "headers": {
+            "Host": "proxytunnel-6io.pages.dev"
+          }
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "proxytunnel-6io.pages.dev",
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "igareck-node-097",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "104.19.46.172",
+            "port": 443,
+            "users": [
+              {
+                "id": "2ff4039e-7c80-4cbf-97ac-2a1da573199a",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "ws",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
+        },
+        "wsSettings": {
+          "path": "/",
+          "headers": {
+            "Host": "proxytunnel-4j6.pages.dev"
+          }
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "proxytunnel-4j6.pages.dev",
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "igareck-node-098",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "172.66.129.178",
+            "port": 2083,
+            "users": [
+              {
+                "id": "2ff4039e-7c80-4cbf-97ac-2a1da573199a",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "ws",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
+        },
+        "wsSettings": {
+          "path": "/",
+          "headers": {
+            "Host": "proxytunnel-d2t.pages.dev"
+          }
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "proxytunnel-d2t.pages.dev",
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "igareck-node-099",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "172.66.208.49",
+            "port": 8443,
+            "users": [
+              {
+                "id": "2ff4039e-7c80-4cbf-97ac-2a1da573199a",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "ws",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
+        },
+        "wsSettings": {
+          "path": "/",
+          "headers": {
+            "Host": "proxytunnel-b10.pages.dev"
+          }
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "proxytunnel-b10.pages.dev",
           "fingerprint": "chrome"
         }
       }
@@ -3993,6 +3964,84 @@
       "settings": {
         "vnext": [
           {
+            "address": "188.114.98.0",
+            "port": 443,
+            "users": [
+              {
+                "id": "5f4e9bd0-4c9a-416b-92c3-ca43174728de",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "ws",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
+        },
+        "wsSettings": {
+          "path": "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET",
+          "headers": {
+            "Host": "farsnewsir.pages.dev"
+          }
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "farsnewsir.pages.dev",
+          "alpn": [
+            "http/1.1"
+          ]
+        }
+      }
+    },
+    {
+      "tag": "igareck-node-102",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "188.114.98.0",
+            "port": 443,
+            "users": [
+              {
+                "id": "5f4e9bd0-4c9a-416b-92c3-ca43174728de",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "ws",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
+        },
+        "wsSettings": {
+          "path": "/",
+          "headers": {
+            "Host": "farsnewsir.pages.dev"
+          }
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "farsnewsir.pages.dev",
+          "alpn": [
+            "http/1.1"
+          ]
+        }
+      }
+    },
+    {
+      "tag": "igareck-node-103",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
             "address": "104.16.205.223",
             "port": 2096,
             "users": [
@@ -4025,13 +4074,13 @@
       }
     },
     {
-      "tag": "igareck-node-102",
+      "tag": "igareck-node-104",
       "protocol": "vless",
       "settings": {
         "vnext": [
           {
-            "address": "104.19.42.140",
-            "port": 2083,
+            "address": "104.16.218.241",
+            "port": 2087,
             "users": [
               {
                 "id": "2ff4039e-7c80-4cbf-97ac-2a1da573199a",
@@ -4051,27 +4100,27 @@
         "wsSettings": {
           "path": "/",
           "headers": {
-            "Host": "proxytunnel-5w4.pages.dev"
+            "Host": "proxytunnel-5xs.pages.dev"
           }
         },
         "security": "tls",
         "tlsSettings": {
-          "serverName": "proxytunnel-5w4.pages.dev",
+          "serverName": "proxytunnel-5xs.pages.dev",
           "fingerprint": "chrome"
         }
       }
     },
     {
-      "tag": "igareck-node-103",
+      "tag": "igareck-node-105",
       "protocol": "vless",
       "settings": {
         "vnext": [
           {
-            "address": "188.114.98.0",
+            "address": "104.17.140.203",
             "port": 443,
             "users": [
               {
-                "id": "5f4e9bd0-4c9a-416b-92c3-ca43174728de",
+                "id": "2ff4039e-7c80-4cbf-97ac-2a1da573199a",
                 "encryption": "none"
               }
             ]
@@ -4088,90 +4137,13 @@
         "wsSettings": {
           "path": "/",
           "headers": {
-            "Host": "farsnewsir.pages.dev"
+            "Host": "proxytunnel-9yi.pages.dev"
           }
         },
         "security": "tls",
         "tlsSettings": {
-          "serverName": "farsnewsir.pages.dev",
+          "serverName": "proxytunnel-9yi.pages.dev",
           "fingerprint": "chrome"
-        }
-      }
-    },
-    {
-      "tag": "igareck-node-104",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "188.114.98.0",
-            "port": 443,
-            "users": [
-              {
-                "id": "5f4e9bd0-4c9a-416b-92c3-ca43174728de",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "ws",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "wsSettings": {
-          "path": "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET",
-          "headers": {
-            "Host": "farsnewsir.pages.dev"
-          }
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "farsnewsir.pages.dev",
-          "fingerprint": "chrome"
-        }
-      }
-    },
-    {
-      "tag": "igareck-node-105",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "188.114.98.0",
-            "port": 443,
-            "users": [
-              {
-                "id": "5f4e9bd0-4c9a-416b-92c3-ca43174728de",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "ws",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "wsSettings": {
-          "path": "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET",
-          "headers": {
-            "Host": "farsnewsir.pages.dev"
-          }
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "farsnewsir.pages.dev",
-          "fingerprint": "chrome",
-          "alpn": [
-            "http/1.1"
-          ]
         }
       }
     },
@@ -4181,11 +4153,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "188.114.98.0",
+            "address": "104.19.57.92",
             "port": 443,
             "users": [
               {
-                "id": "5f4e9bd0-4c9a-416b-92c3-ca43174728de",
+                "id": "2ff4039e-7c80-4cbf-97ac-2a1da573199a",
                 "encryption": "none"
               }
             ]
@@ -4200,18 +4172,15 @@
           "dialerProxy": "fragment"
         },
         "wsSettings": {
-          "path": "/?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560",
+          "path": "/",
           "headers": {
-            "Host": "farsnewsir.pages.dev"
+            "Host": "proxytunnel-e5i.pages.dev"
           }
         },
         "security": "tls",
         "tlsSettings": {
-          "serverName": "farsnewsir.pages.dev",
-          "fingerprint": "chrome",
-          "alpn": [
-            "http/1.1"
-          ]
+          "serverName": "proxytunnel-e5i.pages.dev",
+          "fingerprint": "chrome"
         }
       }
     },
@@ -4248,10 +4217,7 @@
         "security": "tls",
         "tlsSettings": {
           "serverName": "farsnewsir.pages.dev",
-          "fingerprint": "chrome",
-          "alpn": [
-            "http/1.1"
-          ]
+          "fingerprint": "chrome"
         }
       }
     },
@@ -4280,7 +4246,7 @@
           "dialerProxy": "fragment"
         },
         "wsSettings": {
-          "path": "/fp=unsafe",
+          "path": "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET",
           "headers": {
             "Host": "farsnewsir.pages.dev"
           }
@@ -4288,10 +4254,7 @@
         "security": "tls",
         "tlsSettings": {
           "serverName": "farsnewsir.pages.dev",
-          "fingerprint": "chrome",
-          "alpn": [
-            "http/1.1"
-          ]
+          "fingerprint": "chrome"
         }
       }
     },
@@ -4320,7 +4283,7 @@
           "dialerProxy": "fragment"
         },
         "wsSettings": {
-          "path": "?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560",
+          "path": "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET",
           "headers": {
             "Host": "farsnewsir.pages.dev"
           }
@@ -4360,7 +4323,7 @@
           "dialerProxy": "fragment"
         },
         "wsSettings": {
-          "path": "/fp=unsafe",
+          "path": "/?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560",
           "headers": {
             "Host": "farsnewsir.pages.dev"
           }
@@ -4368,6 +4331,7 @@
         "security": "tls",
         "tlsSettings": {
           "serverName": "farsnewsir.pages.dev",
+          "fingerprint": "chrome",
           "alpn": [
             "http/1.1"
           ]
@@ -4399,14 +4363,18 @@
           "dialerProxy": "fragment"
         },
         "wsSettings": {
-          "path": "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET",
+          "path": "/",
           "headers": {
             "Host": "farsnewsir.pages.dev"
           }
         },
         "security": "tls",
         "tlsSettings": {
-          "serverName": "farsnewsir.pages.dev"
+          "serverName": "farsnewsir.pages.dev",
+          "fingerprint": "chrome",
+          "alpn": [
+            "http/1.1"
+          ]
         }
       }
     },
@@ -4435,14 +4403,18 @@
           "dialerProxy": "fragment"
         },
         "wsSettings": {
-          "path": "/?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560",
+          "path": "/fp=unsafe",
           "headers": {
             "Host": "farsnewsir.pages.dev"
           }
         },
         "security": "tls",
         "tlsSettings": {
-          "serverName": "farsnewsir.pages.dev"
+          "serverName": "farsnewsir.pages.dev",
+          "fingerprint": "chrome",
+          "alpn": [
+            "http/1.1"
+          ]
         }
       }
     },
@@ -4471,7 +4443,7 @@
           "dialerProxy": "fragment"
         },
         "wsSettings": {
-          "path": "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET",
+          "path": "?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560",
           "headers": {
             "Host": "farsnewsir.pages.dev"
           }
@@ -4479,6 +4451,7 @@
         "security": "tls",
         "tlsSettings": {
           "serverName": "farsnewsir.pages.dev",
+          "fingerprint": "chrome",
           "alpn": [
             "http/1.1"
           ]
@@ -4510,7 +4483,7 @@
           "dialerProxy": "fragment"
         },
         "wsSettings": {
-          "path": "/?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560",
+          "path": "/fp=unsafe",
           "headers": {
             "Host": "farsnewsir.pages.dev"
           }
@@ -4549,7 +4522,115 @@
           "dialerProxy": "fragment"
         },
         "wsSettings": {
+          "path": "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET",
+          "headers": {
+            "Host": "farsnewsir.pages.dev"
+          }
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "farsnewsir.pages.dev"
+        }
+      }
+    },
+    {
+      "tag": "igareck-node-116",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "188.114.98.0",
+            "port": 443,
+            "users": [
+              {
+                "id": "5f4e9bd0-4c9a-416b-92c3-ca43174728de",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "ws",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
+        },
+        "wsSettings": {
+          "path": "/?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560",
+          "headers": {
+            "Host": "farsnewsir.pages.dev"
+          }
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "farsnewsir.pages.dev"
+        }
+      }
+    },
+    {
+      "tag": "igareck-node-117",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "188.114.98.0",
+            "port": 443,
+            "users": [
+              {
+                "id": "5f4e9bd0-4c9a-416b-92c3-ca43174728de",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "ws",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
+        },
+        "wsSettings": {
           "path": "/",
+          "headers": {
+            "Host": "farsnewsir.pages.dev"
+          }
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "farsnewsir.pages.dev"
+        }
+      }
+    },
+    {
+      "tag": "igareck-node-118",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "188.114.98.0",
+            "port": 443,
+            "users": [
+              {
+                "id": "5f4e9bd0-4c9a-416b-92c3-ca43174728de",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "ws",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
+        },
+        "wsSettings": {
+          "path": "/?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560",
           "headers": {
             "Host": "farsnewsir.pages.dev"
           }
@@ -4564,7 +4645,118 @@
       }
     },
     {
-      "tag": "igareck-node-116",
+      "tag": "igareck-node-119",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "104.20.0.89",
+            "port": 2053,
+            "users": [
+              {
+                "id": "5f4e9bd0-4c9a-416b-92c3-ca43174728de",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "ws",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
+        },
+        "wsSettings": {
+          "path": "/",
+          "headers": {
+            "Host": "farsnewsir.pages.dev"
+          }
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "farsnewsir.pages.dev",
+          "fingerprint": "edge"
+        }
+      }
+    },
+    {
+      "tag": "igareck-node-120",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "104.17.222.104",
+            "port": 2087,
+            "users": [
+              {
+                "id": "2ff4039e-7c80-4cbf-97ac-2a1da573199a",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "ws",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
+        },
+        "wsSettings": {
+          "path": "/",
+          "headers": {
+            "Host": "proxytunnel-4nv.pages.dev"
+          }
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "proxytunnel-4nv.pages.dev",
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "igareck-node-121",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "104.19.42.140",
+            "port": 2083,
+            "users": [
+              {
+                "id": "2ff4039e-7c80-4cbf-97ac-2a1da573199a",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "ws",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
+        },
+        "wsSettings": {
+          "path": "/",
+          "headers": {
+            "Host": "proxytunnel-5w4.pages.dev"
+          }
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "proxytunnel-5w4.pages.dev",
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "igareck-node-122",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -4600,374 +4792,61 @@
       }
     },
     {
-      "tag": "igareck-node-117",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "104.20.0.89",
-            "port": 2053,
-            "users": [
-              {
-                "id": "5f4e9bd0-4c9a-416b-92c3-ca43174728de",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "ws",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "wsSettings": {
-          "path": "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET",
-          "headers": {
-            "Host": "farsnewsir.pages.dev"
-          }
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "farsnewsir.pages.dev",
-          "fingerprint": "chrome"
-        }
-      }
-    },
-    {
-      "tag": "igareck-node-118",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "www.speedtest.net",
-            "port": 443,
-            "users": [
-              {
-                "id": "d72527e1-0091-46ad-ba0b-e2197613ffed",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "ws",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "wsSettings": {
-          "path": "/stream/DEVCOP/e2197613ffed?ed=2048",
-          "headers": {
-            "Host": "fetu-h75c.biso-8npjxp.workers.dev"
-          }
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "fetu-h75c.biso-8npjxp.workers.dev",
-          "fingerprint": "edge"
-        }
-      }
-    },
-    {
-      "tag": "igareck-node-119",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "www.speedtest.net",
-            "port": 443,
-            "users": [
-              {
-                "id": "d72527e1-0091-46ad-ba0b-e2197613ffed",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "ws",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "wsSettings": {
-          "path": "/stream/DEVCOP/e2197613ffed?ed=2048",
-          "headers": {
-            "Host": "fetu-h75c.biso-8npjxp.workers.dev"
-          }
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "fetu-h75c.biso-8npjxp.workers.dev",
-          "fingerprint": "ios"
-        }
-      }
-    },
-    {
-      "tag": "igareck-node-120",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "www.speedtest.net",
-            "port": 443,
-            "users": [
-              {
-                "id": "d72527e1-0091-46ad-ba0b-e2197613ffed",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "ws",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "wsSettings": {
-          "path": "/stream/DEVCOP/e2197613ffed?ed=2048fp=firefox",
-          "headers": {
-            "Host": "fetu-h75c.biso-8npjxp.workers.dev"
-          }
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "fetu-h75c.biso-8npjxp.workers.dev"
-        }
-      }
-    },
-    {
-      "tag": "igareck-node-121",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "www.speedtest.net",
-            "port": 443,
-            "users": [
-              {
-                "id": "d72527e1-0091-46ad-ba0b-e2197613ffed",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "ws",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "wsSettings": {
-          "path": "/stream/DEVCOP/e2197613ffed?ed=2048",
-          "headers": {
-            "Host": "fetu-h75c.biso-8npjxp.workers.dev"
-          }
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "fetu-h75c.biso-8npjxp.workers.dev",
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
-      "tag": "igareck-node-122",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "8.6.112.0",
-            "port": 2087,
-            "users": [
-              {
-                "id": "efda5555-4c2c-563e-956d-1478ca33eb77",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "ws",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "wsSettings": {
-          "path": "/vless",
-          "headers": {
-            "Host": "se1.vlnet.site"
-          }
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "se1.vlnet.site"
-        }
-      }
-    },
-    {
       "tag": "igareck-node-123",
-      "protocol": "vless",
+      "protocol": "hysteria",
       "settings": {
-        "vnext": [
-          {
-            "address": "8.6.112.0",
-            "port": 2087,
-            "users": [
-              {
-                "id": "efda5555-4c2c-563e-956d-1478ca33eb77",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
+        "version": 2,
+        "address": "45.139.196.53",
+        "port": 443
       },
       "streamSettings": {
-        "network": "ws",
+        "network": "hysteria",
+        "security": "tls",
+        "hysteriaSettings": {
+          "version": 2,
+          "auth": "409d337a-0b96-44a4-a034-ff0febbbd2a5"
+        },
+        "tlsSettings": {
+          "serverName": "us.oneokser.com",
+          "alpn": [
+            "h3"
+          ]
+        },
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "wsSettings": {
-          "path": "/",
-          "headers": {
-            "Host": "se1.vlnet.site"
-          }
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "se1.vlnet.site",
-          "fingerprint": "chrome"
+          "tcpKeepAliveInterval": 60
         }
       }
     },
     {
       "tag": "igareck-node-124",
-      "protocol": "vless",
+      "protocol": "hysteria",
       "settings": {
-        "vnext": [
-          {
-            "address": "8.6.112.0",
-            "port": 443,
-            "users": [
-              {
-                "id": "2e52995e-daf9-55cf-8040-117616f60ef5",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
+        "version": 2,
+        "address": "5.175.236.195",
+        "port": 14443
       },
       "streamSettings": {
-        "network": "ws",
+        "network": "hysteria",
+        "security": "tls",
+        "hysteriaSettings": {
+          "version": 2,
+          "auth": "7ce0ea0c-34d8-4e4b-b4ed-cac22487e158"
+        },
+        "tlsSettings": {
+          "serverName": "top8hs.online",
+          "alpn": [
+            "h3"
+          ]
+        },
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "wsSettings": {
-          "path": "/vless",
-          "headers": {
-            "Host": "pl1.v2less.site"
-          }
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "pl1.v2less.site"
+          "tcpKeepAliveInterval": 60
         }
       }
     },
     {
       "tag": "igareck-node-125",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "104.17.140.203",
-            "port": 443,
-            "users": [
-              {
-                "id": "2ff4039e-7c80-4cbf-97ac-2a1da573199a",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "ws",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "wsSettings": {
-          "path": "/",
-          "headers": {
-            "Host": "proxytunnel-9yi.pages.dev"
-          }
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "proxytunnel-9yi.pages.dev",
-          "fingerprint": "chrome"
-        }
-      }
-    },
-    {
-      "tag": "igareck-node-126",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "www.speedtest.net",
-            "port": 443,
-            "users": [
-              {
-                "id": "d72527e1-0091-46ad-ba0b-e2197613ffed",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "ws",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "wsSettings": {
-          "path": "/stream/DEVCOP/e2197613ffed?ed=2048",
-          "headers": {
-            "Host": "fetu-h75c.biso-8npjxp.workers.dev"
-          }
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "fetu-h75c.biso-8npjxp.workers.dev",
-          "fingerprint": "safari"
-        }
-      }
-    },
-    {
-      "tag": "igareck-node-127",
       "protocol": "vmess",
       "settings": {
         "vnext": [
@@ -4998,7 +4877,145 @@
       }
     },
     {
+      "tag": "igareck-node-126",
+      "protocol": "vmess",
+      "settings": {
+        "vnext": [
+          {
+            "address": "cf.877771.xyz",
+            "port": 443,
+            "users": [
+              {
+                "id": "0cf6d970-3f1d-4aae-a989-92a8f76ae3db",
+                "alterId": 0,
+                "security": "auto"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "ws",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
+        },
+        "wsSettings": {
+          "path": "/ws",
+          "headers": {
+            "Host": "vmess.lbw666.dpdns.org"
+          }
+        },
+        "security": "tls",
+        "tlsSettings": {}
+      }
+    },
+    {
+      "tag": "igareck-node-127",
+      "protocol": "vmess",
+      "settings": {
+        "vnext": [
+          {
+            "address": "opera-bedding-logistics-ciao.trycloudflare.com",
+            "port": 443,
+            "users": [
+              {
+                "id": "2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea",
+                "alterId": 0,
+                "security": "auto"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "ws",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
+        },
+        "wsSettings": {
+          "path": "/2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea-vm",
+          "headers": {
+            "Host": "opera-bedding-logistics-ciao.trycloudflare.com"
+          }
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "opera-bedding-logistics-ciao.trycloudflare.com"
+        }
+      }
+    },
+    {
       "tag": "igareck-node-128",
+      "protocol": "vmess",
+      "settings": {
+        "vnext": [
+          {
+            "address": "195.133.135.238",
+            "port": 10086,
+            "users": [
+              {
+                "id": "b831381d-6324-4d53-ad4f-8cda48b30811",
+                "alterId": 0,
+                "security": "auto"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "raw",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60
+        },
+        "rawSettings": {
+          "header": {
+            "type": "none"
+          }
+        }
+      }
+    },
+    {
+      "tag": "igareck-node-129",
+      "protocol": "vmess",
+      "settings": {
+        "vnext": [
+          {
+            "address": "141.193.213.21",
+            "port": 8443,
+            "users": [
+              {
+                "id": "bd67fcd2-ec34-40a6-aac6-67731f2d7011",
+                "alterId": 0,
+                "security": "auto"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "ws",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
+        },
+        "wsSettings": {
+          "path": "/",
+          "headers": {
+            "Host": "matrix.phonicsindia.mobi"
+          }
+        },
+        "security": "tls",
+        "tlsSettings": {}
+      }
+    },
+    {
+      "tag": "igareck-node-130",
       "protocol": "vmess",
       "settings": {
         "vnext": [
@@ -5030,77 +5047,8 @@
         },
         "security": "tls",
         "tlsSettings": {
-          "serverName": "vmess.lbw666.dpdns.org"
-        }
-      }
-    },
-    {
-      "tag": "igareck-node-129",
-      "protocol": "vmess",
-      "settings": {
-        "vnext": [
-          {
-            "address": "141.193.213.20",
-            "port": 8443,
-            "users": [
-              {
-                "id": "bd67fcd2-ec34-40a6-aac6-67731f2d7011",
-                "alterId": 0,
-                "security": "auto"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "ws",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "wsSettings": {
-          "path": "/",
-          "headers": {}
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "matrix.phonicsindia.mobi"
-        }
-      }
-    },
-    {
-      "tag": "igareck-node-130",
-      "protocol": "vmess",
-      "settings": {
-        "vnext": [
-          {
-            "address": "141.193.213.21",
-            "port": 8443,
-            "users": [
-              {
-                "id": "bd67fcd2-ec34-40a6-aac6-67731f2d7011",
-                "alterId": 0,
-                "security": "auto"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "ws",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "wsSettings": {
-          "path": "/",
-          "headers": {}
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "matrix.phonicsindia.mobi"
+          "serverName": "vmess.lbw666.dpdns.org",
+          "fingerprint": "chrome"
         }
       }
     },
@@ -5110,11 +5058,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "uk01a.anyco.vip",
+            "address": "cf.090227.xyz",
             "port": 443,
             "users": [
               {
-                "id": "9242ddb3-4b5c-451e-890a-7d7294a28f8f",
+                "id": "0cf6d970-3f1d-4aae-a989-92a8f76ae3db",
                 "alterId": 0,
                 "security": "auto"
               }
@@ -5130,14 +5078,13 @@
           "dialerProxy": "fragment"
         },
         "wsSettings": {
-          "path": "/ccLS/fsldse_192.m3u8",
-          "headers": {
-            "Host": "www.bing.com"
-          }
+          "path": "/ws?ed=2048",
+          "headers": {}
         },
         "security": "tls",
         "tlsSettings": {
-          "serverName": "uk01a.anyco.vip"
+          "serverName": "vmess.lbw666.dpdns.org",
+          "fingerprint": "chrome"
         }
       }
     },
@@ -5182,44 +5129,7 @@
       "settings": {
         "vnext": [
           {
-            "address": "104.21.7.133",
-            "port": 443,
-            "users": [
-              {
-                "id": "0cf6d970-3f1d-4aae-a989-92a8f76ae3db",
-                "alterId": 0,
-                "security": "auto"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "ws",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "wsSettings": {
-          "path": "/ws",
-          "headers": {
-            "Host": "vmess.lbw666.dpdns.org"
-          }
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "vmess.lbw666.dpdns.org"
-        }
-      }
-    },
-    {
-      "tag": "igareck-node-134",
-      "protocol": "vmess",
-      "settings": {
-        "vnext": [
-          {
-            "address": "104.17.136.198",
+            "address": "cf.0sm.com",
             "port": 443,
             "users": [
               {
@@ -5245,7 +5155,45 @@
           }
         },
         "security": "tls",
-        "tlsSettings": {}
+        "tlsSettings": {
+          "serverName": "vmess.lbw666.dpdns.org",
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "igareck-node-134",
+      "protocol": "vmess",
+      "settings": {
+        "vnext": [
+          {
+            "address": "cf.877771.xyz",
+            "port": 443,
+            "users": [
+              {
+                "id": "0cf6d970-3f1d-4aae-a989-92a8f76ae3db",
+                "alterId": 0,
+                "security": "auto"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "ws",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
+        },
+        "wsSettings": {
+          "path": "/ws",
+          "headers": {}
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "vmess.lbw666.dpdns.org"
+        }
       }
     },
     {
@@ -5254,7 +5202,42 @@
       "settings": {
         "vnext": [
           {
-            "address": "cf.0sm.com",
+            "address": "104.27.0.1",
+            "port": 443,
+            "users": [
+              {
+                "id": "0cf6d970-3f1d-4aae-a989-92a8f76ae3db",
+                "alterId": 0,
+                "security": "auto"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "ws",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
+        },
+        "wsSettings": {
+          "path": "/ws",
+          "headers": {
+            "Host": "vmess.lbw666.dpdns.org"
+          }
+        },
+        "security": "tls",
+        "tlsSettings": {}
+      }
+    },
+    {
+      "tag": "igareck-node-136",
+      "protocol": "vmess",
+      "settings": {
+        "vnext": [
+          {
+            "address": "104.27.0.1",
             "port": 443,
             "users": [
               {
@@ -5286,47 +5269,12 @@
       }
     },
     {
-      "tag": "igareck-node-136",
-      "protocol": "vmess",
-      "settings": {
-        "vnext": [
-          {
-            "address": "104.26.0.1",
-            "port": 443,
-            "users": [
-              {
-                "id": "0cf6d970-3f1d-4aae-a989-92a8f76ae3db",
-                "alterId": 0,
-                "security": "auto"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "ws",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "wsSettings": {
-          "path": "/ws",
-          "headers": {
-            "Host": "vmess.lbw666.dpdns.org"
-          }
-        },
-        "security": "tls",
-        "tlsSettings": {}
-      }
-    },
-    {
       "tag": "igareck-node-137",
       "protocol": "vmess",
       "settings": {
         "vnext": [
           {
-            "address": "104.27.0.1",
+            "address": "104.21.80.180",
             "port": 443,
             "users": [
               {
@@ -5353,11 +5301,7 @@
         },
         "security": "tls",
         "tlsSettings": {
-          "serverName": "vmess.lbw666.dpdns.org",
-          "fingerprint": "chrome",
-          "alpn": [
-            "http/1.1"
-          ]
+          "serverName": "vmess.lbw666.dpdns.org"
         }
       }
     },
@@ -5367,7 +5311,7 @@
       "settings": {
         "vnext": [
           {
-            "address": "104.27.0.1",
+            "address": "104.24.0.1",
             "port": 443,
             "users": [
               {
@@ -5404,7 +5348,7 @@
       "settings": {
         "vnext": [
           {
-            "address": "104.21.7.133",
+            "address": "104.17.136.198",
             "port": 443,
             "users": [
               {
@@ -5441,7 +5385,7 @@
       "settings": {
         "vnext": [
           {
-            "address": "172.66.0.1",
+            "address": "172.64.229.21",
             "port": 443,
             "users": [
               {
@@ -5462,7 +5406,9 @@
         },
         "wsSettings": {
           "path": "/ws",
-          "headers": {}
+          "headers": {
+            "Host": "vmess.lbw666.dpdns.org"
+          }
         },
         "security": "tls",
         "tlsSettings": {
@@ -5476,7 +5422,7 @@
       "settings": {
         "vnext": [
           {
-            "address": "172.66.0.1",
+            "address": "188.114.99.137",
             "port": 443,
             "users": [
               {
@@ -5502,85 +5448,13 @@
           }
         },
         "security": "tls",
-        "tlsSettings": {}
+        "tlsSettings": {
+          "serverName": "vmess.lbw666.dpdns.org"
+        }
       }
     },
     {
       "tag": "igareck-node-142",
-      "protocol": "vmess",
-      "settings": {
-        "vnext": [
-          {
-            "address": "172.66.203.67",
-            "port": 443,
-            "users": [
-              {
-                "id": "0cf6d970-3f1d-4aae-a989-92a8f76ae3db",
-                "alterId": 0,
-                "security": "auto"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "ws",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "wsSettings": {
-          "path": "/ws",
-          "headers": {
-            "Host": "vmess.lbw666.dpdns.org"
-          }
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "vmess.lbw666.dpdns.org"
-        }
-      }
-    },
-    {
-      "tag": "igareck-node-143",
-      "protocol": "vmess",
-      "settings": {
-        "vnext": [
-          {
-            "address": "188.114.96.3",
-            "port": 443,
-            "users": [
-              {
-                "id": "0cf6d970-3f1d-4aae-a989-92a8f76ae3db",
-                "alterId": 0,
-                "security": "auto"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "ws",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "wsSettings": {
-          "path": "/ws",
-          "headers": {
-            "Host": "vmess.lbw666.dpdns.org"
-          }
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "vmess.lbw666.dpdns.org"
-        }
-      }
-    },
-    {
-      "tag": "igareck-node-144",
       "protocol": "vmess",
       "settings": {
         "vnext": [
@@ -5617,7 +5491,7 @@
       }
     },
     {
-      "tag": "igareck-node-145",
+      "tag": "igareck-node-143",
       "protocol": "vmess",
       "settings": {
         "vnext": [
@@ -5654,12 +5528,12 @@
       }
     },
     {
-      "tag": "igareck-node-146",
+      "tag": "igareck-node-144",
       "protocol": "vmess",
       "settings": {
         "vnext": [
           {
-            "address": "cf.090227.xyz",
+            "address": "cf.0sm.com",
             "port": 443,
             "users": [
               {
@@ -5685,20 +5559,22 @@
           }
         },
         "security": "tls",
-        "tlsSettings": {}
+        "tlsSettings": {
+          "serverName": "vmess.lbw666.dpdns.org"
+        }
       }
     },
     {
-      "tag": "igareck-node-147",
+      "tag": "igareck-node-145",
       "protocol": "vmess",
       "settings": {
         "vnext": [
           {
-            "address": "opera-bedding-logistics-ciao.trycloudflare.com",
+            "address": "192.9.250.241",
             "port": 443,
             "users": [
               {
-                "id": "2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea",
+                "id": "ee716238-0808-4db5-a6be-145dab475114",
                 "alterId": 0,
                 "security": "auto"
               }
@@ -5714,46 +5590,119 @@
           "dialerProxy": "fragment"
         },
         "wsSettings": {
-          "path": "/2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea-vm",
-          "headers": {
-            "Host": "opera-bedding-logistics-ciao.trycloudflare.com"
-          }
+          "path": "/linkvws",
+          "headers": {}
         },
         "security": "tls",
         "tlsSettings": {
-          "serverName": "opera-bedding-logistics-ciao.trycloudflare.com"
+          "serverName": "avgobeat.org"
         }
       }
     },
     {
-      "tag": "igareck-node-148",
-      "protocol": "trojan",
+      "tag": "igareck-node-146",
+      "protocol": "vless",
       "settings": {
-        "servers": [
+        "vnext": [
           {
-            "address": "104.17.128.1",
-            "port": 2096,
-            "password": "auto"
+            "address": "qqqqqqq.33-02.kdns.fr",
+            "port": 443,
+            "users": [
+              {
+                "id": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+                "encryption": "none"
+              }
+            ]
           }
         ]
       },
       "streamSettings": {
-        "network": "ws",
+        "network": "httpupgrade",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
           "tcpKeepAliveInterval": 60,
           "dialerProxy": "fragment"
         },
-        "wsSettings": {
-          "path": "/azadnet-5o5.pages.dev/?ed=2560",
-          "headers": {
-            "Host": "azadnet-5o5.pages.dev"
-          }
+        "httpupgradeSettings": {
+          "path": "/WszDPCAg5aSGUcUART0iRzqa",
+          "host": "qqqqqqq.33-02.kdns.fr"
         },
         "security": "tls",
         "tlsSettings": {
-          "serverName": "azadnet-5o5.pages.dev",
+          "serverName": "qqqqqqq.33-02.kdns.fr",
           "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "igareck-node-147",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "35.212.159.236",
+            "port": 59098,
+            "users": [
+              {
+                "id": "d64cd1db-0720-4139-b366-ad6803ae53e3",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "raw",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
+        },
+        "rawSettings": {
+          "header": {
+            "type": "none"
+          }
+        },
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "www.tesla.com",
+          "fingerprint": "chrome",
+          "publicKey": "4Pye4dawmsG6vNoc0Dz_0D958g4JfP_hCT3jlgNOWT4",
+          "shortId": "c7f3a060"
+        }
+      }
+    },
+    {
+      "tag": "igareck-node-148",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "150.40.126.36",
+            "port": 443,
+            "users": [
+              {
+                "id": "6bdb99f8-ff57-48de-bc83-f81339e95337",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "grpc",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60
+        },
+        "grpcSettings": {
+          "serviceName": "mobile.api.Event",
+          "multiMode": false
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "static-7wpa.sagereef.org",
+          "fingerprint": "firefox"
         }
       }
     },
@@ -5763,11 +5712,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "104.17.50.53",
+            "address": "assets2.plumstatic.com",
             "port": 443,
             "users": [
               {
-                "id": "4e4f1f70-5e56-4a76-bb9d-db087f4690c4",
+                "id": "eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf",
                 "encryption": "none"
               }
             ]
@@ -5782,15 +5731,12 @@
           "dialerProxy": "fragment"
         },
         "wsSettings": {
-          "path": "/tyxyws",
-          "headers": {
-            "Host": "jp3.yohototo.top"
-          }
+          "path": "/ws",
+          "headers": {}
         },
         "security": "tls",
         "tlsSettings": {
-          "serverName": "jp3.yohototo.top",
-          "fingerprint": "firefox"
+          "serverName": "assets2.plumstatic.com"
         }
       }
     },
@@ -5800,11 +5746,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "qqqq.3hi.ccwu.cc",
+            "address": "212.57.118.202",
             "port": 443,
             "users": [
               {
-                "id": "ec7b8366-7003-4363-802a-9a08494ffc40",
+                "id": "{UUID}",
                 "encryption": "none"
               }
             ]
@@ -5818,16 +5764,21 @@
           "tcpKeepAliveInterval": 60
         },
         "xhttpSettings": {
-          "path": "/EvWssEcPbZoQUZQQrOeEycl",
-          "mode": "auto"
+          "path": "/api/v2/catalog/list",
+          "host": "www.wildberries.ru",
+          "mode": "auto",
+          "extra": {
+            "mode": "auto",
+            "xPaddingBytes": "100-1000"
+          }
         },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "qqqq.3hi.ccwu.cc",
-          "fingerprint": "android",
-          "alpn": [
-            "http/1.1"
-          ]
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "www.wildberries.ru",
+          "fingerprint": "chrome",
+          "publicKey": "Yw7WaKzvdY-HLfslaRt1610wn63_qmZ2kAIwpYsqIAU",
+          "shortId": "8dd38dec801ac659",
+          "spiderX": "/"
         }
       }
     },
