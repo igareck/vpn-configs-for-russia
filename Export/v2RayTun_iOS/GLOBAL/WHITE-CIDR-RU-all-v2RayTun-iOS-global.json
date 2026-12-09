@@ -58,8 +58,7 @@
           "domain:local",
           "domain:lan",
           "regexp:^[^.]+$",
-          "full:ss.bb.dopus.club",
-          "full:a.webcraft-lab.org"
+          "full:trx.tools"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -116,8 +115,7 @@
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
           "full:blank.dnsforge.de",
-          "full:ss.bb.dopus.club",
-          "full:a.webcraft-lab.org"
+          "full:trx.tools"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -138,8 +136,7 @@
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
           "full:blank.dnsforge.de",
-          "full:ss.bb.dopus.club",
-          "full:a.webcraft-lab.org"
+          "full:trx.tools"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -160,8 +157,7 @@
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
           "full:blank.dnsforge.de",
-          "full:ss.bb.dopus.club",
-          "full:a.webcraft-lab.org"
+          "full:trx.tools"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -182,8 +178,7 @@
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
           "full:blank.dnsforge.de",
-          "full:ss.bb.dopus.club",
-          "full:a.webcraft-lab.org"
+          "full:trx.tools"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -204,8 +199,7 @@
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
           "full:blank.dnsforge.de",
-          "full:ss.bb.dopus.club",
-          "full:a.webcraft-lab.org"
+          "full:trx.tools"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -226,8 +220,7 @@
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
           "full:blank.dnsforge.de",
-          "full:ss.bb.dopus.club",
-          "full:a.webcraft-lab.org"
+          "full:trx.tools"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -248,8 +241,7 @@
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
           "full:blank.dnsforge.de",
-          "full:ss.bb.dopus.club",
-          "full:a.webcraft-lab.org"
+          "full:trx.tools"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -270,8 +262,7 @@
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
           "full:blank.dnsforge.de",
-          "full:ss.bb.dopus.club",
-          "full:a.webcraft-lab.org"
+          "full:trx.tools"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -292,8 +283,7 @@
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
           "full:blank.dnsforge.de",
-          "full:ss.bb.dopus.club",
-          "full:a.webcraft-lab.org"
+          "full:trx.tools"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -314,8 +304,7 @@
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
           "full:blank.dnsforge.de",
-          "full:ss.bb.dopus.club",
-          "full:a.webcraft-lab.org"
+          "full:trx.tools"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -336,8 +325,7 @@
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
           "full:blank.dnsforge.de",
-          "full:ss.bb.dopus.club",
-          "full:a.webcraft-lab.org"
+          "full:trx.tools"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -358,8 +346,7 @@
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
           "full:blank.dnsforge.de",
-          "full:ss.bb.dopus.club",
-          "full:a.webcraft-lab.org"
+          "full:trx.tools"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -426,11 +413,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "168.113.180.81",
+            "address": "185.178.208.167",
             "port": 443,
             "users": [
               {
-                "id": "490a0a86-65d5-49ce-9770-6badbcd0efa2",
+                "id": "111230c1-6324-48cd-96f9-e35354de6da1",
                 "encryption": "none"
               }
             ]
@@ -438,20 +425,25 @@
         ]
       },
       "streamSettings": {
-        "network": "grpc",
+        "network": "ws",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
         },
-        "grpcSettings": {
-          "serviceName": "vless-grpc-reality",
-          "multiMode": false
+        "wsSettings": {
+          "path": "/api/v2/makh-de/",
+          "headers": {
+            "Host": "s677777.autokupol.ru"
+          }
         },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "id.vk.com",
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "inetdostup.com",
           "fingerprint": "chrome",
-          "publicKey": "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc"
+          "alpn": [
+            "http/1.1"
+          ]
         }
       }
     },
@@ -461,11 +453,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "168.113.180.81",
+            "address": "185.178.208.167",
             "port": 443,
             "users": [
               {
-                "id": "490a0a86-65d5-49ce-9770-6badbcd0efa2",
+                "id": "111230c1-6324-48cd-96f9-e35354de6da1",
                 "encryption": "none"
               }
             ]
@@ -473,20 +465,25 @@
         ]
       },
       "streamSettings": {
-        "network": "grpc",
+        "network": "ws",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
         },
-        "grpcSettings": {
-          "serviceName": "vless-grpc-reality",
-          "multiMode": false
+        "wsSettings": {
+          "path": "/api/v2/makh-de/",
+          "headers": {
+            "Host": "s677777.autokupol.ru"
+          }
         },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "id.vk.com",
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "inetdostup.com",
           "fingerprint": "edge",
-          "publicKey": "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc"
+          "alpn": [
+            "http/1.1"
+          ]
         }
       }
     },
@@ -496,11 +493,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "168.113.180.81",
+            "address": "185.178.208.167",
             "port": 443,
             "users": [
               {
-                "id": "490a0a86-65d5-49ce-9770-6badbcd0efa2",
+                "id": "111230c1-6324-48cd-96f9-e35354de6da1",
                 "encryption": "none"
               }
             ]
@@ -508,20 +505,25 @@
         ]
       },
       "streamSettings": {
-        "network": "grpc",
+        "network": "ws",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
         },
-        "grpcSettings": {
-          "serviceName": "vless-grpc-reality",
-          "multiMode": false
+        "wsSettings": {
+          "path": "/api/v2/makh-de/",
+          "headers": {
+            "Host": "s677777.autokupol.ru"
+          }
         },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "id.vk.com",
-          "fingerprint": "safari",
-          "publicKey": "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc"
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "inetdostup.com",
+          "fingerprint": "firefox",
+          "alpn": [
+            "http/1.1"
+          ]
         }
       }
     },
@@ -531,11 +533,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "ss.bb.dopus.club",
+            "address": "185.178.208.167",
             "port": 443,
             "users": [
               {
-                "id": "490a0a86-65d5-49ce-9770-6badbcd0efa2",
+                "id": "111230c1-6324-48cd-96f9-e35354de6da1",
                 "encryption": "none"
               }
             ]
@@ -543,20 +545,25 @@
         ]
       },
       "streamSettings": {
-        "network": "grpc",
+        "network": "ws",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
         },
-        "grpcSettings": {
-          "serviceName": "vless-grpc-reality",
-          "multiMode": false
+        "wsSettings": {
+          "path": "/api/v2/makh-de/",
+          "headers": {
+            "Host": "s677777.autokupol.ru"
+          }
         },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "id.vk.com",
-          "fingerprint": "chrome",
-          "publicKey": "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc"
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "inetdostup.com",
+          "fingerprint": "qq",
+          "alpn": [
+            "http/1.1"
+          ]
         }
       }
     },
@@ -566,11 +573,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "ss.bb.dopus.club",
+            "address": "185.178.208.167",
             "port": 443,
             "users": [
               {
-                "id": "490a0a86-65d5-49ce-9770-6badbcd0efa2",
+                "id": "111230c1-6324-48cd-96f9-e35354de6da1",
                 "encryption": "none"
               }
             ]
@@ -578,20 +585,25 @@
         ]
       },
       "streamSettings": {
-        "network": "grpc",
+        "network": "ws",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
         },
-        "grpcSettings": {
-          "serviceName": "vless-grpc-reality",
-          "multiMode": false
+        "wsSettings": {
+          "path": "/api/v2/makh-de/",
+          "headers": {
+            "Host": "s677777.autokupol.ru"
+          }
         },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "id.vk.com",
-          "fingerprint": "edge",
-          "publicKey": "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc"
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "inetdostup.com",
+          "fingerprint": "safari",
+          "alpn": [
+            "http/1.1"
+          ]
         }
       }
     },
@@ -601,11 +613,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "ss.bb.dopus.club",
+            "address": "trx.tools",
             "port": 443,
             "users": [
               {
-                "id": "490a0a86-65d5-49ce-9770-6badbcd0efa2",
+                "id": "111230c1-6324-48cd-96f9-e35354de6da1",
                 "encryption": "none"
               }
             ]
@@ -613,20 +625,25 @@
         ]
       },
       "streamSettings": {
-        "network": "grpc",
+        "network": "ws",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
         },
-        "grpcSettings": {
-          "serviceName": "vless-grpc-reality",
-          "multiMode": false
+        "wsSettings": {
+          "path": "/api/v2/makh-de/",
+          "headers": {
+            "Host": "s677777.autokupol.ru"
+          }
         },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "id.vk.com",
-          "fingerprint": "firefox",
-          "publicKey": "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc"
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "inetdostup.com",
+          "fingerprint": "android",
+          "alpn": [
+            "http/1.1"
+          ]
         }
       }
     },
@@ -636,11 +653,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "ss.bb.dopus.club",
+            "address": "trx.tools",
             "port": 443,
             "users": [
               {
-                "id": "490a0a86-65d5-49ce-9770-6badbcd0efa2",
+                "id": "111230c1-6324-48cd-96f9-e35354de6da1",
                 "encryption": "none"
               }
             ]
@@ -648,20 +665,25 @@
         ]
       },
       "streamSettings": {
-        "network": "grpc",
+        "network": "ws",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
         },
-        "grpcSettings": {
-          "serviceName": "vless-grpc-reality",
-          "multiMode": false
+        "wsSettings": {
+          "path": "/api/v2/makh-de/",
+          "headers": {
+            "Host": "s677777.autokupol.ru"
+          }
         },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "id.vk.com",
-          "fingerprint": "ios",
-          "publicKey": "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc"
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "inetdostup.com",
+          "fingerprint": "chrome",
+          "alpn": [
+            "http/1.1"
+          ]
         }
       }
     },
@@ -671,11 +693,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "ss.bb.dopus.club",
+            "address": "trx.tools",
             "port": 443,
             "users": [
               {
-                "id": "490a0a86-65d5-49ce-9770-6badbcd0efa2",
+                "id": "111230c1-6324-48cd-96f9-e35354de6da1",
                 "encryption": "none"
               }
             ]
@@ -683,20 +705,25 @@
         ]
       },
       "streamSettings": {
-        "network": "grpc",
+        "network": "ws",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
         },
-        "grpcSettings": {
-          "serviceName": "vless-grpc-reality",
-          "multiMode": false
+        "wsSettings": {
+          "path": "/api/v2/makh-de/",
+          "headers": {
+            "Host": "s677777.autokupol.ru"
+          }
         },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "id.vk.com",
-          "fingerprint": "qq",
-          "publicKey": "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc"
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "inetdostup.com",
+          "fingerprint": "edge",
+          "alpn": [
+            "http/1.1"
+          ]
         }
       }
     },
@@ -706,11 +733,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "168.113.180.81",
+            "address": "trx.tools",
             "port": 443,
             "users": [
               {
-                "id": "490a0a86-65d5-49ce-9770-6badbcd0efa2",
+                "id": "111230c1-6324-48cd-96f9-e35354de6da1",
                 "encryption": "none"
               }
             ]
@@ -718,20 +745,25 @@
         ]
       },
       "streamSettings": {
-        "network": "grpc",
+        "network": "ws",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
         },
-        "grpcSettings": {
-          "serviceName": "vless-grpc-reality",
-          "multiMode": false
+        "wsSettings": {
+          "path": "/api/v2/makh-de/",
+          "headers": {
+            "Host": "s677777.autokupol.ru"
+          }
         },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "id.vk.com",
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "inetdostup.com",
           "fingerprint": "ios",
-          "publicKey": "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc"
+          "alpn": [
+            "http/1.1"
+          ]
         }
       }
     },
@@ -741,11 +773,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "168.113.180.81",
+            "address": "trx.tools",
             "port": 443,
             "users": [
               {
-                "id": "490a0a86-65d5-49ce-9770-6badbcd0efa2",
+                "id": "111230c1-6324-48cd-96f9-e35354de6da1",
                 "encryption": "none"
               }
             ]
@@ -753,25 +785,230 @@
         ]
       },
       "streamSettings": {
-        "network": "grpc",
+        "network": "ws",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
         },
-        "grpcSettings": {
-          "serviceName": "vless-grpc-reality",
-          "multiMode": false
+        "wsSettings": {
+          "path": "/api/v2/makh-de/",
+          "headers": {
+            "Host": "s677777.autokupol.ru"
+          }
         },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "id.vk.com",
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "inetdostup.com",
           "fingerprint": "qq",
-          "publicKey": "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc"
+          "alpn": [
+            "http/1.1"
+          ]
         }
       }
     },
     {
       "tag": "igareck-node-011",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "196.240.125.238",
+            "port": 8443,
+            "users": [
+              {
+                "id": "a7db48c8-f072-4dac-ac17-32eb6f04d11d",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "raw",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
+        },
+        "rawSettings": {
+          "header": {
+            "type": "none"
+          }
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "api-v1-6b192ca5.sirius.com.de",
+          "fingerprint": "firefox",
+          "alpn": [
+            "h2"
+          ]
+        }
+      }
+    },
+    {
+      "tag": "igareck-node-012",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "196.240.125.238",
+            "port": 8443,
+            "users": [
+              {
+                "id": "a7db48c8-f072-4dac-ac17-32eb6f04d11d",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "raw",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
+        },
+        "rawSettings": {
+          "header": {
+            "type": "none"
+          }
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "api-v1-6b192ca5.sirius.com.de",
+          "fingerprint": "android",
+          "alpn": [
+            "h2"
+          ]
+        }
+      }
+    },
+    {
+      "tag": "igareck-node-013",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "196.240.125.238",
+            "port": 8443,
+            "users": [
+              {
+                "id": "a7db48c8-f072-4dac-ac17-32eb6f04d11d",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "raw",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
+        },
+        "rawSettings": {
+          "header": {
+            "type": "none"
+          }
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "api-v1-6b192ca5.sirius.com.de",
+          "fingerprint": "edge",
+          "alpn": [
+            "h2"
+          ]
+        }
+      }
+    },
+    {
+      "tag": "igareck-node-014",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "196.240.125.238",
+            "port": 8443,
+            "users": [
+              {
+                "id": "a7db48c8-f072-4dac-ac17-32eb6f04d11d",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "raw",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
+        },
+        "rawSettings": {
+          "header": {
+            "type": "none"
+          }
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "api-v1-6b192ca5.sirius.com.de",
+          "fingerprint": "ios",
+          "alpn": [
+            "h2"
+          ]
+        }
+      }
+    },
+    {
+      "tag": "igareck-node-015",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "196.240.125.238",
+            "port": 8443,
+            "users": [
+              {
+                "id": "a7db48c8-f072-4dac-ac17-32eb6f04d11d",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "raw",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
+        },
+        "rawSettings": {
+          "header": {
+            "type": "none"
+          }
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "api-v1-6b192ca5.sirius.com.de",
+          "fingerprint": "safari",
+          "alpn": [
+            "h2"
+          ]
+        }
+      }
+    },
+    {
+      "tag": "igareck-node-016",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -808,7 +1045,44 @@
       }
     },
     {
-      "tag": "igareck-node-012",
+      "tag": "igareck-node-017",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "95.129.236.149",
+            "port": 443,
+            "users": [
+              {
+                "id": "6bdb99f8-ff57-48de-bc83-f81339e95337",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "ws",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
+        },
+        "wsSettings": {
+          "path": "/gateway/v1/ws/ed538a1fa54bd54fb14352a847675357",
+          "headers": {
+            "Host": "d.nehtar.ru"
+          }
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "d.nehtar.ru",
+          "fingerprint": "edge"
+        }
+      }
+    },
+    {
+      "tag": "igareck-node-018",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -845,81 +1119,7 @@
       }
     },
     {
-      "tag": "igareck-node-013",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "95.129.236.149",
-            "port": 443,
-            "users": [
-              {
-                "id": "6bdb99f8-ff57-48de-bc83-f81339e95337",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "ws",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "wsSettings": {
-          "path": "/gateway/v1/ws/ed538a1fa54bd54fb14352a847675357",
-          "headers": {
-            "Host": "d.nehtar.ru"
-          }
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "d.nehtar.ru",
-          "fingerprint": "qq"
-        }
-      }
-    },
-    {
-      "tag": "igareck-node-014",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "95.129.236.149",
-            "port": 443,
-            "users": [
-              {
-                "id": "6bdb99f8-ff57-48de-bc83-f81339e95337",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "ws",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "wsSettings": {
-          "path": "/gateway/v1/ws/ed538a1fa54bd54fb14352a847675357",
-          "headers": {
-            "Host": "d.nehtar.ru"
-          }
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "d.nehtar.ru",
-          "fingerprint": "safari"
-        }
-      }
-    },
-    {
-      "tag": "igareck-node-015",
+      "tag": "igareck-node-019",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -956,168 +1156,16 @@
       }
     },
     {
-      "tag": "igareck-node-016",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "a.webcraft-lab.org",
-            "port": 9446,
-            "users": [
-              {
-                "id": "fcf6d83c-e8a0-4afa-ac4a-0e2109f7f241",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "raw",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "rawSettings": {
-          "header": {
-            "type": "none"
-          }
-        },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "a.webcraft-lab.org",
-          "fingerprint": "android",
-          "publicKey": "uVwRV31gpiGSl0EpHof_vtK8HW0I2K6Cd_DTBDfjrGQ",
-          "shortId": "cd02457b7409923f"
-        }
-      }
-    },
-    {
-      "tag": "igareck-node-017",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "a.webcraft-lab.org",
-            "port": 9446,
-            "users": [
-              {
-                "id": "fcf6d83c-e8a0-4afa-ac4a-0e2109f7f241",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "raw",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "rawSettings": {
-          "header": {
-            "type": "none"
-          }
-        },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "a.webcraft-lab.org",
-          "fingerprint": "chrome",
-          "publicKey": "uVwRV31gpiGSl0EpHof_vtK8HW0I2K6Cd_DTBDfjrGQ",
-          "shortId": "cd02457b7409923f"
-        }
-      }
-    },
-    {
-      "tag": "igareck-node-018",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "a.webcraft-lab.org",
-            "port": 9446,
-            "users": [
-              {
-                "id": "fcf6d83c-e8a0-4afa-ac4a-0e2109f7f241",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "raw",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "rawSettings": {
-          "header": {
-            "type": "none"
-          }
-        },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "a.webcraft-lab.org",
-          "fingerprint": "firefox",
-          "publicKey": "uVwRV31gpiGSl0EpHof_vtK8HW0I2K6Cd_DTBDfjrGQ",
-          "shortId": "cd02457b7409923f"
-        }
-      }
-    },
-    {
-      "tag": "igareck-node-019",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "a.webcraft-lab.org",
-            "port": 9446,
-            "users": [
-              {
-                "id": "fcf6d83c-e8a0-4afa-ac4a-0e2109f7f241",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "raw",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "rawSettings": {
-          "header": {
-            "type": "none"
-          }
-        },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "a.webcraft-lab.org",
-          "fingerprint": "ios",
-          "publicKey": "uVwRV31gpiGSl0EpHof_vtK8HW0I2K6Cd_DTBDfjrGQ",
-          "shortId": "cd02457b7409923f"
-        }
-      }
-    },
-    {
       "tag": "igareck-node-020",
       "protocol": "vless",
       "settings": {
         "vnext": [
           {
-            "address": "a.webcraft-lab.org",
-            "port": 9446,
+            "address": "95.129.236.149",
+            "port": 443,
             "users": [
               {
-                "id": "fcf6d83c-e8a0-4afa-ac4a-0e2109f7f241",
+                "id": "6bdb99f8-ff57-48de-bc83-f81339e95337",
                 "encryption": "none"
               }
             ]
@@ -1125,23 +1173,59 @@
         ]
       },
       "streamSettings": {
-        "network": "raw",
+        "network": "ws",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
           "tcpKeepAliveInterval": 60,
           "dialerProxy": "fragment"
         },
-        "rawSettings": {
-          "header": {
-            "type": "none"
+        "wsSettings": {
+          "path": "/gateway/v1/ws/ed538a1fa54bd54fb14352a847675357",
+          "headers": {
+            "Host": "d.nehtar.ru"
           }
         },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "a.webcraft-lab.org",
-          "fingerprint": "qq",
-          "publicKey": "uVwRV31gpiGSl0EpHof_vtK8HW0I2K6Cd_DTBDfjrGQ",
-          "shortId": "cd02457b7409923f"
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "d.nehtar.ru",
+          "fingerprint": "qq"
+        }
+      }
+    },
+    {
+      "tag": "igareck-node-021",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "95.129.236.149",
+            "port": 443,
+            "users": [
+              {
+                "id": "6bdb99f8-ff57-48de-bc83-f81339e95337",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "ws",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
+        },
+        "wsSettings": {
+          "path": "/gateway/v1/ws/ed538a1fa54bd54fb14352a847675357",
+          "headers": {
+            "Host": "d.nehtar.ru"
+          }
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "d.nehtar.ru",
+          "fingerprint": "safari"
         }
       }
     },
