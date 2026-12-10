@@ -8,7 +8,7 @@
     ],
     "client": "v2rayNG",
     "source": "WHITE-CIDR-RU-checked.txt",
-    "source_datetime": "2026-12-10 02:52 Moscow"
+    "source_datetime": "2026-12-10 04:19 Moscow"
   },
   "log": {
     "loglevel": "warning"
@@ -69,7 +69,8 @@
           "full:localhost",
           "domain:local",
           "domain:lan",
-          "regexp:^[^.]+$"
+          "regexp:^[^.]+$",
+          "full:ru.srv.fx-srv.org"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -125,7 +126,8 @@
           "full:doh.dns4all.eu",
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
-          "full:blank.dnsforge.de"
+          "full:blank.dnsforge.de",
+          "full:ru.srv.fx-srv.org"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -145,7 +147,8 @@
           "full:doh.dns4all.eu",
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
-          "full:blank.dnsforge.de"
+          "full:blank.dnsforge.de",
+          "full:ru.srv.fx-srv.org"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -165,7 +168,8 @@
           "full:doh.dns4all.eu",
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
-          "full:blank.dnsforge.de"
+          "full:blank.dnsforge.de",
+          "full:ru.srv.fx-srv.org"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -185,7 +189,8 @@
           "full:doh.dns4all.eu",
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
-          "full:blank.dnsforge.de"
+          "full:blank.dnsforge.de",
+          "full:ru.srv.fx-srv.org"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -205,7 +210,8 @@
           "full:doh.dns4all.eu",
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
-          "full:blank.dnsforge.de"
+          "full:blank.dnsforge.de",
+          "full:ru.srv.fx-srv.org"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -225,7 +231,8 @@
           "full:doh.dns4all.eu",
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
-          "full:blank.dnsforge.de"
+          "full:blank.dnsforge.de",
+          "full:ru.srv.fx-srv.org"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -245,7 +252,8 @@
           "full:doh.dns4all.eu",
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
-          "full:blank.dnsforge.de"
+          "full:blank.dnsforge.de",
+          "full:ru.srv.fx-srv.org"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -265,7 +273,8 @@
           "full:doh.dns4all.eu",
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
-          "full:blank.dnsforge.de"
+          "full:blank.dnsforge.de",
+          "full:ru.srv.fx-srv.org"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -285,7 +294,8 @@
           "full:doh.dns4all.eu",
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
-          "full:blank.dnsforge.de"
+          "full:blank.dnsforge.de",
+          "full:ru.srv.fx-srv.org"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -305,7 +315,8 @@
           "full:doh.dns4all.eu",
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
-          "full:blank.dnsforge.de"
+          "full:blank.dnsforge.de",
+          "full:ru.srv.fx-srv.org"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -325,7 +336,8 @@
           "full:doh.dns4all.eu",
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
-          "full:blank.dnsforge.de"
+          "full:blank.dnsforge.de",
+          "full:ru.srv.fx-srv.org"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -345,7 +357,8 @@
           "full:doh.dns4all.eu",
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
-          "full:blank.dnsforge.de"
+          "full:blank.dnsforge.de",
+          "full:ru.srv.fx-srv.org"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -433,11 +446,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "185.86.147.76",
-            "port": 443,
+            "address": "ru.srv.fx-srv.org",
+            "port": 8443,
             "users": [
               {
-                "id": "6229b53d-7e13-43ed-bf31-b81d6191f0db",
+                "id": "75f04bde-bac5-02bc-badb-94618f26626d",
                 "encryption": "none"
               }
             ]
@@ -445,23 +458,23 @@
         ]
       },
       "streamSettings": {
-        "network": "grpc",
+        "network": "raw",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
         },
-        "grpcSettings": {
-          "serviceName": "grpc",
-          "multiMode": false
+        "rawSettings": {
+          "header": {
+            "type": "none"
+          }
         },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "node227.rushtaxi.ru",
-          "fingerprint": "chrome",
-          "alpn": [
-            "h2",
-            "http/1.1"
-          ]
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "ru.srv.fx-srv.org",
+          "fingerprint": "firefox",
+          "publicKey": "zj96A3uit1oY9lhDa6Tq6RQSt8nkOK9FvxsraIT1-2c",
+          "shortId": "cff755b6abaaac41"
         }
       }
     },
@@ -471,11 +484,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "185.86.147.76",
-            "port": 443,
+            "address": "ru.srv.fx-srv.org",
+            "port": 8443,
             "users": [
               {
-                "id": "6229b53d-7e13-43ed-bf31-b81d6191f0db",
+                "id": "75f04bde-bac5-02bc-badb-94618f26626d",
                 "encryption": "none"
               }
             ]
@@ -483,23 +496,23 @@
         ]
       },
       "streamSettings": {
-        "network": "grpc",
+        "network": "raw",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
         },
-        "grpcSettings": {
-          "serviceName": "grpc",
-          "multiMode": false
+        "rawSettings": {
+          "header": {
+            "type": "none"
+          }
         },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "node227.rushtaxi.ru",
-          "fingerprint": "firefox",
-          "alpn": [
-            "h2",
-            "http/1.1"
-          ]
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "ru.srv.fx-srv.org",
+          "fingerprint": "chrome",
+          "publicKey": "zj96A3uit1oY9lhDa6Tq6RQSt8nkOK9FvxsraIT1-2c",
+          "shortId": "cff755b6abaaac41"
         }
       }
     },
@@ -509,11 +522,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "185.86.147.76",
-            "port": 443,
+            "address": "ru.srv.fx-srv.org",
+            "port": 8443,
             "users": [
               {
-                "id": "6229b53d-7e13-43ed-bf31-b81d6191f0db",
+                "id": "75f04bde-bac5-02bc-badb-94618f26626d",
                 "encryption": "none"
               }
             ]
@@ -521,23 +534,23 @@
         ]
       },
       "streamSettings": {
-        "network": "grpc",
+        "network": "raw",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
         },
-        "grpcSettings": {
-          "serviceName": "grpc",
-          "multiMode": false
+        "rawSettings": {
+          "header": {
+            "type": "none"
+          }
         },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "node227.rushtaxi.ru",
-          "fingerprint": "ios",
-          "alpn": [
-            "h2",
-            "http/1.1"
-          ]
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "ru.srv.fx-srv.org",
+          "fingerprint": "edge",
+          "publicKey": "zj96A3uit1oY9lhDa6Tq6RQSt8nkOK9FvxsraIT1-2c",
+          "shortId": "cff755b6abaaac41"
         }
       }
     },
@@ -547,11 +560,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "185.86.147.76",
-            "port": 443,
+            "address": "ru.srv.fx-srv.org",
+            "port": 8443,
             "users": [
               {
-                "id": "6229b53d-7e13-43ed-bf31-b81d6191f0db",
+                "id": "75f04bde-bac5-02bc-badb-94618f26626d",
                 "encryption": "none"
               }
             ]
@@ -559,23 +572,23 @@
         ]
       },
       "streamSettings": {
-        "network": "grpc",
+        "network": "raw",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
         },
-        "grpcSettings": {
-          "serviceName": "grpc",
-          "multiMode": false
+        "rawSettings": {
+          "header": {
+            "type": "none"
+          }
         },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "node227.rushtaxi.ru",
-          "fingerprint": "qq",
-          "alpn": [
-            "h2",
-            "http/1.1"
-          ]
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "ru.srv.fx-srv.org",
+          "fingerprint": "ios",
+          "publicKey": "zj96A3uit1oY9lhDa6Tq6RQSt8nkOK9FvxsraIT1-2c",
+          "shortId": "cff755b6abaaac41"
         }
       }
     },
@@ -585,11 +598,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "185.86.147.76",
-            "port": 443,
+            "address": "ru.srv.fx-srv.org",
+            "port": 8443,
             "users": [
               {
-                "id": "6229b53d-7e13-43ed-bf31-b81d6191f0db",
+                "id": "75f04bde-bac5-02bc-badb-94618f26626d",
                 "encryption": "none"
               }
             ]
@@ -597,24 +610,43 @@
         ]
       },
       "streamSettings": {
-        "network": "grpc",
+        "network": "raw",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
         },
-        "grpcSettings": {
-          "serviceName": "grpc",
-          "multiMode": false
+        "rawSettings": {
+          "header": {
+            "type": "none"
+          }
         },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "node227.rushtaxi.ru",
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "ru.srv.fx-srv.org",
           "fingerprint": "safari",
-          "alpn": [
-            "h2",
-            "http/1.1"
-          ]
+          "publicKey": "zj96A3uit1oY9lhDa6Tq6RQSt8nkOK9FvxsraIT1-2c",
+          "shortId": "cff755b6abaaac41"
         }
+      }
+    },
+    {
+      "tag": "fragment",
+      "protocol": "freedom",
+      "settings": {
+        "fragment": {
+          "packets": "1-3",
+          "length": "50-100",
+          "interval": "10-20",
+          "maxSplit": "10"
+        },
+        "noises": [
+          {
+            "type": "rand",
+            "packet": "50-150",
+            "delay": "10-50"
+          }
+        ]
       }
     },
     {
