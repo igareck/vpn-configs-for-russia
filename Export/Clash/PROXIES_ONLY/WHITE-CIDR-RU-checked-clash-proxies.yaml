@@ -2,14 +2,28 @@
 # Igareck Mihomo Subscription
 # Источник/Source: WHITE-CIDR-RU-checked.txt
 # 🏳️ БЕЛЫЕ СПИСКИ 🏳️ WHITE LISTS | CIDR | Только VK, Yandex, CDNvideo, Beeline
-# Количество/Quantity: 5
-# Date/Time: 2026-12-15 / 22:12 (Moscow)
+# Количество/Quantity: 8
+# Date/Time: 2026-12-15 / 23:46 (Moscow)
 #
 # Не содержит никаких настроек, только список прокси / No settings, just proxies list;
 # ============================================================
 
 proxies:
-- name: Igareck Node 001 | 🇳🇱 The Netherlands [*CIDR] VK
+- name: Igareck Node 001 | 🇸🇪 Sweden [*CIDR] YA
+  type: vless
+  server: "\x6d\x6f\x73\x74\x69\x6b\x2e\x6a\x75\x6b\x2e\x73\x75"
+  port: 80
+  uuid: "\x65\x36\x36\x31\x38\x65\x37\x34\x2d\x61\x63\x31\x38\x2d\x34\x61\x63\x36\x2d\x62\x37\x30\x62\x2d\x64\x32\x63\x33\x35\x37\x61\x38\x62\x65\x38\x36"
+  udp: true
+  tls: true
+  servername: "\x63\x64\x6e\x2e\x6a\x75\x6b\x2e\x73\x75"
+  alpn:
+  - h2
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: grpc
+- name: Igareck Node 002 | 🇳🇱 The Netherlands [*CIDR] VK
   type: vless
   server: "\x31\x38\x35\x2e\x38\x36\x2e\x31\x34\x37\x2e\x32\x30\x34"
   port: 14443
@@ -22,7 +36,7 @@ proxies:
     path: /euapws
     headers:
       Host: ras.rtkdvbr.cc
-- name: Igareck Node 002 | 🇷🇺 Russia | 🌐 [*CIDR] CDN
+- name: Igareck Node 003 | 🇷🇺 Russia | 🌐 [*CIDR] CDN
   type: vless
   server: "\x34\x36\x2e\x32\x34\x33\x2e\x32\x33\x32\x2e\x32\x32\x32"
   port: 2053
@@ -38,7 +52,21 @@ proxies:
     path: /api/v1/updates
     headers:
       Host: scarletlagoon.com
-- name: Igareck Node 003 | 🇷🇺 Russia | 🌐 [*CIDR] CDN
+- name: Igareck Node 004 | 🇷🇺 Russia | 🌐 [*CIDR] CDN
+  type: vless
+  server: "\x34\x36\x2e\x32\x34\x33\x2e\x32\x33\x32\x2e\x31\x30\x30"
+  port: 2083
+  uuid: "\x65\x63\x66\x38\x65\x63\x61\x61\x2d\x32\x61\x31\x31\x2d\x34\x33\x61\x63\x2d\x39\x33\x66\x62\x2d\x38\x62\x30\x32\x61\x31\x31\x66\x34\x36\x36\x38"
+  udp: true
+  tls: true
+  servername: "\x77\x61\x72\x6d\x67\x75\x6c\x6c\x2e\x63\x6f\x6d"
+  client-fingerprint: firefox
+  network: xhttp
+  xhttp-opts:
+    path: /api/v1/upload
+    host: warmgull.com
+    mode: auto
+- name: Igareck Node 005 | 🇷🇺 Russia | 🌐 [*CIDR] CDN
   type: vless
   server: "\x34\x36\x2e\x32\x34\x33\x2e\x32\x33\x34\x2e\x32\x33\x30"
   port: 2053
@@ -51,7 +79,7 @@ proxies:
     path: /api/v2/events
     headers:
       Host: burstwe.net
-- name: Igareck Node 004 | 🇷🇺 Russia | 🌐 [*CIDR] CDN
+- name: Igareck Node 006 | 🇷🇺 Russia | 🌐 [*CIDR] CDN
   type: vless
   server: "\x34\x36\x2e\x32\x34\x33\x2e\x32\x33\x34\x2e\x32\x33\x30"
   port: 2053
@@ -66,7 +94,24 @@ proxies:
     path: /api/v2/events
     headers:
       Host: burstwe.net
-- name: Igareck Node 005 | 🇷🇺 Russia | 🌐 [*CIDR] CDN
+- name: Igareck Node 007 | 🇷🇺 Russia | 🌐 [*CIDR] CDN
+  type: vless
+  server: "\x77\x61\x72\x6d\x67\x75\x6c\x6c\x2e\x63\x6f\x6d"
+  port: 2083
+  uuid: "\x65\x63\x66\x38\x65\x63\x61\x61\x2d\x32\x61\x31\x31\x2d\x34\x33\x61\x63\x2d\x39\x33\x66\x62\x2d\x38\x62\x30\x32\x61\x31\x31\x66\x34\x36\x36\x38"
+  udp: true
+  tls: true
+  servername: "\x77\x61\x72\x6d\x67\x75\x6c\x6c\x2e\x63\x6f\x6d"
+  alpn:
+  - http/1.1
+  - h2
+  client-fingerprint: firefox
+  network: xhttp
+  xhttp-opts:
+    path: /api/v1/upload
+    host: warmgull.com
+    mode: auto
+- name: Igareck Node 008 | 🇷🇺 Russia | 🌐 [*CIDR] CDN
   type: vless
   server: "\x77\x61\x72\x6d\x67\x75\x6c\x6c\x2e\x63\x6f\x6d"
   port: 2083
