@@ -2,8 +2,8 @@
 # Igareck Mihomo Subscription
 # Источник/Source: WHITE-CIDR-RU-checked.txt
 # 🏳️ БЕЛЫЕ СПИСКИ 🏳️ WHITE LISTS | CIDR | Только VK, Yandex, CDNvideo, Beeline
-# Количество/Quantity: 38
-# Date/Time: 2026-12-19 / 04:44 (Moscow)
+# Количество/Quantity: 40
+# Date/Time: 2026-12-19 / 06:10 (Moscow)
 #
 # Не содержит никаких настроек, только список прокси / No settings, just proxies list;
 # ============================================================
@@ -20,7 +20,7 @@ proxies:
   alpn:
   - http/1.1
   - h2
-  client-fingerprint: firefox
+  client-fingerprint: chrome
   network: xhttp
   xhttp-opts:
     path: /api/v1/upload
@@ -48,7 +48,10 @@ proxies:
   udp: true
   tls: true
   servername: "\x64\x65\x61\x72\x73\x61\x69\x6c\x2e\x63\x6f\x6d"
-  client-fingerprint: firefox
+  alpn:
+  - http/1.1
+  - h2
+  client-fingerprint: android
   network: xhttp
   xhttp-opts:
     path: /api/v1/upload
@@ -57,34 +60,6 @@ proxies:
 - name: Igareck Node 004 | 🇧🇬 Bulgaria | [*CIDR] VK
   type: vless
   server: "\x73\x6c\x69\x6d\x65\x6c\x6b\x2e\x63\x6f\x6d"
-  port: 443
-  uuid: "\x65\x63\x66\x38\x65\x63\x61\x61\x2d\x32\x61\x31\x31\x2d\x34\x33\x61\x63\x2d\x39\x33\x66\x62\x2d\x38\x62\x30\x32\x61\x31\x31\x66\x34\x36\x36\x38"
-  udp: true
-  tls: true
-  servername: "\x64\x65\x61\x72\x73\x61\x69\x6c\x2e\x63\x6f\x6d"
-  client-fingerprint: ios
-  network: xhttp
-  xhttp-opts:
-    path: /api/v1/upload
-    host: dearsail.com
-    mode: auto
-- name: Igareck Node 005 | 🇧🇬 Bulgaria | [*CIDR] VK
-  type: vless
-  server: "\x73\x6c\x69\x6d\x65\x6c\x6b\x2e\x63\x6f\x6d"
-  port: 443
-  uuid: "\x65\x63\x66\x38\x65\x63\x61\x61\x2d\x32\x61\x31\x31\x2d\x34\x33\x61\x63\x2d\x39\x33\x66\x62\x2d\x38\x62\x30\x32\x61\x31\x31\x66\x34\x36\x36\x38"
-  udp: true
-  tls: true
-  servername: "\x64\x65\x61\x72\x73\x61\x69\x6c\x2e\x63\x6f\x6d"
-  client-fingerprint: safari
-  network: xhttp
-  xhttp-opts:
-    path: /api/v1/upload
-    host: dearsail.com
-    mode: auto
-- name: Igareck Node 006 | 🇧🇬 Bulgaria | 🌐 [*CIDR] VK
-  type: vless
-  server: "\x31\x38\x35\x2e\x38\x36\x2e\x31\x34\x35\x2e\x31\x31\x38"
   port: 443
   uuid: "\x65\x63\x66\x38\x65\x63\x61\x61\x2d\x32\x61\x31\x31\x2d\x34\x33\x61\x63\x2d\x39\x33\x66\x62\x2d\x38\x62\x30\x32\x61\x31\x31\x66\x34\x36\x36\x38"
   udp: true
@@ -99,6 +74,39 @@ proxies:
     path: /api/v1/upload
     host: dearsail.com
     mode: auto
+- name: Igareck Node 005 | 🇧🇬 Bulgaria | [*CIDR] VK
+  type: vless
+  server: "\x73\x6c\x69\x6d\x65\x6c\x6b\x2e\x63\x6f\x6d"
+  port: 443
+  uuid: "\x65\x63\x66\x38\x65\x63\x61\x61\x2d\x32\x61\x31\x31\x2d\x34\x33\x61\x63\x2d\x39\x33\x66\x62\x2d\x38\x62\x30\x32\x61\x31\x31\x66\x34\x36\x36\x38"
+  udp: true
+  tls: true
+  servername: "\x64\x65\x61\x72\x73\x61\x69\x6c\x2e\x63\x6f\x6d"
+  alpn:
+  - http/1.1
+  - h2
+  client-fingerprint: ios
+  network: xhttp
+  xhttp-opts:
+    path: /api/v1/upload
+    host: dearsail.com
+    mode: auto
+- name: Igareck Node 006 | 🇧🇬 Bulgaria | 🌐 [*CIDR] VK
+  type: vless
+  server: "\x31\x38\x35\x2e\x38\x36\x2e\x31\x34\x35\x2e\x31\x31\x38"
+  port: 443
+  uuid: "\x65\x63\x66\x38\x65\x63\x61\x61\x2d\x32\x61\x31\x31\x2d\x34\x33\x61\x63\x2d\x39\x33\x66\x62\x2d\x38\x62\x30\x32\x61\x31\x31\x66\x34\x36\x36\x38"
+  udp: true
+  tls: true
+  servername: "\x64\x65\x61\x72\x73\x61\x69\x6c\x2e\x63\x6f\x6d"
+  alpn:
+  - http%2F1.1%2Ch2
+  client-fingerprint: edge
+  network: xhttp
+  xhttp-opts:
+    path: /api/v1/upload
+    host: dearsail.com
+    mode: auto
 - name: Igareck Node 007 | 🇧🇬 Bulgaria | 🌐 [*CIDR] VK
   type: vless
   server: "\x31\x38\x35\x2e\x38\x36\x2e\x31\x34\x35\x2e\x31\x31\x38"
@@ -107,7 +115,9 @@ proxies:
   udp: true
   tls: true
   servername: "\x64\x65\x61\x72\x73\x61\x69\x6c\x2e\x63\x6f\x6d"
-  client-fingerprint: edge
+  alpn:
+  - http%2F1.1%2Ch2
+  client-fingerprint: ios
   network: xhttp
   xhttp-opts:
     path: /api/v1/upload
@@ -121,7 +131,10 @@ proxies:
   udp: true
   tls: true
   servername: "\x64\x65\x61\x72\x73\x61\x69\x6c\x2e\x63\x6f\x6d"
-  client-fingerprint: safari
+  alpn:
+  - http/1.1
+  - h2
+  client-fingerprint: ios
   network: xhttp
   xhttp-opts:
     path: /api/v1/upload
@@ -143,16 +156,13 @@ proxies:
     mode: auto
 - name: Igareck Node 010 | 🇧🇬 Bulgaria | 🌐 [*CIDR] VK
   type: vless
-  server: "\x73\x6c\x69\x6d\x65\x6c\x6b\x2e\x63\x6f\x6d"
+  server: "\x31\x38\x35\x2e\x38\x36\x2e\x31\x34\x35\x2e\x31\x31\x38"
   port: 443
   uuid: "\x65\x63\x66\x38\x65\x63\x61\x61\x2d\x32\x61\x31\x31\x2d\x34\x33\x61\x63\x2d\x39\x33\x66\x62\x2d\x38\x62\x30\x32\x61\x31\x31\x66\x34\x36\x36\x38"
   udp: true
   tls: true
   servername: "\x64\x65\x61\x72\x73\x61\x69\x6c\x2e\x63\x6f\x6d"
-  alpn:
-  - http/1.1
-  - h2
-  client-fingerprint: firefox
+  client-fingerprint: chrome
   network: xhttp
   xhttp-opts:
     path: /api/v1/upload
@@ -160,16 +170,15 @@ proxies:
     mode: auto
 - name: Igareck Node 011 | 🇧🇬 Bulgaria | 🌐 | [*CIDR] VK
   type: vless
-  server: "\x73\x6c\x69\x6d\x65\x6c\x6b\x2e\x63\x6f\x6d"
+  server: "\x31\x38\x35\x2e\x38\x36\x2e\x31\x34\x35\x2e\x31\x31\x38"
   port: 443
   uuid: "\x65\x63\x66\x38\x65\x63\x61\x61\x2d\x32\x61\x31\x31\x2d\x34\x33\x61\x63\x2d\x39\x33\x66\x62\x2d\x38\x62\x30\x32\x61\x31\x31\x66\x34\x36\x36\x38"
   udp: true
   tls: true
   servername: "\x64\x65\x61\x72\x73\x61\x69\x6c\x2e\x63\x6f\x6d"
   alpn:
-  - http/1.1
-  - h2
-  client-fingerprint: edge
+  - http%2F1.1%2Ch2
+  client-fingerprint: android
   network: xhttp
   xhttp-opts:
     path: /api/v1/upload
@@ -177,23 +186,6 @@ proxies:
     mode: auto
 - name: Igareck Node 012 | 🇧🇬 Bulgaria | 🌐 | [*CIDR] VK
   type: vless
-  server: "\x73\x6c\x69\x6d\x65\x6c\x6b\x2e\x63\x6f\x6d"
-  port: 443
-  uuid: "\x65\x63\x66\x38\x65\x63\x61\x61\x2d\x32\x61\x31\x31\x2d\x34\x33\x61\x63\x2d\x39\x33\x66\x62\x2d\x38\x62\x30\x32\x61\x31\x31\x66\x34\x36\x36\x38"
-  udp: true
-  tls: true
-  servername: "\x64\x65\x61\x72\x73\x61\x69\x6c\x2e\x63\x6f\x6d"
-  alpn:
-  - http/1.1
-  - h2
-  client-fingerprint: ios
-  network: xhttp
-  xhttp-opts:
-    path: /api/v1/upload
-    host: dearsail.com
-    mode: auto
-- name: Igareck Node 013 | 🇧🇬 Bulgaria [*CIDR] VK
-  type: vless
   server: "\x31\x38\x35\x2e\x38\x36\x2e\x31\x34\x35\x2e\x31\x31\x38"
   port: 443
   uuid: "\x65\x63\x66\x38\x65\x63\x61\x61\x2d\x32\x61\x31\x31\x2d\x34\x33\x61\x63\x2d\x39\x33\x66\x62\x2d\x38\x62\x30\x32\x61\x31\x31\x66\x34\x36\x36\x38"
@@ -201,32 +193,42 @@ proxies:
   tls: true
   servername: "\x64\x65\x61\x72\x73\x61\x69\x6c\x2e\x63\x6f\x6d"
   alpn:
-  - http/1.1
-  - h2
+  - http%2F1.1%2Ch2
+  client-fingerprint: firefox
+  network: xhttp
+  xhttp-opts:
+    path: /api/v1/upload
+    host: dearsail.com
+    mode: auto
+- name: Igareck Node 013 | 🇧🇬 Bulgaria | 🌐 | [*CIDR] VK
+  type: vless
+  server: "\x31\x38\x35\x2e\x38\x36\x2e\x31\x34\x35\x2e\x31\x31\x38"
+  port: 443
+  uuid: "\x65\x63\x66\x38\x65\x63\x61\x61\x2d\x32\x61\x31\x31\x2d\x34\x33\x61\x63\x2d\x39\x33\x66\x62\x2d\x38\x62\x30\x32\x61\x31\x31\x66\x34\x36\x36\x38"
+  udp: true
+  tls: true
+  servername: "\x64\x65\x61\x72\x73\x61\x69\x6c\x2e\x63\x6f\x6d"
+  client-fingerprint: android
+  network: xhttp
+  xhttp-opts:
+    path: /api/v1/upload
+    host: dearsail.com
+    mode: auto
+- name: Igareck Node 014 | 🇧🇬 Bulgaria | 🌐 | [*CIDR] VK
+  type: vless
+  server: "\x31\x38\x35\x2e\x38\x36\x2e\x31\x34\x35\x2e\x31\x31\x38"
+  port: 443
+  uuid: "\x65\x63\x66\x38\x65\x63\x61\x61\x2d\x32\x61\x31\x31\x2d\x34\x33\x61\x63\x2d\x39\x33\x66\x62\x2d\x38\x62\x30\x32\x61\x31\x31\x66\x34\x36\x36\x38"
+  udp: true
+  tls: true
+  servername: "\x64\x65\x61\x72\x73\x61\x69\x6c\x2e\x63\x6f\x6d"
   client-fingerprint: chrome
   network: xhttp
   xhttp-opts:
     path: /api/v1/upload
     host: dearsail.com
     mode: auto
-- name: Igareck Node 014 | 🇧🇬 Bulgaria [*CIDR] VK
-  type: vless
-  server: "\x31\x38\x35\x2e\x38\x36\x2e\x31\x34\x35\x2e\x31\x31\x38"
-  port: 443
-  uuid: "\x65\x63\x66\x38\x65\x63\x61\x61\x2d\x32\x61\x31\x31\x2d\x34\x33\x61\x63\x2d\x39\x33\x66\x62\x2d\x38\x62\x30\x32\x61\x31\x31\x66\x34\x36\x36\x38"
-  udp: true
-  tls: true
-  servername: "\x64\x65\x61\x72\x73\x61\x69\x6c\x2e\x63\x6f\x6d"
-  alpn:
-  - http/1.1
-  - h2
-  client-fingerprint: ios
-  network: xhttp
-  xhttp-opts:
-    path: /api/v1/upload
-    host: dearsail.com
-    mode: auto
-- name: Igareck Node 015 | 🇧🇬 Bulgaria [*CIDR] VK
+- name: Igareck Node 015 | 🇧🇬 Bulgaria | 🌐 | [*CIDR] VK
   type: vless
   server: "\x31\x38\x35\x2e\x38\x36\x2e\x31\x34\x35\x2e\x31\x31\x38"
   port: 443
@@ -248,7 +250,10 @@ proxies:
   udp: true
   tls: true
   servername: "\x64\x65\x61\x72\x73\x61\x69\x6c\x2e\x63\x6f\x6d"
-  client-fingerprint: chrome
+  alpn:
+  - http/1.1
+  - h2
+  client-fingerprint: edge
   network: xhttp
   xhttp-opts:
     path: /api/v1/upload
@@ -262,13 +267,61 @@ proxies:
   udp: true
   tls: true
   servername: "\x64\x65\x61\x72\x73\x61\x69\x6c\x2e\x63\x6f\x6d"
+  alpn:
+  - http/1.1
+  - h2
+  client-fingerprint: safari
+  network: xhttp
+  xhttp-opts:
+    path: /api/v1/upload
+    host: dearsail.com
+    mode: auto
+- name: Igareck Node 018 | 🇧🇬 Bulgaria [*CIDR] VK
+  type: vless
+  server: "\x31\x38\x35\x2e\x38\x36\x2e\x31\x34\x35\x2e\x31\x31\x38"
+  port: 443
+  uuid: "\x65\x63\x66\x38\x65\x63\x61\x61\x2d\x32\x61\x31\x31\x2d\x34\x33\x61\x63\x2d\x39\x33\x66\x62\x2d\x38\x62\x30\x32\x61\x31\x31\x66\x34\x36\x36\x38"
+  udp: true
+  tls: true
+  servername: "\x64\x65\x61\x72\x73\x61\x69\x6c\x2e\x63\x6f\x6d"
   client-fingerprint: edge
   network: xhttp
   xhttp-opts:
     path: /api/v1/upload
     host: dearsail.com
     mode: auto
-- name: Igareck Node 018 | 🇷🇺 Russia | 🌐 [*CIDR] VK
+- name: Igareck Node 019 | 🇧🇬 Bulgaria [*CIDR] VK
+  type: vless
+  server: "\x31\x38\x35\x2e\x38\x36\x2e\x31\x34\x35\x2e\x31\x31\x38"
+  port: 443
+  uuid: "\x65\x63\x66\x38\x65\x63\x61\x61\x2d\x32\x61\x31\x31\x2d\x34\x33\x61\x63\x2d\x39\x33\x66\x62\x2d\x38\x62\x30\x32\x61\x31\x31\x66\x34\x36\x36\x38"
+  udp: true
+  tls: true
+  servername: "\x64\x65\x61\x72\x73\x61\x69\x6c\x2e\x63\x6f\x6d"
+  client-fingerprint: qq
+  network: xhttp
+  xhttp-opts:
+    path: /api/v1/upload
+    host: dearsail.com
+    mode: auto
+- name: Igareck Node 020 | 🇧🇬 Bulgaria [*CIDR] VK
+  type: vless
+  server: "\x73\x6c\x69\x6d\x65\x6c\x6b\x2e\x63\x6f\x6d"
+  port: 443
+  uuid: "\x65\x63\x66\x38\x65\x63\x61\x61\x2d\x32\x61\x31\x31\x2d\x34\x33\x61\x63\x2d\x39\x33\x66\x62\x2d\x38\x62\x30\x32\x61\x31\x31\x66\x34\x36\x36\x38"
+  udp: true
+  tls: true
+  servername: "\x64\x65\x61\x72\x73\x61\x69\x6c\x2e\x63\x6f\x6d"
+  alpn:
+  - http/1.1
+  - h2
+  client-fingerprint: qq
+  network: xhttp
+  xhttp-opts:
+    path: /api/v1/upload
+    host: dearsail.com
+    mode: auto
+- name: Igareck Node 021 | 🇷🇺 Russia | 🌐 [*CIDR] VK
   type: vless
   server: "\x31\x38\x35\x2e\x38\x36\x2e\x31\x34\x35\x2e\x31\x31\x38"
   port: 2053
@@ -284,42 +337,6 @@ proxies:
     path: /api/v2/events
     headers:
       Host: smallyak.com
-- name: Igareck Node 019 | 🇷🇺 Russia | 🌐 [*CIDR] VK
-  type: vless
-  server: "\x73\x6d\x61\x6c\x6c\x79\x61\x6b\x2e\x63\x6f\x6d"
-  port: 2053
-  uuid: "\x65\x63\x66\x38\x65\x63\x61\x61\x2d\x32\x61\x31\x31\x2d\x34\x33\x61\x63\x2d\x39\x33\x66\x62\x2d\x38\x62\x30\x32\x61\x31\x31\x66\x34\x36\x36\x38"
-  udp: true
-  tls: true
-  servername: "\x73\x6d\x61\x6c\x6c\x79\x61\x6b\x2e\x63\x6f\x6d"
-  client-fingerprint: android
-  network: ws
-  ws-opts:
-    path: /api/v2/events
-- name: Igareck Node 020 | 🇷🇺 Russia | 🌐 [*CIDR] VK
-  type: vless
-  server: "\x73\x6d\x61\x6c\x6c\x79\x61\x6b\x2e\x63\x6f\x6d"
-  port: 2053
-  uuid: "\x65\x63\x66\x38\x65\x63\x61\x61\x2d\x32\x61\x31\x31\x2d\x34\x33\x61\x63\x2d\x39\x33\x66\x62\x2d\x38\x62\x30\x32\x61\x31\x31\x66\x34\x36\x36\x38"
-  udp: true
-  tls: true
-  servername: "\x73\x6d\x61\x6c\x6c\x79\x61\x6b\x2e\x63\x6f\x6d"
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /api/v2/events
-- name: Igareck Node 021 | 🇷🇺 Russia | 🌐 [*CIDR] VK
-  type: vless
-  server: "\x73\x6d\x61\x6c\x6c\x79\x61\x6b\x2e\x63\x6f\x6d"
-  port: 2053
-  uuid: "\x65\x63\x66\x38\x65\x63\x61\x61\x2d\x32\x61\x31\x31\x2d\x34\x33\x61\x63\x2d\x39\x33\x66\x62\x2d\x38\x62\x30\x32\x61\x31\x31\x66\x34\x36\x36\x38"
-  udp: true
-  tls: true
-  servername: "\x73\x6d\x61\x6c\x6c\x79\x61\x6b\x2e\x63\x6f\x6d"
-  client-fingerprint: edge
-  network: ws
-  ws-opts:
-    path: /api/v2/events
 - name: Igareck Node 022 | 🇷🇺 Russia | 🌐 [*CIDR] VK
   type: vless
   server: "\x73\x6d\x61\x6c\x6c\x79\x61\x6b\x2e\x63\x6f\x6d"
@@ -328,7 +345,7 @@ proxies:
   udp: true
   tls: true
   servername: "\x73\x6d\x61\x6c\x6c\x79\x61\x6b\x2e\x63\x6f\x6d"
-  client-fingerprint: firefox
+  client-fingerprint: android
   network: ws
   ws-opts:
     path: /api/v2/events
@@ -340,7 +357,7 @@ proxies:
   udp: true
   tls: true
   servername: "\x73\x6d\x61\x6c\x6c\x79\x61\x6b\x2e\x63\x6f\x6d"
-  client-fingerprint: ios
+  client-fingerprint: chrome
   network: ws
   ws-opts:
     path: /api/v2/events
@@ -352,7 +369,7 @@ proxies:
   udp: true
   tls: true
   servername: "\x73\x6d\x61\x6c\x6c\x79\x61\x6b\x2e\x63\x6f\x6d"
-  client-fingerprint: safari
+  client-fingerprint: edge
   network: ws
   ws-opts:
     path: /api/v2/events
@@ -364,14 +381,10 @@ proxies:
   udp: true
   tls: true
   servername: "\x73\x6d\x61\x6c\x6c\x79\x61\x6b\x2e\x63\x6f\x6d"
-  alpn:
-  - http/1.1
-  client-fingerprint: android
+  client-fingerprint: firefox
   network: ws
   ws-opts:
     path: /api/v2/events
-    headers:
-      Host: smallyak.com
 - name: Igareck Node 026 | 🇷🇺 Russia | 🌐 [*CIDR] VK
   type: vless
   server: "\x73\x6d\x61\x6c\x6c\x79\x61\x6b\x2e\x63\x6f\x6d"
@@ -380,14 +393,10 @@ proxies:
   udp: true
   tls: true
   servername: "\x73\x6d\x61\x6c\x6c\x79\x61\x6b\x2e\x63\x6f\x6d"
-  alpn:
-  - http/1.1
-  client-fingerprint: chrome
+  client-fingerprint: ios
   network: ws
   ws-opts:
     path: /api/v2/events
-    headers:
-      Host: smallyak.com
 - name: Igareck Node 027 | 🇷🇺 Russia | 🌐 [*CIDR] VK
   type: vless
   server: "\x73\x6d\x61\x6c\x6c\x79\x61\x6b\x2e\x63\x6f\x6d"
@@ -396,14 +405,10 @@ proxies:
   udp: true
   tls: true
   servername: "\x73\x6d\x61\x6c\x6c\x79\x61\x6b\x2e\x63\x6f\x6d"
-  alpn:
-  - http/1.1
-  client-fingerprint: edge
+  client-fingerprint: safari
   network: ws
   ws-opts:
     path: /api/v2/events
-    headers:
-      Host: smallyak.com
 - name: Igareck Node 028 | 🇷🇺 Russia | 🌐 [*CIDR] VK
   type: vless
   server: "\x73\x6d\x61\x6c\x6c\x79\x61\x6b\x2e\x63\x6f\x6d"
@@ -414,7 +419,7 @@ proxies:
   servername: "\x73\x6d\x61\x6c\x6c\x79\x61\x6b\x2e\x63\x6f\x6d"
   alpn:
   - http/1.1
-  client-fingerprint: firefox
+  client-fingerprint: android
   network: ws
   ws-opts:
     path: /api/v2/events
@@ -430,7 +435,7 @@ proxies:
   servername: "\x73\x6d\x61\x6c\x6c\x79\x61\x6b\x2e\x63\x6f\x6d"
   alpn:
   - http/1.1
-  client-fingerprint: ios
+  client-fingerprint: chrome
   network: ws
   ws-opts:
     path: /api/v2/events
@@ -446,7 +451,7 @@ proxies:
   servername: "\x73\x6d\x61\x6c\x6c\x79\x61\x6b\x2e\x63\x6f\x6d"
   alpn:
   - http/1.1
-  client-fingerprint: qq
+  client-fingerprint: edge
   network: ws
   ws-opts:
     path: /api/v2/events
@@ -462,55 +467,55 @@ proxies:
   servername: "\x73\x6d\x61\x6c\x6c\x79\x61\x6b\x2e\x63\x6f\x6d"
   alpn:
   - http/1.1
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /api/v2/events
+    headers:
+      Host: smallyak.com
+- name: Igareck Node 032 | 🇷🇺 Russia | 🌐 [*CIDR] VK
+  type: vless
+  server: "\x73\x6d\x61\x6c\x6c\x79\x61\x6b\x2e\x63\x6f\x6d"
+  port: 2053
+  uuid: "\x65\x63\x66\x38\x65\x63\x61\x61\x2d\x32\x61\x31\x31\x2d\x34\x33\x61\x63\x2d\x39\x33\x66\x62\x2d\x38\x62\x30\x32\x61\x31\x31\x66\x34\x36\x36\x38"
+  udp: true
+  tls: true
+  servername: "\x73\x6d\x61\x6c\x6c\x79\x61\x6b\x2e\x63\x6f\x6d"
+  alpn:
+  - http/1.1
+  client-fingerprint: ios
+  network: ws
+  ws-opts:
+    path: /api/v2/events
+    headers:
+      Host: smallyak.com
+- name: Igareck Node 033 | 🇷🇺 Russia | 🌐 [*CIDR] VK
+  type: vless
+  server: "\x73\x6d\x61\x6c\x6c\x79\x61\x6b\x2e\x63\x6f\x6d"
+  port: 2053
+  uuid: "\x65\x63\x66\x38\x65\x63\x61\x61\x2d\x32\x61\x31\x31\x2d\x34\x33\x61\x63\x2d\x39\x33\x66\x62\x2d\x38\x62\x30\x32\x61\x31\x31\x66\x34\x36\x36\x38"
+  udp: true
+  tls: true
+  servername: "\x73\x6d\x61\x6c\x6c\x79\x61\x6b\x2e\x63\x6f\x6d"
+  alpn:
+  - http/1.1
+  client-fingerprint: qq
+  network: ws
+  ws-opts:
+    path: /api/v2/events
+    headers:
+      Host: smallyak.com
+- name: Igareck Node 034 | 🇷🇺 Russia | 🌐 [*CIDR] VK
+  type: vless
+  server: "\x73\x6d\x61\x6c\x6c\x79\x61\x6b\x2e\x63\x6f\x6d"
+  port: 2053
+  uuid: "\x65\x63\x66\x38\x65\x63\x61\x61\x2d\x32\x61\x31\x31\x2d\x34\x33\x61\x63\x2d\x39\x33\x66\x62\x2d\x38\x62\x30\x32\x61\x31\x31\x66\x34\x36\x36\x38"
+  udp: true
+  tls: true
+  servername: "\x73\x6d\x61\x6c\x6c\x79\x61\x6b\x2e\x63\x6f\x6d"
+  alpn:
+  - http/1.1
   client-fingerprint: safari
-  network: ws
-  ws-opts:
-    path: /api/v2/events
-    headers:
-      Host: smallyak.com
-- name: Igareck Node 032 | 🇷🇺 Russia | 🌐 | [*CIDR] VK
-  type: vless
-  server: "\x31\x38\x35\x2e\x38\x36\x2e\x31\x34\x35\x2e\x31\x31\x38"
-  port: 2053
-  uuid: "\x65\x63\x66\x38\x65\x63\x61\x61\x2d\x32\x61\x31\x31\x2d\x34\x33\x61\x63\x2d\x39\x33\x66\x62\x2d\x38\x62\x30\x32\x61\x31\x31\x66\x34\x36\x36\x38"
-  udp: true
-  tls: true
-  servername: "\x73\x6d\x61\x6c\x6c\x79\x61\x6b\x2e\x63\x6f\x6d"
-  alpn:
-  - http/1.1
-  client-fingerprint: android
-  network: ws
-  ws-opts:
-    path: /api/v2/events
-    headers:
-      Host: smallyak.com
-- name: Igareck Node 033 | 🇷🇺 Russia | 🌐 | [*CIDR] VK
-  type: vless
-  server: "\x31\x38\x35\x2e\x38\x36\x2e\x31\x34\x35\x2e\x31\x31\x38"
-  port: 2053
-  uuid: "\x65\x63\x66\x38\x65\x63\x61\x61\x2d\x32\x61\x31\x31\x2d\x34\x33\x61\x63\x2d\x39\x33\x66\x62\x2d\x38\x62\x30\x32\x61\x31\x31\x66\x34\x36\x36\x38"
-  udp: true
-  tls: true
-  servername: "\x73\x6d\x61\x6c\x6c\x79\x61\x6b\x2e\x63\x6f\x6d"
-  alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /api/v2/events
-    headers:
-      Host: smallyak.com
-- name: Igareck Node 034 | 🇷🇺 Russia | 🌐 | [*CIDR] VK
-  type: vless
-  server: "\x31\x38\x35\x2e\x38\x36\x2e\x31\x34\x35\x2e\x31\x31\x38"
-  port: 2053
-  uuid: "\x65\x63\x66\x38\x65\x63\x61\x61\x2d\x32\x61\x31\x31\x2d\x34\x33\x61\x63\x2d\x39\x33\x66\x62\x2d\x38\x62\x30\x32\x61\x31\x31\x66\x34\x36\x36\x38"
-  udp: true
-  tls: true
-  servername: "\x73\x6d\x61\x6c\x6c\x79\x61\x6b\x2e\x63\x6f\x6d"
-  alpn:
-  - http/1.1
-  client-fingerprint: edge
   network: ws
   ws-opts:
     path: /api/v2/events
@@ -526,7 +531,7 @@ proxies:
   servername: "\x73\x6d\x61\x6c\x6c\x79\x61\x6b\x2e\x63\x6f\x6d"
   alpn:
   - http/1.1
-  client-fingerprint: firefox
+  client-fingerprint: android
   network: ws
   ws-opts:
     path: /api/v2/events
@@ -542,7 +547,7 @@ proxies:
   servername: "\x73\x6d\x61\x6c\x6c\x79\x61\x6b\x2e\x63\x6f\x6d"
   alpn:
   - http/1.1
-  client-fingerprint: ios
+  client-fingerprint: chrome
   network: ws
   ws-opts:
     path: /api/v2/events
@@ -558,18 +563,57 @@ proxies:
   servername: "\x73\x6d\x61\x6c\x6c\x79\x61\x6b\x2e\x63\x6f\x6d"
   alpn:
   - http/1.1
+  client-fingerprint: edge
+  network: ws
+  ws-opts:
+    path: /api/v2/events
+    headers:
+      Host: smallyak.com
+- name: Igareck Node 038 | 🇷🇺 Russia | 🌐 | [*CIDR] VK
+  type: vless
+  server: "\x31\x38\x35\x2e\x38\x36\x2e\x31\x34\x35\x2e\x31\x31\x38"
+  port: 2053
+  uuid: "\x65\x63\x66\x38\x65\x63\x61\x61\x2d\x32\x61\x31\x31\x2d\x34\x33\x61\x63\x2d\x39\x33\x66\x62\x2d\x38\x62\x30\x32\x61\x31\x31\x66\x34\x36\x36\x38"
+  udp: true
+  tls: true
+  servername: "\x73\x6d\x61\x6c\x6c\x79\x61\x6b\x2e\x63\x6f\x6d"
+  alpn:
+  - http/1.1
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /api/v2/events
+    headers:
+      Host: smallyak.com
+- name: Igareck Node 039 | 🇷🇺 Russia | 🌐 | [*CIDR] VK
+  type: vless
+  server: "\x31\x38\x35\x2e\x38\x36\x2e\x31\x34\x35\x2e\x31\x31\x38"
+  port: 2053
+  uuid: "\x65\x63\x66\x38\x65\x63\x61\x61\x2d\x32\x61\x31\x31\x2d\x34\x33\x61\x63\x2d\x39\x33\x66\x62\x2d\x38\x62\x30\x32\x61\x31\x31\x66\x34\x36\x36\x38"
+  udp: true
+  tls: true
+  servername: "\x73\x6d\x61\x6c\x6c\x79\x61\x6b\x2e\x63\x6f\x6d"
+  alpn:
+  - http/1.1
+  client-fingerprint: ios
+  network: ws
+  ws-opts:
+    path: /api/v2/events
+    headers:
+      Host: smallyak.com
+- name: Igareck Node 040 | 🇷🇺 Russia | 🌐 | [*CIDR] VK
+  type: vless
+  server: "\x31\x38\x35\x2e\x38\x36\x2e\x31\x34\x35\x2e\x31\x31\x38"
+  port: 2053
+  uuid: "\x65\x63\x66\x38\x65\x63\x61\x61\x2d\x32\x61\x31\x31\x2d\x34\x33\x61\x63\x2d\x39\x33\x66\x62\x2d\x38\x62\x30\x32\x61\x31\x31\x66\x34\x36\x36\x38"
+  udp: true
+  tls: true
+  servername: "\x73\x6d\x61\x6c\x6c\x79\x61\x6b\x2e\x63\x6f\x6d"
+  alpn:
+  - http/1.1
   client-fingerprint: safari
   network: ws
   ws-opts:
     path: /api/v2/events
     headers:
       Host: smallyak.com
-- name: Igareck Node 038 | 🇱🇹 Lithuania [*CIDR] YA
-  type: hysteria2
-  server: "\x31\x35\x38\x2e\x31\x36\x30\x2e\x31\x34\x33\x2e\x32\x34\x38"
-  port: 7777
-  password: b332ac2f-9cf4-43ca-ad57-191c52b8ca5f
-  udp: true
-  sni: wl2.axiomahub.win
-  alpn:
-  - h3
