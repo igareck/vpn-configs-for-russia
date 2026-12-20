@@ -490,7 +490,7 @@
         "security": "tls",
         "tlsSettings": {
           "serverName": "dearsail.com",
-          "fingerprint": "edge",
+          "fingerprint": "ios",
           "alpn": [
             "http/1.1",
             "h2"
@@ -500,6 +500,90 @@
     },
     {
       "tag": "igareck-node-002",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "slimelk.com",
+            "port": 443,
+            "users": [
+              {
+                "id": "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "xhttp",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60
+        },
+        "xhttpSettings": {
+          "path": "/api/v1/upload",
+          "host": "dearsail.com",
+          "mode": "auto"
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "dearsail.com",
+          "fingerprint": "ios"
+        }
+      }
+    },
+    {
+      "tag": "igareck-node-003",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "slimelk.com",
+            "port": 443,
+            "users": [
+              {
+                "id": "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "xhttp",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60
+        },
+        "xhttpSettings": {
+          "path": "/api/v1/upload",
+          "host": "dearsail.com",
+          "mode": "auto",
+          "extra": {
+            "xmux": {
+              "cMaxReuseTimes": "64-128",
+              "maxConcurrency": "16-32",
+              "maxConnections": 0
+            },
+            "xPaddingBytes": "100-1000",
+            "scMaxEachPostBytes": 1000000,
+            "scMinPostsIntervalMs": 30
+          }
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "dearsail.com",
+          "fingerprint": "edge",
+          "alpn": [
+            "http/1.1",
+            "h2"
+          ]
+        }
+      }
+    },
+    {
+      "tag": "igareck-node-004",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -564,80 +648,6 @@
             "downloadSettings": null,
             "extra": null
           }
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "dearsail.com",
-          "fingerprint": "safari",
-          "alpn": [
-            "http/1.1",
-            "h2"
-          ]
-        }
-      }
-    },
-    {
-      "tag": "igareck-node-003",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "slimelk.com",
-            "port": 443,
-            "users": [
-              {
-                "id": "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "xhttp",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
-        },
-        "xhttpSettings": {
-          "path": "/api/v1/upload",
-          "host": "dearsail.com",
-          "mode": "auto"
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "dearsail.com",
-          "fingerprint": "edge"
-        }
-      }
-    },
-    {
-      "tag": "igareck-node-004",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "slimelk.com",
-            "port": 443,
-            "users": [
-              {
-                "id": "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "xhttp",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
-        },
-        "xhttpSettings": {
-          "path": "/api/v1/upload",
-          "host": "dearsail.com",
-          "mode": "auto"
         },
         "security": "tls",
         "tlsSettings": {
@@ -716,11 +726,7 @@
         "security": "tls",
         "tlsSettings": {
           "serverName": "dearsail.com",
-          "fingerprint": "ios",
-          "alpn": [
-            "http/1.1",
-            "h2"
-          ]
+          "fingerprint": "safari"
         }
       }
     },
@@ -730,7 +736,7 @@
       "settings": {
         "vnext": [
           {
-            "address": "185.86.145.118",
+            "address": "slimelk.com",
             "port": 443,
             "users": [
               {
@@ -750,51 +756,12 @@
         "xhttpSettings": {
           "path": "/api/v1/upload",
           "host": "dearsail.com",
-          "mode": "auto",
-          "extra": {
-            "host": "",
-            "path": "",
-            "mode": "",
-            "headers": null,
-            "xPaddingBytes": "100-1000",
-            "xPaddingObfsMode": false,
-            "xPaddingKey": "",
-            "xPaddingHeader": "",
-            "xPaddingPlacement": "",
-            "xPaddingMethod": "",
-            "uplinkHTTPMethod": "",
-            "sessionIDPlacement": "",
-            "sessionIDKey": "",
-            "sessionIDTable": "",
-            "sessionIDLength": "0",
-            "seqPlacement": "",
-            "seqKey": "",
-            "uplinkDataPlacement": "",
-            "uplinkDataKey": "",
-            "uplinkChunkSize": "0",
-            "noGRPCHeader": false,
-            "noSSEHeader": false,
-            "scMaxEachPostBytes": "1000000",
-            "scMinPostsIntervalMs": "30",
-            "scMaxBufferedPosts": 0,
-            "scStreamUpServerSecs": "0",
-            "serverMaxHeaderBytes": 0,
-            "xmux": {
-              "maxConcurrency": "16-32",
-              "maxConnections": "0",
-              "cMaxReuseTimes": "64-128",
-              "hMaxRequestTimes": "0",
-              "hMaxReusableSecs": "0",
-              "hKeepAlivePeriod": 0
-            },
-            "downloadSettings": null,
-            "extra": null
-          }
+          "mode": "auto"
         },
         "security": "tls",
         "tlsSettings": {
           "serverName": "dearsail.com",
-          "fingerprint": "edge"
+          "fingerprint": "safari"
         }
       }
     },
@@ -804,7 +771,7 @@
       "settings": {
         "vnext": [
           {
-            "address": "185.86.145.118",
+            "address": "slimelk.com",
             "port": 443,
             "users": [
               {
@@ -826,49 +793,24 @@
           "host": "dearsail.com",
           "mode": "auto",
           "extra": {
-            "host": "",
-            "path": "",
-            "mode": "",
-            "headers": null,
-            "xPaddingBytes": "100-1000",
-            "xPaddingObfsMode": false,
-            "xPaddingKey": "",
-            "xPaddingHeader": "",
-            "xPaddingPlacement": "",
-            "xPaddingMethod": "",
-            "uplinkHTTPMethod": "",
-            "sessionIDPlacement": "",
-            "sessionIDKey": "",
-            "sessionIDTable": "",
-            "sessionIDLength": "0",
-            "seqPlacement": "",
-            "seqKey": "",
-            "uplinkDataPlacement": "",
-            "uplinkDataKey": "",
-            "uplinkChunkSize": "0",
-            "noGRPCHeader": false,
-            "noSSEHeader": false,
-            "scMaxEachPostBytes": "1000000",
-            "scMinPostsIntervalMs": "30",
-            "scMaxBufferedPosts": 0,
-            "scStreamUpServerSecs": "0",
-            "serverMaxHeaderBytes": 0,
             "xmux": {
-              "maxConcurrency": "16-32",
-              "maxConnections": "0",
               "cMaxReuseTimes": "64-128",
-              "hMaxRequestTimes": "0",
-              "hMaxReusableSecs": "0",
-              "hKeepAlivePeriod": 0
+              "maxConcurrency": "16-32",
+              "maxConnections": 0
             },
-            "downloadSettings": null,
-            "extra": null
+            "xPaddingBytes": "100-1000",
+            "scMaxEachPostBytes": 1000000,
+            "scMinPostsIntervalMs": 30
           }
         },
         "security": "tls",
         "tlsSettings": {
           "serverName": "dearsail.com",
-          "fingerprint": "ios"
+          "fingerprint": "firefox",
+          "alpn": [
+            "http/1.1",
+            "h2"
+          ]
         }
       }
     },
@@ -942,7 +884,11 @@
         "security": "tls",
         "tlsSettings": {
           "serverName": "dearsail.com",
-          "fingerprint": "safari"
+          "fingerprint": "chrome",
+          "alpn": [
+            "http/1.1",
+            "h2"
+          ]
         }
       }
     },
@@ -952,8 +898,8 @@
       "settings": {
         "vnext": [
           {
-            "address": "slimelk.com",
-            "port": 443,
+            "address": "185.86.145.118",
+            "port": 2053,
             "users": [
               {
                 "id": "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668",
@@ -964,222 +910,30 @@
         ]
       },
       "streamSettings": {
-        "network": "xhttp",
+        "network": "ws",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
         },
-        "xhttpSettings": {
-          "path": "/api/v1/upload",
-          "host": "dearsail.com",
-          "mode": "auto"
+        "wsSettings": {
+          "path": "/api/v2/events",
+          "headers": {
+            "Host": "smallyak.com"
+          }
         },
         "security": "tls",
         "tlsSettings": {
-          "serverName": "dearsail.com",
-          "fingerprint": "firefox"
+          "serverName": "smallyak.com",
+          "fingerprint": "chrome",
+          "alpn": [
+            "http/1.1"
+          ]
         }
       }
     },
     {
       "tag": "igareck-node-010",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "130.193.35.57",
-            "port": 9098,
-            "users": [
-              {
-                "id": "4ef4b9ea-b8d4-58d5-9a75-c1a2e736e859",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "raw",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "rawSettings": {
-          "header": {
-            "type": "none"
-          }
-        },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "promelec.ru",
-          "fingerprint": "android",
-          "publicKey": "uWoKxXeFb0l5-mZnpGpoW9lCY4KmOeayGklp2WUNgxA",
-          "shortId": "34a4c32f"
-        }
-      }
-    },
-    {
-      "tag": "igareck-node-011",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "130.193.35.57",
-            "port": 9098,
-            "users": [
-              {
-                "id": "4ef4b9ea-b8d4-58d5-9a75-c1a2e736e859",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "raw",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "rawSettings": {
-          "header": {
-            "type": "none"
-          }
-        },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "promelec.ru",
-          "fingerprint": "chrome",
-          "publicKey": "uWoKxXeFb0l5-mZnpGpoW9lCY4KmOeayGklp2WUNgxA",
-          "shortId": "34a4c32f"
-        }
-      }
-    },
-    {
-      "tag": "igareck-node-012",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "130.193.35.57",
-            "port": 9098,
-            "users": [
-              {
-                "id": "4ef4b9ea-b8d4-58d5-9a75-c1a2e736e859",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "raw",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "rawSettings": {
-          "header": {
-            "type": "none"
-          }
-        },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "promelec.ru",
-          "fingerprint": "safari",
-          "publicKey": "uWoKxXeFb0l5-mZnpGpoW9lCY4KmOeayGklp2WUNgxA",
-          "shortId": "34a4c32f"
-        }
-      }
-    },
-    {
-      "tag": "igareck-node-013",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "185.86.145.118",
-            "port": 2053,
-            "users": [
-              {
-                "id": "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "ws",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "wsSettings": {
-          "path": "/api/v2/events",
-          "headers": {
-            "Host": "smallyak.com"
-          }
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "smallyak.com",
-          "fingerprint": "chrome",
-          "alpn": [
-            "http/1.1"
-          ]
-        }
-      }
-    },
-    {
-      "tag": "igareck-node-014",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "185.86.145.118",
-            "port": 2053,
-            "users": [
-              {
-                "id": "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "ws",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "wsSettings": {
-          "path": "/api/v2/events",
-          "headers": {
-            "Host": "smallyak.com"
-          }
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "smallyak.com",
-          "fingerprint": "edge",
-          "alpn": [
-            "http/1.1"
-          ]
-        }
-      }
-    },
-    {
-      "tag": "igareck-node-015",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -1219,7 +973,7 @@
       }
     },
     {
-      "tag": "igareck-node-016",
+      "tag": "igareck-node-011",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -1259,7 +1013,7 @@
       }
     },
     {
-      "tag": "igareck-node-017",
+      "tag": "igareck-node-012",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -1299,7 +1053,7 @@
       }
     },
     {
-      "tag": "igareck-node-018",
+      "tag": "igareck-node-013",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -1334,7 +1088,7 @@
       }
     },
     {
-      "tag": "igareck-node-019",
+      "tag": "igareck-node-014",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -1369,7 +1123,7 @@
       }
     },
     {
-      "tag": "igareck-node-020",
+      "tag": "igareck-node-015",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -1404,7 +1158,7 @@
       }
     },
     {
-      "tag": "igareck-node-021",
+      "tag": "igareck-node-016",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -1439,7 +1193,7 @@
       }
     },
     {
-      "tag": "igareck-node-022",
+      "tag": "igareck-node-017",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -1474,7 +1228,7 @@
       }
     },
     {
-      "tag": "igareck-node-023",
+      "tag": "igareck-node-018",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -1509,7 +1263,7 @@
       }
     },
     {
-      "tag": "igareck-node-024",
+      "tag": "igareck-node-019",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -1549,7 +1303,7 @@
       }
     },
     {
-      "tag": "igareck-node-025",
+      "tag": "igareck-node-020",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -1589,7 +1343,7 @@
       }
     },
     {
-      "tag": "igareck-node-026",
+      "tag": "igareck-node-021",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -1629,7 +1383,7 @@
       }
     },
     {
-      "tag": "igareck-node-027",
+      "tag": "igareck-node-022",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -1669,7 +1423,7 @@
       }
     },
     {
-      "tag": "igareck-node-028",
+      "tag": "igareck-node-023",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -1709,7 +1463,7 @@
       }
     },
     {
-      "tag": "igareck-node-029",
+      "tag": "igareck-node-024",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -1749,7 +1503,7 @@
       }
     },
     {
-      "tag": "igareck-node-030",
+      "tag": "igareck-node-025",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -1789,7 +1543,7 @@
       }
     },
     {
-      "tag": "igareck-node-031",
+      "tag": "igareck-node-026",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -1829,7 +1583,7 @@
       }
     },
     {
-      "tag": "igareck-node-032",
+      "tag": "igareck-node-027",
       "protocol": "vless",
       "settings": {
         "vnext": [
