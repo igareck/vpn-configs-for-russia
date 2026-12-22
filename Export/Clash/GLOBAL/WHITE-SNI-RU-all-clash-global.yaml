@@ -2,8 +2,8 @@
 # Igareck Mihomo Subscription
 # Источник/Source: WHITE-SNI-RU-all.txt
 # 🏳️ БЕЛЫЕ СПИСКИ 🏳️ WHITE LISTS | SNI-RU
-# Количество/Quantity: 1
-# Date/Time: 2026-12-21 / 03:40 (Moscow)
+# Количество/Quantity: 2
+# Date/Time: 2026-12-22 / 03:45 (Moscow)
 #
 # Режим / Mode:
 # - Автоматический Выбор лучшего прокси / Igareck Auto Select;
@@ -151,16 +151,32 @@ sniffer:
       ports: [443, 8443]
 
 proxies:
-- name: Igareck Node 001 | 🇳🇱 The Netherlands | 🌐 [SNI-RU] vk.com
-  type: hysteria2
-  server: "\x35\x2e\x31\x32\x39\x2e\x32\x33\x35\x2e\x38\x35"
-  port: 443
-  password: gf1:gfhysteria2024
+- name: Igareck Node 001 | 🇫🇮 Finland | 🌐 [SNI-RU] yandex.ru
+  type: vless
+  server: "\x61\x75\x74\x6f\x2e\x73\x72\x76\x2e\x66\x78\x2d\x73\x72\x76\x2e\x6f\x72\x67"
+  port: 8443
+  uuid: "\x62\x36\x64\x32\x38\x66\x31\x63\x2d\x34\x64\x39\x33\x2d\x34\x65\x38\x37\x2d\x61\x39\x31\x31\x2d\x61\x66\x34\x31\x32\x62\x36\x66\x33\x62\x39\x34"
   udp: true
-  sni: vk.com
-  alpn:
-  - h3
-  skip-cert-verify: true
+  tls: true
+  servername: "\x79\x61\x6e\x64\x65\x78\x2e\x72\x75"
+  client-fingerprint: edge
+  reality-opts:
+    public-key: zj96A3uit1oY9lhDa6Tq6RQSt8nkOK9FvxsraIT1-2c
+    short-id: "cff755b6abaaac41"
+  network: tcp
+- name: Igareck Node 002 | 🇫🇮 Finland | 🌐 | [SNI-RU] yandex.ru
+  type: vless
+  server: "\x61\x75\x74\x6f\x2e\x73\x72\x76\x2e\x66\x78\x2d\x73\x72\x76\x2e\x6f\x72\x67"
+  port: 8443
+  uuid: "\x62\x36\x64\x32\x38\x66\x31\x63\x2d\x34\x64\x39\x33\x2d\x34\x65\x38\x37\x2d\x61\x39\x31\x31\x2d\x61\x66\x34\x31\x32\x62\x36\x66\x33\x62\x39\x34"
+  udp: true
+  tls: true
+  servername: "\x79\x61\x6e\x64\x65\x78\x2e\x72\x75"
+  client-fingerprint: android
+  reality-opts:
+    public-key: zj96A3uit1oY9lhDa6Tq6RQSt8nkOK9FvxsraIT1-2c
+    short-id: "cff755b6abaaac41"
+  network: tcp
 
 proxy-groups:
   - name: "Igareck Auto Select (Автоподключение)"
