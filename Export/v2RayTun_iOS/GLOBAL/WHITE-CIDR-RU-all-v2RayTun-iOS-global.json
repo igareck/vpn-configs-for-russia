@@ -59,7 +59,8 @@
           "domain:lan",
           "regexp:^[^.]+$",
           "full:russianresell.bond",
-          "full:api.stride.surf"
+          "full:api.stride.surf",
+          "full:video.vkimages.io"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -117,7 +118,8 @@
           "full:dns.hostux.net",
           "full:blank.dnsforge.de",
           "full:russianresell.bond",
-          "full:api.stride.surf"
+          "full:api.stride.surf",
+          "full:video.vkimages.io"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -139,7 +141,8 @@
           "full:dns.hostux.net",
           "full:blank.dnsforge.de",
           "full:russianresell.bond",
-          "full:api.stride.surf"
+          "full:api.stride.surf",
+          "full:video.vkimages.io"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -161,7 +164,8 @@
           "full:dns.hostux.net",
           "full:blank.dnsforge.de",
           "full:russianresell.bond",
-          "full:api.stride.surf"
+          "full:api.stride.surf",
+          "full:video.vkimages.io"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -183,7 +187,8 @@
           "full:dns.hostux.net",
           "full:blank.dnsforge.de",
           "full:russianresell.bond",
-          "full:api.stride.surf"
+          "full:api.stride.surf",
+          "full:video.vkimages.io"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -205,7 +210,8 @@
           "full:dns.hostux.net",
           "full:blank.dnsforge.de",
           "full:russianresell.bond",
-          "full:api.stride.surf"
+          "full:api.stride.surf",
+          "full:video.vkimages.io"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -227,7 +233,8 @@
           "full:dns.hostux.net",
           "full:blank.dnsforge.de",
           "full:russianresell.bond",
-          "full:api.stride.surf"
+          "full:api.stride.surf",
+          "full:video.vkimages.io"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -249,7 +256,8 @@
           "full:dns.hostux.net",
           "full:blank.dnsforge.de",
           "full:russianresell.bond",
-          "full:api.stride.surf"
+          "full:api.stride.surf",
+          "full:video.vkimages.io"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -271,7 +279,8 @@
           "full:dns.hostux.net",
           "full:blank.dnsforge.de",
           "full:russianresell.bond",
-          "full:api.stride.surf"
+          "full:api.stride.surf",
+          "full:video.vkimages.io"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -293,7 +302,8 @@
           "full:dns.hostux.net",
           "full:blank.dnsforge.de",
           "full:russianresell.bond",
-          "full:api.stride.surf"
+          "full:api.stride.surf",
+          "full:video.vkimages.io"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -315,7 +325,8 @@
           "full:dns.hostux.net",
           "full:blank.dnsforge.de",
           "full:russianresell.bond",
-          "full:api.stride.surf"
+          "full:api.stride.surf",
+          "full:video.vkimages.io"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -337,7 +348,8 @@
           "full:dns.hostux.net",
           "full:blank.dnsforge.de",
           "full:russianresell.bond",
-          "full:api.stride.surf"
+          "full:api.stride.surf",
+          "full:video.vkimages.io"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -359,7 +371,8 @@
           "full:dns.hostux.net",
           "full:blank.dnsforge.de",
           "full:russianresell.bond",
-          "full:api.stride.surf"
+          "full:api.stride.surf",
+          "full:video.vkimages.io"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -426,38 +439,207 @@
       "settings": {
         "vnext": [
           {
-            "address": "176.108.243.97",
-            "port": 9881,
+            "address": "153.79.180.173",
+            "port": 443,
             "users": [
               {
-                "id": "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124",
-                "encryption": "none"
+                "id": "11cc4152-d5a2-2139-9d2a-9b97e5b1aedf",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "grpc",
+        "network": "raw",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
         },
-        "grpcSettings": {
-          "serviceName": "grpc-tunnel",
-          "multiMode": true
+        "rawSettings": {
+          "header": {
+            "type": "none"
+          }
         },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "dl.google.com",
-          "fingerprint": "chrome",
-          "publicKey": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
-          "shortId": "aabb"
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "entry20.hagrid-connected.com",
+          "fingerprint": "android",
+          "alpn": [
+            "h2",
+            "http/1.1"
+          ]
         }
       }
     },
     {
       "tag": "igareck-node-002",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "153.79.180.173",
+            "port": 443,
+            "users": [
+              {
+                "id": "11cc4152-d5a2-2139-9d2a-9b97e5b1aedf",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "raw",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
+        },
+        "rawSettings": {
+          "header": {
+            "type": "none"
+          }
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "entry20.hagrid-connected.com",
+          "fingerprint": "chrome",
+          "alpn": [
+            "h2",
+            "http/1.1"
+          ]
+        }
+      }
+    },
+    {
+      "tag": "igareck-node-003",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "153.79.180.173",
+            "port": 443,
+            "users": [
+              {
+                "id": "11cc4152-d5a2-2139-9d2a-9b97e5b1aedf",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "raw",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
+        },
+        "rawSettings": {
+          "header": {
+            "type": "none"
+          }
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "entry20.hagrid-connected.com",
+          "fingerprint": "edge",
+          "alpn": [
+            "h2",
+            "http/1.1"
+          ]
+        }
+      }
+    },
+    {
+      "tag": "igareck-node-004",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "153.79.180.173",
+            "port": 443,
+            "users": [
+              {
+                "id": "11cc4152-d5a2-2139-9d2a-9b97e5b1aedf",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "raw",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
+        },
+        "rawSettings": {
+          "header": {
+            "type": "none"
+          }
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "entry20.hagrid-connected.com",
+          "fingerprint": "firefox",
+          "alpn": [
+            "h2",
+            "http/1.1"
+          ]
+        }
+      }
+    },
+    {
+      "tag": "igareck-node-005",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "153.79.180.173",
+            "port": 443,
+            "users": [
+              {
+                "id": "11cc4152-d5a2-2139-9d2a-9b97e5b1aedf",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "raw",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
+        },
+        "rawSettings": {
+          "header": {
+            "type": "none"
+          }
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "entry20.hagrid-connected.com",
+          "fingerprint": "safari",
+          "alpn": [
+            "h2",
+            "http/1.1"
+          ]
+        }
+      }
+    },
+    {
+      "tag": "igareck-node-006",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -493,43 +675,7 @@
       }
     },
     {
-      "tag": "igareck-node-003",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "176.108.243.97",
-            "port": 9881,
-            "users": [
-              {
-                "id": "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "grpc",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
-        },
-        "grpcSettings": {
-          "serviceName": "grpc-tunnel",
-          "multiMode": true
-        },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "dl.google.com",
-          "fingerprint": "edge",
-          "publicKey": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
-          "shortId": "aabb"
-        }
-      }
-    },
-    {
-      "tag": "igareck-node-004",
+      "tag": "igareck-node-007",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -565,7 +711,7 @@
       }
     },
     {
-      "tag": "igareck-node-005",
+      "tag": "igareck-node-008",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -594,126 +740,9 @@
         "security": "reality",
         "realitySettings": {
           "serverName": "dl.google.com",
-          "fingerprint": "qq",
+          "fingerprint": "safari",
           "publicKey": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
           "shortId": "aabb"
-        }
-      }
-    },
-    {
-      "tag": "igareck-node-006",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "russianresell.bond",
-            "port": 443,
-            "users": [
-              {
-                "id": "cb89fb81-3038-0001-b0f1-8ec3840dc489",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "raw",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "rawSettings": {
-          "header": {
-            "type": "none"
-          }
-        },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "russianresell.bond",
-          "fingerprint": "chrome",
-          "publicKey": "7MRwvMvlDcjZqfdbBmePpZI5WDEYgya1y_pOp7B9CDc",
-          "shortId": "d0dc65ab94f5e69b"
-        }
-      }
-    },
-    {
-      "tag": "igareck-node-007",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "russianresell.bond",
-            "port": 443,
-            "users": [
-              {
-                "id": "cb89fb81-3038-0001-b0f1-8ec3840dc489",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "raw",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "rawSettings": {
-          "header": {
-            "type": "none"
-          }
-        },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "russianresell.bond",
-          "fingerprint": "edge",
-          "publicKey": "7MRwvMvlDcjZqfdbBmePpZI5WDEYgya1y_pOp7B9CDc",
-          "shortId": "d0dc65ab94f5e69b"
-        }
-      }
-    },
-    {
-      "tag": "igareck-node-008",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "russianresell.bond",
-            "port": 443,
-            "users": [
-              {
-                "id": "cb89fb81-3038-0001-b0f1-8ec3840dc489",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "raw",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "rawSettings": {
-          "header": {
-            "type": "none"
-          }
-        },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "russianresell.bond",
-          "fingerprint": "qq",
-          "publicKey": "7MRwvMvlDcjZqfdbBmePpZI5WDEYgya1y_pOp7B9CDc",
-          "shortId": "d0dc65ab94f5e69b"
         }
       }
     },
@@ -750,7 +779,7 @@
         "security": "reality",
         "realitySettings": {
           "serverName": "russianresell.bond",
-          "fingerprint": "safari",
+          "fingerprint": "android",
           "publicKey": "7MRwvMvlDcjZqfdbBmePpZI5WDEYgya1y_pOp7B9CDc",
           "shortId": "d0dc65ab94f5e69b"
         }
@@ -762,11 +791,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "api.stride.surf",
+            "address": "russianresell.bond",
             "port": 443,
             "users": [
               {
-                "id": "cb89fb81-3038-407d-b0f1-8ec3840dc489",
+                "id": "cb89fb81-3038-0001-b0f1-8ec3840dc489",
                 "encryption": "none",
                 "flow": "xtls-rprx-vision"
               }
@@ -788,8 +817,8 @@
         },
         "security": "reality",
         "realitySettings": {
-          "serverName": "api.stride.surf",
-          "fingerprint": "android",
+          "serverName": "russianresell.bond",
+          "fingerprint": "chrome",
           "publicKey": "7MRwvMvlDcjZqfdbBmePpZI5WDEYgya1y_pOp7B9CDc",
           "shortId": "d0dc65ab94f5e69b"
         }
@@ -801,11 +830,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "api.stride.surf",
+            "address": "russianresell.bond",
             "port": 443,
             "users": [
               {
-                "id": "cb89fb81-3038-407d-b0f1-8ec3840dc489",
+                "id": "cb89fb81-3038-0001-b0f1-8ec3840dc489",
                 "encryption": "none",
                 "flow": "xtls-rprx-vision"
               }
@@ -827,8 +856,8 @@
         },
         "security": "reality",
         "realitySettings": {
-          "serverName": "api.stride.surf",
-          "fingerprint": "edge",
+          "serverName": "russianresell.bond",
+          "fingerprint": "safari",
           "publicKey": "7MRwvMvlDcjZqfdbBmePpZI5WDEYgya1y_pOp7B9CDc",
           "shortId": "d0dc65ab94f5e69b"
         }
@@ -840,41 +869,254 @@
       "settings": {
         "vnext": [
           {
-            "address": "api.stride.surf",
-            "port": 443,
+            "address": "176.108.243.97",
+            "port": 9881,
             "users": [
               {
-                "id": "cb89fb81-3038-407d-b0f1-8ec3840dc489",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
+                "id": "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124",
+                "encryption": "none"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "raw",
+        "network": "grpc",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
+          "tcpKeepAliveInterval": 60
         },
-        "rawSettings": {
-          "header": {
-            "type": "none"
-          }
+        "grpcSettings": {
+          "serviceName": "grpc-tunnel",
+          "multiMode": true
         },
         "security": "reality",
         "realitySettings": {
-          "serverName": "api.stride.surf",
-          "fingerprint": "qq",
-          "publicKey": "7MRwvMvlDcjZqfdbBmePpZI5WDEYgya1y_pOp7B9CDc",
-          "shortId": "d0dc65ab94f5e69b"
+          "serverName": "dl.google.com",
+          "fingerprint": "edge",
+          "publicKey": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
+          "shortId": "aabb"
         }
       }
     },
     {
       "tag": "igareck-node-013",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "176.108.243.97",
+            "port": 9881,
+            "users": [
+              {
+                "id": "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "grpc",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60
+        },
+        "grpcSettings": {
+          "serviceName": "grpc-tunnel",
+          "multiMode": true
+        },
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "dl.google.com",
+          "fingerprint": "qq",
+          "publicKey": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
+          "shortId": "aabb"
+        }
+      }
+    },
+    {
+      "tag": "igareck-node-014",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "176.108.243.97",
+            "port": 9881,
+            "users": [
+              {
+                "id": "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "grpc",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60
+        },
+        "grpcSettings": {
+          "serviceName": "grpc-tunnel",
+          "multiMode": false
+        },
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "dl.google.com",
+          "fingerprint": "chrome",
+          "publicKey": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
+          "shortId": "aabb"
+        }
+      }
+    },
+    {
+      "tag": "igareck-node-015",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "176.108.243.97",
+            "port": 9881,
+            "users": [
+              {
+                "id": "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "grpc",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60
+        },
+        "grpcSettings": {
+          "serviceName": "grpc-tunnel",
+          "multiMode": false
+        },
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "dl.google.com",
+          "fingerprint": "edge",
+          "publicKey": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
+          "shortId": "aabb"
+        }
+      }
+    },
+    {
+      "tag": "igareck-node-016",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "176.108.243.97",
+            "port": 9881,
+            "users": [
+              {
+                "id": "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "grpc",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60
+        },
+        "grpcSettings": {
+          "serviceName": "grpc-tunnel",
+          "multiMode": false
+        },
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "dl.google.com",
+          "fingerprint": "firefox",
+          "publicKey": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
+          "shortId": "aabb"
+        }
+      }
+    },
+    {
+      "tag": "igareck-node-017",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "176.108.243.97",
+            "port": 9881,
+            "users": [
+              {
+                "id": "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "grpc",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60
+        },
+        "grpcSettings": {
+          "serviceName": "grpc-tunnel",
+          "multiMode": false
+        },
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "dl.google.com",
+          "fingerprint": "ios",
+          "publicKey": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
+          "shortId": "aabb"
+        }
+      }
+    },
+    {
+      "tag": "igareck-node-018",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "176.108.243.97",
+            "port": 9881,
+            "users": [
+              {
+                "id": "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "grpc",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60
+        },
+        "grpcSettings": {
+          "serviceName": "grpc-tunnel",
+          "multiMode": false
+        },
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "dl.google.com",
+          "fingerprint": "qq",
+          "publicKey": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
+          "shortId": "aabb"
+        }
+      }
+    },
+    {
+      "tag": "igareck-node-019",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -906,14 +1148,233 @@
         "security": "reality",
         "realitySettings": {
           "serverName": "api.stride.surf",
-          "fingerprint": "safari",
+          "fingerprint": "ios",
           "publicKey": "7MRwvMvlDcjZqfdbBmePpZI5WDEYgya1y_pOp7B9CDc",
           "shortId": "d0dc65ab94f5e69b"
         }
       }
     },
     {
-      "tag": "igareck-node-014",
+      "tag": "igareck-node-020",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "video.vkimages.io",
+            "port": 443,
+            "users": [
+              {
+                "id": "c9a0a299-74fe-4c48-ac70-5e8395ada0b2",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "grpc",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60
+        },
+        "grpcSettings": {
+          "serviceName": "grpc-yandex",
+          "multiMode": false
+        },
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "video.vkimages.io",
+          "fingerprint": "edge",
+          "publicKey": "8h8t5eBWL9oERK7xWHQLFJE5j6sZdgNDQAs3EGnNbho",
+          "shortId": "b76dcf9e1183fe1b"
+        }
+      }
+    },
+    {
+      "tag": "igareck-node-021",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "video.vkimages.io",
+            "port": 443,
+            "users": [
+              {
+                "id": "c9a0a299-74fe-4c48-ac70-5e8395ada0b2",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "grpc",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60
+        },
+        "grpcSettings": {
+          "serviceName": "grpc-yandex",
+          "multiMode": false
+        },
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "video.vkimages.io",
+          "fingerprint": "firefox",
+          "publicKey": "8h8t5eBWL9oERK7xWHQLFJE5j6sZdgNDQAs3EGnNbho",
+          "shortId": "b76dcf9e1183fe1b"
+        }
+      }
+    },
+    {
+      "tag": "igareck-node-022",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "video.vkimages.io",
+            "port": 443,
+            "users": [
+              {
+                "id": "c9a0a299-74fe-4c48-ac70-5e8395ada0b2",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "grpc",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60
+        },
+        "grpcSettings": {
+          "serviceName": "grpc-yandex",
+          "multiMode": false
+        },
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "video.vkimages.io",
+          "fingerprint": "qq",
+          "publicKey": "8h8t5eBWL9oERK7xWHQLFJE5j6sZdgNDQAs3EGnNbho",
+          "shortId": "b76dcf9e1183fe1b"
+        }
+      }
+    },
+    {
+      "tag": "igareck-node-023",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "video.vkimages.io",
+            "port": 443,
+            "users": [
+              {
+                "id": "c9a0a299-74fe-4c48-ac70-5e8395ada0b2",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "grpc",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60
+        },
+        "grpcSettings": {
+          "serviceName": "grpc-yandex",
+          "multiMode": false
+        },
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "video.vkimages.io",
+          "fingerprint": "safari",
+          "publicKey": "8h8t5eBWL9oERK7xWHQLFJE5j6sZdgNDQAs3EGnNbho",
+          "shortId": "b76dcf9e1183fe1b"
+        }
+      }
+    },
+    {
+      "tag": "igareck-node-024",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "video.vkimages.io",
+            "port": 443,
+            "users": [
+              {
+                "id": "c9a0a299-74fe-4c48-ac70-5e8395ada0b2",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "grpc",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60
+        },
+        "grpcSettings": {
+          "serviceName": "grpc-yandex",
+          "multiMode": false
+        },
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "video.vkimages.io",
+          "fingerprint": "ios",
+          "publicKey": "8h8t5eBWL9oERK7xWHQLFJE5j6sZdgNDQAs3EGnNbho",
+          "shortId": "b76dcf9e1183fe1b"
+        }
+      }
+    },
+    {
+      "tag": "igareck-node-025",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "russianresell.bond",
+            "port": 443,
+            "users": [
+              {
+                "id": "cb89fb81-3038-0001-b0f1-8ec3840dc489",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "raw",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
+        },
+        "rawSettings": {
+          "header": {
+            "type": "none"
+          }
+        },
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "russianresell.bond",
+          "fingerprint": "edge",
+          "publicKey": "7MRwvMvlDcjZqfdbBmePpZI5WDEYgya1y_pOp7B9CDc",
+          "shortId": "d0dc65ab94f5e69b"
+        }
+      }
+    },
+    {
+      "tag": "igareck-node-026",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -952,7 +1413,46 @@
       }
     },
     {
-      "tag": "igareck-node-015",
+      "tag": "igareck-node-027",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "api.stride.surf",
+            "port": 443,
+            "users": [
+              {
+                "id": "cb89fb81-3038-407d-b0f1-8ec3840dc489",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "raw",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
+        },
+        "rawSettings": {
+          "header": {
+            "type": "none"
+          }
+        },
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "api.stride.surf",
+          "fingerprint": "edge",
+          "publicKey": "7MRwvMvlDcjZqfdbBmePpZI5WDEYgya1y_pOp7B9CDc",
+          "shortId": "d0dc65ab94f5e69b"
+        }
+      }
+    },
+    {
+      "tag": "igareck-node-028",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -985,6 +1485,84 @@
         "realitySettings": {
           "serverName": "api.stride.surf",
           "fingerprint": "firefox",
+          "publicKey": "7MRwvMvlDcjZqfdbBmePpZI5WDEYgya1y_pOp7B9CDc",
+          "shortId": "d0dc65ab94f5e69b"
+        }
+      }
+    },
+    {
+      "tag": "igareck-node-029",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "api.stride.surf",
+            "port": 443,
+            "users": [
+              {
+                "id": "cb89fb81-3038-407d-b0f1-8ec3840dc489",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "raw",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
+        },
+        "rawSettings": {
+          "header": {
+            "type": "none"
+          }
+        },
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "api.stride.surf",
+          "fingerprint": "qq",
+          "publicKey": "7MRwvMvlDcjZqfdbBmePpZI5WDEYgya1y_pOp7B9CDc",
+          "shortId": "d0dc65ab94f5e69b"
+        }
+      }
+    },
+    {
+      "tag": "igareck-node-030",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "api.stride.surf",
+            "port": 443,
+            "users": [
+              {
+                "id": "cb89fb81-3038-407d-b0f1-8ec3840dc489",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "raw",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
+        },
+        "rawSettings": {
+          "header": {
+            "type": "none"
+          }
+        },
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "api.stride.surf",
+          "fingerprint": "safari",
           "publicKey": "7MRwvMvlDcjZqfdbBmePpZI5WDEYgya1y_pOp7B9CDc",
           "shortId": "d0dc65ab94f5e69b"
         }
