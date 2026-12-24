@@ -57,8 +57,7 @@
           "full:localhost",
           "domain:local",
           "domain:lan",
-          "regexp:^[^.]+$",
-          "full:ru-kz.x8lab.org"
+          "regexp:^[^.]+$"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -114,8 +113,7 @@
           "full:doh.dns4all.eu",
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
-          "full:blank.dnsforge.de",
-          "full:ru-kz.x8lab.org"
+          "full:blank.dnsforge.de"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -135,8 +133,7 @@
           "full:doh.dns4all.eu",
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
-          "full:blank.dnsforge.de",
-          "full:ru-kz.x8lab.org"
+          "full:blank.dnsforge.de"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -156,8 +153,7 @@
           "full:doh.dns4all.eu",
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
-          "full:blank.dnsforge.de",
-          "full:ru-kz.x8lab.org"
+          "full:blank.dnsforge.de"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -177,8 +173,7 @@
           "full:doh.dns4all.eu",
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
-          "full:blank.dnsforge.de",
-          "full:ru-kz.x8lab.org"
+          "full:blank.dnsforge.de"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -198,8 +193,7 @@
           "full:doh.dns4all.eu",
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
-          "full:blank.dnsforge.de",
-          "full:ru-kz.x8lab.org"
+          "full:blank.dnsforge.de"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -219,8 +213,7 @@
           "full:doh.dns4all.eu",
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
-          "full:blank.dnsforge.de",
-          "full:ru-kz.x8lab.org"
+          "full:blank.dnsforge.de"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -240,8 +233,7 @@
           "full:doh.dns4all.eu",
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
-          "full:blank.dnsforge.de",
-          "full:ru-kz.x8lab.org"
+          "full:blank.dnsforge.de"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -261,8 +253,7 @@
           "full:doh.dns4all.eu",
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
-          "full:blank.dnsforge.de",
-          "full:ru-kz.x8lab.org"
+          "full:blank.dnsforge.de"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -282,8 +273,7 @@
           "full:doh.dns4all.eu",
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
-          "full:blank.dnsforge.de",
-          "full:ru-kz.x8lab.org"
+          "full:blank.dnsforge.de"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -303,8 +293,7 @@
           "full:doh.dns4all.eu",
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
-          "full:blank.dnsforge.de",
-          "full:ru-kz.x8lab.org"
+          "full:blank.dnsforge.de"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -324,8 +313,7 @@
           "full:doh.dns4all.eu",
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
-          "full:blank.dnsforge.de",
-          "full:ru-kz.x8lab.org"
+          "full:blank.dnsforge.de"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -345,8 +333,7 @@
           "full:doh.dns4all.eu",
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
-          "full:blank.dnsforge.de",
-          "full:ru-kz.x8lab.org"
+          "full:blank.dnsforge.de"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -413,36 +400,36 @@
       "settings": {
         "vnext": [
           {
-            "address": "ru-kz.x8lab.org",
+            "address": "89.208.84.48",
             "port": 443,
             "users": [
               {
-                "id": "f3dbae6a-9128-45e7-8769-3357de5b99bc",
-                "encryption": "none"
+                "id": "50957a74-9a09-472a-bb65-44a15e25c7e6",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "xhttp",
+        "network": "raw",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
         },
-        "xhttpSettings": {
-          "path": "/api/v1/data",
-          "mode": "auto",
-          "extra": {
-            "xPaddingBytes": "100-1000"
+        "rawSettings": {
+          "header": {
+            "type": "none"
           }
         },
         "security": "reality",
         "realitySettings": {
-          "serverName": "tradingview.com",
-          "fingerprint": "android",
-          "publicKey": "k9BuzZPnzofDcPTaa7ROHNIc9ww2jy3tLAJ04GuKvAQ",
-          "shortId": "c44bcdb731f12c41"
+          "serverName": "fi.plenka-archive.com",
+          "fingerprint": "chrome",
+          "publicKey": "sKkcIzk2YYd1POxWpuPoDxYHtkn2cOfj3dpibmG8FFE",
+          "shortId": "d9acffe686dcc63c"
         }
       }
     },
@@ -452,36 +439,36 @@
       "settings": {
         "vnext": [
           {
-            "address": "ru-kz.x8lab.org",
+            "address": "89.208.84.48",
             "port": 443,
             "users": [
               {
-                "id": "f3dbae6a-9128-45e7-8769-3357de5b99bc",
-                "encryption": "none"
+                "id": "50957a74-9a09-472a-bb65-44a15e25c7e6",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "xhttp",
+        "network": "raw",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
         },
-        "xhttpSettings": {
-          "path": "/api/v1/data",
-          "mode": "auto",
-          "extra": {
-            "xPaddingBytes": "100-1000"
+        "rawSettings": {
+          "header": {
+            "type": "none"
           }
         },
         "security": "reality",
         "realitySettings": {
-          "serverName": "tradingview.com",
-          "fingerprint": "chrome",
-          "publicKey": "k9BuzZPnzofDcPTaa7ROHNIc9ww2jy3tLAJ04GuKvAQ",
-          "shortId": "c44bcdb731f12c41"
+          "serverName": "fi.plenka-archive.com",
+          "fingerprint": "edge",
+          "publicKey": "sKkcIzk2YYd1POxWpuPoDxYHtkn2cOfj3dpibmG8FFE",
+          "shortId": "d9acffe686dcc63c"
         }
       }
     },
@@ -491,36 +478,36 @@
       "settings": {
         "vnext": [
           {
-            "address": "ru-kz.x8lab.org",
+            "address": "89.208.84.48",
             "port": 443,
             "users": [
               {
-                "id": "f3dbae6a-9128-45e7-8769-3357de5b99bc",
-                "encryption": "none"
+                "id": "50957a74-9a09-472a-bb65-44a15e25c7e6",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "xhttp",
+        "network": "raw",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
         },
-        "xhttpSettings": {
-          "path": "/api/v1/data",
-          "mode": "auto",
-          "extra": {
-            "xPaddingBytes": "100-1000"
+        "rawSettings": {
+          "header": {
+            "type": "none"
           }
         },
         "security": "reality",
         "realitySettings": {
-          "serverName": "tradingview.com",
-          "fingerprint": "edge",
-          "publicKey": "k9BuzZPnzofDcPTaa7ROHNIc9ww2jy3tLAJ04GuKvAQ",
-          "shortId": "c44bcdb731f12c41"
+          "serverName": "fi.plenka-archive.com",
+          "fingerprint": "firefox",
+          "publicKey": "sKkcIzk2YYd1POxWpuPoDxYHtkn2cOfj3dpibmG8FFE",
+          "shortId": "d9acffe686dcc63c"
         }
       }
     },
@@ -530,76 +517,56 @@
       "settings": {
         "vnext": [
           {
-            "address": "ru-kz.x8lab.org",
+            "address": "89.208.84.48",
             "port": 443,
             "users": [
               {
-                "id": "f3dbae6a-9128-45e7-8769-3357de5b99bc",
-                "encryption": "none"
+                "id": "50957a74-9a09-472a-bb65-44a15e25c7e6",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "xhttp",
+        "network": "raw",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
         },
-        "xhttpSettings": {
-          "path": "/api/v1/data",
-          "mode": "auto",
-          "extra": {
-            "xPaddingBytes": "100-1000"
+        "rawSettings": {
+          "header": {
+            "type": "none"
           }
         },
         "security": "reality",
         "realitySettings": {
-          "serverName": "tradingview.com",
-          "fingerprint": "qq",
-          "publicKey": "k9BuzZPnzofDcPTaa7ROHNIc9ww2jy3tLAJ04GuKvAQ",
-          "shortId": "c44bcdb731f12c41"
+          "serverName": "fi.plenka-archive.com",
+          "fingerprint": "safari",
+          "publicKey": "sKkcIzk2YYd1POxWpuPoDxYHtkn2cOfj3dpibmG8FFE",
+          "shortId": "d9acffe686dcc63c"
         }
       }
     },
     {
-      "tag": "igareck-node-005",
-      "protocol": "vless",
+      "tag": "fragment",
+      "protocol": "freedom",
       "settings": {
-        "vnext": [
+        "fragment": {
+          "packets": "1-3",
+          "length": "50-100",
+          "interval": "10-20",
+          "maxSplit": "10"
+        },
+        "noises": [
           {
-            "address": "ru-kz.x8lab.org",
-            "port": 443,
-            "users": [
-              {
-                "id": "f3dbae6a-9128-45e7-8769-3357de5b99bc",
-                "encryption": "none"
-              }
-            ]
+            "type": "rand",
+            "packet": "50-150",
+            "delay": "10-50"
           }
         ]
-      },
-      "streamSettings": {
-        "network": "xhttp",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
-        },
-        "xhttpSettings": {
-          "path": "/api/v1/data",
-          "mode": "auto",
-          "extra": {
-            "xPaddingBytes": "100-1000"
-          }
-        },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "tradingview.com",
-          "fingerprint": "safari",
-          "publicKey": "k9BuzZPnzofDcPTaa7ROHNIc9ww2jy3tLAJ04GuKvAQ",
-          "shortId": "c44bcdb731f12c41"
-        }
       }
     },
     {
