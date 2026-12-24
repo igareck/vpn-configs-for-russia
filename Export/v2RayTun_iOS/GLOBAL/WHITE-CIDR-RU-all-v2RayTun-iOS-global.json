@@ -57,8 +57,7 @@
           "full:localhost",
           "domain:local",
           "domain:lan",
-          "regexp:^[^.]+$",
-          "full:in.pl2.chillguy.pro"
+          "regexp:^[^.]+$"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -114,8 +113,7 @@
           "full:doh.dns4all.eu",
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
-          "full:blank.dnsforge.de",
-          "full:in.pl2.chillguy.pro"
+          "full:blank.dnsforge.de"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -135,8 +133,7 @@
           "full:doh.dns4all.eu",
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
-          "full:blank.dnsforge.de",
-          "full:in.pl2.chillguy.pro"
+          "full:blank.dnsforge.de"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -156,8 +153,7 @@
           "full:doh.dns4all.eu",
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
-          "full:blank.dnsforge.de",
-          "full:in.pl2.chillguy.pro"
+          "full:blank.dnsforge.de"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -177,8 +173,7 @@
           "full:doh.dns4all.eu",
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
-          "full:blank.dnsforge.de",
-          "full:in.pl2.chillguy.pro"
+          "full:blank.dnsforge.de"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -198,8 +193,7 @@
           "full:doh.dns4all.eu",
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
-          "full:blank.dnsforge.de",
-          "full:in.pl2.chillguy.pro"
+          "full:blank.dnsforge.de"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -219,8 +213,7 @@
           "full:doh.dns4all.eu",
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
-          "full:blank.dnsforge.de",
-          "full:in.pl2.chillguy.pro"
+          "full:blank.dnsforge.de"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -240,8 +233,7 @@
           "full:doh.dns4all.eu",
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
-          "full:blank.dnsforge.de",
-          "full:in.pl2.chillguy.pro"
+          "full:blank.dnsforge.de"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -261,8 +253,7 @@
           "full:doh.dns4all.eu",
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
-          "full:blank.dnsforge.de",
-          "full:in.pl2.chillguy.pro"
+          "full:blank.dnsforge.de"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -282,8 +273,7 @@
           "full:doh.dns4all.eu",
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
-          "full:blank.dnsforge.de",
-          "full:in.pl2.chillguy.pro"
+          "full:blank.dnsforge.de"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -303,8 +293,7 @@
           "full:doh.dns4all.eu",
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
-          "full:blank.dnsforge.de",
-          "full:in.pl2.chillguy.pro"
+          "full:blank.dnsforge.de"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -324,8 +313,7 @@
           "full:doh.dns4all.eu",
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
-          "full:blank.dnsforge.de",
-          "full:in.pl2.chillguy.pro"
+          "full:blank.dnsforge.de"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -345,8 +333,7 @@
           "full:doh.dns4all.eu",
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
-          "full:blank.dnsforge.de",
-          "full:in.pl2.chillguy.pro"
+          "full:blank.dnsforge.de"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -413,33 +400,34 @@
       "settings": {
         "vnext": [
           {
-            "address": "77.232.135.19",
-            "port": 2100,
+            "address": "185.229.9.156",
+            "port": 8444,
             "users": [
               {
-                "id": "a69b4ea1-0f62-432d-865f-71c39784a122",
-                "encryption": "none"
+                "id": "cda6a573-7501-42c1-931f-39a861bc13d1",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "grpc",
+        "network": "raw",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
         },
-        "grpcSettings": {
-          "serviceName": "grpc",
-          "multiMode": false
+        "rawSettings": {
+          "header": {
+            "type": "none"
+          }
         },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "ads.x5.ru",
-          "fingerprint": "android",
-          "publicKey": "XspCqymBrN7edgPhJFKivW-bnPFmlbCO5CXCP4leKGo",
-          "shortId": "927507c052769eee"
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "testkknegr.online",
+          "fingerprint": "safari"
         }
       }
     },
@@ -449,33 +437,34 @@
       "settings": {
         "vnext": [
           {
-            "address": "77.232.135.19",
-            "port": 2100,
+            "address": "185.229.9.156",
+            "port": 8444,
             "users": [
               {
-                "id": "a69b4ea1-0f62-432d-865f-71c39784a122",
-                "encryption": "none"
+                "id": "cda6a573-7501-42c1-931f-39a861bc13d1",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "grpc",
+        "network": "raw",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
         },
-        "grpcSettings": {
-          "serviceName": "grpc",
-          "multiMode": false
+        "rawSettings": {
+          "header": {
+            "type": "none"
+          }
         },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "ads.x5.ru",
-          "fingerprint": "edge",
-          "publicKey": "XspCqymBrN7edgPhJFKivW-bnPFmlbCO5CXCP4leKGo",
-          "shortId": "927507c052769eee"
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "testkknegr.online",
+          "fingerprint": "android"
         }
       }
     },
@@ -485,33 +474,34 @@
       "settings": {
         "vnext": [
           {
-            "address": "77.232.135.19",
-            "port": 2100,
+            "address": "185.229.9.156",
+            "port": 8444,
             "users": [
               {
-                "id": "a69b4ea1-0f62-432d-865f-71c39784a122",
-                "encryption": "none"
+                "id": "cda6a573-7501-42c1-931f-39a861bc13d1",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "grpc",
+        "network": "raw",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
         },
-        "grpcSettings": {
-          "serviceName": "grpc",
-          "multiMode": false
+        "rawSettings": {
+          "header": {
+            "type": "none"
+          }
         },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "ads.x5.ru",
-          "fingerprint": "firefox",
-          "publicKey": "XspCqymBrN7edgPhJFKivW-bnPFmlbCO5CXCP4leKGo",
-          "shortId": "927507c052769eee"
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "testkknegr.online",
+          "fingerprint": "firefox"
         }
       }
     },
@@ -521,33 +511,34 @@
       "settings": {
         "vnext": [
           {
-            "address": "77.232.135.19",
-            "port": 2100,
+            "address": "185.229.9.156",
+            "port": 8444,
             "users": [
               {
-                "id": "a69b4ea1-0f62-432d-865f-71c39784a122",
-                "encryption": "none"
+                "id": "cda6a573-7501-42c1-931f-39a861bc13d1",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "grpc",
+        "network": "raw",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
         },
-        "grpcSettings": {
-          "serviceName": "grpc",
-          "multiMode": false
+        "rawSettings": {
+          "header": {
+            "type": "none"
+          }
         },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "ads.x5.ru",
-          "fingerprint": "qq",
-          "publicKey": "XspCqymBrN7edgPhJFKivW-bnPFmlbCO5CXCP4leKGo",
-          "shortId": "927507c052769eee"
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "testkknegr.online",
+          "fingerprint": "ios"
         }
       }
     },
@@ -557,33 +548,34 @@
       "settings": {
         "vnext": [
           {
-            "address": "77.232.135.19",
-            "port": 2100,
+            "address": "185.229.9.156",
+            "port": 8444,
             "users": [
               {
-                "id": "a69b4ea1-0f62-432d-865f-71c39784a122",
-                "encryption": "none"
+                "id": "cda6a573-7501-42c1-931f-39a861bc13d1",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "grpc",
+        "network": "raw",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
         },
-        "grpcSettings": {
-          "serviceName": "grpc",
-          "multiMode": false
+        "rawSettings": {
+          "header": {
+            "type": "none"
+          }
         },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "ads.x5.ru",
-          "fingerprint": "safari",
-          "publicKey": "XspCqymBrN7edgPhJFKivW-bnPFmlbCO5CXCP4leKGo",
-          "shortId": "927507c052769eee"
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "testkknegr.online",
+          "fingerprint": "qq"
         }
       }
     },
@@ -593,47 +585,36 @@
       "settings": {
         "vnext": [
           {
-            "address": "in.pl2.chillguy.pro",
-            "port": 48443,
+            "address": "178.20.46.61",
+            "port": 2053,
             "users": [
               {
-                "id": "53a44f0c-a480-4042-802c-92e796ed77c9",
-                "encryption": "none"
+                "id": "ec25f1e3-9a28-4222-ab0e-1f2d8ac8d426",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "xhttp",
+        "network": "raw",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
         },
-        "xhttpSettings": {
-          "path": "/bf86a4dd8f3d0bc3065c",
-          "host": "s1.pl2.chillguy.pro",
-          "mode": "auto",
-          "extra": {
-            "mode": "packet-up",
-            "xmux": {
-              "cMaxReuseTimes": "0",
-              "maxConcurrency": "16-32",
-              "maxConnections": "0",
-              "hMaxRequestTimes": "100-200",
-              "hMaxReusableSecs": "300-600"
-            },
-            "xPaddingBytes": "100-1000",
-            "scMaxEachPostBytes": "500000-1000000",
-            "scMinPostsIntervalMs": "10-30"
+        "rawSettings": {
+          "header": {
+            "type": "none"
           }
         },
         "security": "reality",
         "realitySettings": {
-          "serverName": "s1.pl2.chillguy.pro",
+          "serverName": "spbu.ru",
           "fingerprint": "android",
-          "publicKey": "lMz8cDvZOBoyGKV2hchOq6xUWeQss_-GDHSXp-HpPwE",
-          "shortId": "355f5ed0"
+          "publicKey": "e-PWE_TTSNjorZpA48yifjGLdzNnlo04IVDOzVHKNnQ",
+          "shortId": "be6f7f3b9e3a816c"
         }
       }
     },
@@ -643,47 +624,36 @@
       "settings": {
         "vnext": [
           {
-            "address": "in.pl2.chillguy.pro",
-            "port": 48443,
+            "address": "178.20.46.61",
+            "port": 2053,
             "users": [
               {
-                "id": "53a44f0c-a480-4042-802c-92e796ed77c9",
-                "encryption": "none"
+                "id": "ec25f1e3-9a28-4222-ab0e-1f2d8ac8d426",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "xhttp",
+        "network": "raw",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
         },
-        "xhttpSettings": {
-          "path": "/bf86a4dd8f3d0bc3065c",
-          "host": "s1.pl2.chillguy.pro",
-          "mode": "auto",
-          "extra": {
-            "mode": "packet-up",
-            "xmux": {
-              "cMaxReuseTimes": "0",
-              "maxConcurrency": "16-32",
-              "maxConnections": "0",
-              "hMaxRequestTimes": "100-200",
-              "hMaxReusableSecs": "300-600"
-            },
-            "xPaddingBytes": "100-1000",
-            "scMaxEachPostBytes": "500000-1000000",
-            "scMinPostsIntervalMs": "10-30"
+        "rawSettings": {
+          "header": {
+            "type": "none"
           }
         },
         "security": "reality",
         "realitySettings": {
-          "serverName": "s1.pl2.chillguy.pro",
+          "serverName": "spbu.ru",
           "fingerprint": "chrome",
-          "publicKey": "lMz8cDvZOBoyGKV2hchOq6xUWeQss_-GDHSXp-HpPwE",
-          "shortId": "355f5ed0"
+          "publicKey": "e-PWE_TTSNjorZpA48yifjGLdzNnlo04IVDOzVHKNnQ",
+          "shortId": "be6f7f3b9e3a816c"
         }
       }
     },
@@ -693,47 +663,36 @@
       "settings": {
         "vnext": [
           {
-            "address": "in.pl2.chillguy.pro",
-            "port": 48443,
+            "address": "178.20.46.61",
+            "port": 2053,
             "users": [
               {
-                "id": "53a44f0c-a480-4042-802c-92e796ed77c9",
-                "encryption": "none"
+                "id": "ec25f1e3-9a28-4222-ab0e-1f2d8ac8d426",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "xhttp",
+        "network": "raw",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
         },
-        "xhttpSettings": {
-          "path": "/bf86a4dd8f3d0bc3065c",
-          "host": "s1.pl2.chillguy.pro",
-          "mode": "auto",
-          "extra": {
-            "mode": "packet-up",
-            "xmux": {
-              "cMaxReuseTimes": "0",
-              "maxConcurrency": "16-32",
-              "maxConnections": "0",
-              "hMaxRequestTimes": "100-200",
-              "hMaxReusableSecs": "300-600"
-            },
-            "xPaddingBytes": "100-1000",
-            "scMaxEachPostBytes": "500000-1000000",
-            "scMinPostsIntervalMs": "10-30"
+        "rawSettings": {
+          "header": {
+            "type": "none"
           }
         },
         "security": "reality",
         "realitySettings": {
-          "serverName": "s1.pl2.chillguy.pro",
-          "fingerprint": "edge",
-          "publicKey": "lMz8cDvZOBoyGKV2hchOq6xUWeQss_-GDHSXp-HpPwE",
-          "shortId": "355f5ed0"
+          "serverName": "spbu.ru",
+          "fingerprint": "firefox",
+          "publicKey": "e-PWE_TTSNjorZpA48yifjGLdzNnlo04IVDOzVHKNnQ",
+          "shortId": "be6f7f3b9e3a816c"
         }
       }
     },
@@ -743,47 +702,36 @@
       "settings": {
         "vnext": [
           {
-            "address": "in.pl2.chillguy.pro",
-            "port": 48443,
+            "address": "178.20.46.61",
+            "port": 2053,
             "users": [
               {
-                "id": "53a44f0c-a480-4042-802c-92e796ed77c9",
-                "encryption": "none"
+                "id": "ec25f1e3-9a28-4222-ab0e-1f2d8ac8d426",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "xhttp",
+        "network": "raw",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
         },
-        "xhttpSettings": {
-          "path": "/bf86a4dd8f3d0bc3065c",
-          "host": "s1.pl2.chillguy.pro",
-          "mode": "auto",
-          "extra": {
-            "mode": "packet-up",
-            "xmux": {
-              "cMaxReuseTimes": "0",
-              "maxConcurrency": "16-32",
-              "maxConnections": "0",
-              "hMaxRequestTimes": "100-200",
-              "hMaxReusableSecs": "300-600"
-            },
-            "xPaddingBytes": "100-1000",
-            "scMaxEachPostBytes": "500000-1000000",
-            "scMinPostsIntervalMs": "10-30"
+        "rawSettings": {
+          "header": {
+            "type": "none"
           }
         },
         "security": "reality",
         "realitySettings": {
-          "serverName": "s1.pl2.chillguy.pro",
-          "fingerprint": "firefox",
-          "publicKey": "lMz8cDvZOBoyGKV2hchOq6xUWeQss_-GDHSXp-HpPwE",
-          "shortId": "355f5ed0"
+          "serverName": "spbu.ru",
+          "fingerprint": "qq",
+          "publicKey": "e-PWE_TTSNjorZpA48yifjGLdzNnlo04IVDOzVHKNnQ",
+          "shortId": "be6f7f3b9e3a816c"
         }
       }
     },
@@ -793,437 +741,36 @@
       "settings": {
         "vnext": [
           {
-            "address": "in.pl2.chillguy.pro",
-            "port": 48443,
+            "address": "178.20.46.61",
+            "port": 2053,
             "users": [
               {
-                "id": "53a44f0c-a480-4042-802c-92e796ed77c9",
-                "encryption": "none"
+                "id": "ec25f1e3-9a28-4222-ab0e-1f2d8ac8d426",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "xhttp",
+        "network": "raw",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
         },
-        "xhttpSettings": {
-          "path": "/bf86a4dd8f3d0bc3065c",
-          "host": "s1.pl2.chillguy.pro",
-          "mode": "auto",
-          "extra": {
-            "mode": "packet-up",
-            "xmux": {
-              "cMaxReuseTimes": "0",
-              "maxConcurrency": "16-32",
-              "maxConnections": "0",
-              "hMaxRequestTimes": "100-200",
-              "hMaxReusableSecs": "300-600"
-            },
-            "xPaddingBytes": "100-1000",
-            "scMaxEachPostBytes": "500000-1000000",
-            "scMinPostsIntervalMs": "10-30"
+        "rawSettings": {
+          "header": {
+            "type": "none"
           }
         },
         "security": "reality",
         "realitySettings": {
-          "serverName": "s1.pl2.chillguy.pro",
+          "serverName": "spbu.ru",
           "fingerprint": "safari",
-          "publicKey": "lMz8cDvZOBoyGKV2hchOq6xUWeQss_-GDHSXp-HpPwE",
-          "shortId": "355f5ed0"
-        }
-      }
-    },
-    {
-      "tag": "igareck-node-011",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "153.79.180.173",
-            "port": 443,
-            "users": [
-              {
-                "id": "11cc4152-d5a2-2139-9d2a-9b97e5b1aedf",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "raw",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "rawSettings": {
-          "header": {
-            "type": "none"
-          }
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "entry20.hagrid-connected.com",
-          "fingerprint": "android",
-          "alpn": [
-            "h2",
-            "http/1.1"
-          ]
-        }
-      }
-    },
-    {
-      "tag": "igareck-node-012",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "153.79.180.173",
-            "port": 443,
-            "users": [
-              {
-                "id": "11cc4152-d5a2-2139-9d2a-9b97e5b1aedf",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "raw",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "rawSettings": {
-          "header": {
-            "type": "none"
-          }
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "entry20.hagrid-connected.com",
-          "fingerprint": "edge",
-          "alpn": [
-            "h2",
-            "http/1.1"
-          ]
-        }
-      }
-    },
-    {
-      "tag": "igareck-node-013",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "153.79.180.173",
-            "port": 443,
-            "users": [
-              {
-                "id": "11cc4152-d5a2-2139-9d2a-9b97e5b1aedf",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "raw",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "rawSettings": {
-          "header": {
-            "type": "none"
-          }
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "entry20.hagrid-connected.com",
-          "fingerprint": "firefox",
-          "alpn": [
-            "h2",
-            "http/1.1"
-          ]
-        }
-      }
-    },
-    {
-      "tag": "igareck-node-014",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "153.79.180.173",
-            "port": 443,
-            "users": [
-              {
-                "id": "11cc4152-d5a2-2139-9d2a-9b97e5b1aedf",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "raw",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "rawSettings": {
-          "header": {
-            "type": "none"
-          }
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "entry20.hagrid-connected.com",
-          "fingerprint": "safari",
-          "alpn": [
-            "h2",
-            "http/1.1"
-          ]
-        }
-      }
-    },
-    {
-      "tag": "igareck-node-015",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "153.79.180.173",
-            "port": 443,
-            "users": [
-              {
-                "id": "11cc4152-d5a2-2139-9d2a-9b97e5b1aedf",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "raw",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "rawSettings": {
-          "header": {
-            "type": "none"
-          }
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "entry20.hagrid-connected.com",
-          "fingerprint": "android"
-        }
-      }
-    },
-    {
-      "tag": "igareck-node-016",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "153.79.180.173",
-            "port": 443,
-            "users": [
-              {
-                "id": "11cc4152-d5a2-2139-9d2a-9b97e5b1aedf",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "raw",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "rawSettings": {
-          "header": {
-            "type": "none"
-          }
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "entry20.hagrid-connected.com",
-          "fingerprint": "chrome"
-        }
-      }
-    },
-    {
-      "tag": "igareck-node-017",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "153.79.180.173",
-            "port": 443,
-            "users": [
-              {
-                "id": "11cc4152-d5a2-2139-9d2a-9b97e5b1aedf",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "raw",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "rawSettings": {
-          "header": {
-            "type": "none"
-          }
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "entry20.hagrid-connected.com",
-          "fingerprint": "qq"
-        }
-      }
-    },
-    {
-      "tag": "igareck-node-018",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "153.79.180.173",
-            "port": 443,
-            "users": [
-              {
-                "id": "11cc4152-d5a2-2139-9d2a-9b97e5b1aedf",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "raw",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "rawSettings": {
-          "header": {
-            "type": "none"
-          }
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "entry20.hagrid-connected.com",
-          "fingerprint": "safari"
-        }
-      }
-    },
-    {
-      "tag": "igareck-node-019",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "153.79.180.173",
-            "port": 443,
-            "users": [
-              {
-                "id": "11cc4152-d5a2-2139-9d2a-9b97e5b1aedf",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "raw",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "rawSettings": {
-          "header": {
-            "type": "none"
-          }
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "entry20.hagrid-connected.com",
-          "fingerprint": "chrome",
-          "alpn": [
-            "h2",
-            "http/1.1"
-          ]
-        }
-      }
-    },
-    {
-      "tag": "igareck-node-020",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "153.79.180.173",
-            "port": 443,
-            "users": [
-              {
-                "id": "11cc4152-d5a2-2139-9d2a-9b97e5b1aedf",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "raw",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "rawSettings": {
-          "header": {
-            "type": "none"
-          }
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "entry20.hagrid-connected.com",
-          "fingerprint": "ios"
+          "publicKey": "e-PWE_TTSNjorZpA48yifjGLdzNnlo04IVDOzVHKNnQ",
+          "shortId": "be6f7f3b9e3a816c"
         }
       }
     },
