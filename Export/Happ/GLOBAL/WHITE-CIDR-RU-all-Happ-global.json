@@ -3,12 +3,12 @@
     "name": "WHITE-CIDR-RU-all — Happ Auto Select GLOBAL",
     "generator": "Igareck GitHub",
     "notes": [
-      "31 proxies",
+      "35 proxies",
       "Interval is 5 minutes + leastPing + routing GLOBAL."
     ],
     "client": "Happ",
     "source": "WHITE-CIDR-RU-all.txt",
-    "source_datetime": "2026-12-25 09:11 Moscow"
+    "source_datetime": "2026-12-25 10:20 Moscow"
   },
   "log": {
     "loglevel": "warning"
@@ -69,6 +69,7 @@
           "domain:local",
           "domain:lan",
           "regexp:^[^.]+$",
+          "full:sub-edge-08-1g.xrent.cloud",
           "full:sub.prekey.ru"
         ],
         "skipFallback": true,
@@ -126,6 +127,7 @@
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
           "full:blank.dnsforge.de",
+          "full:sub-edge-08-1g.xrent.cloud",
           "full:sub.prekey.ru"
         ],
         "skipFallback": true,
@@ -147,6 +149,7 @@
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
           "full:blank.dnsforge.de",
+          "full:sub-edge-08-1g.xrent.cloud",
           "full:sub.prekey.ru"
         ],
         "skipFallback": true,
@@ -168,6 +171,7 @@
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
           "full:blank.dnsforge.de",
+          "full:sub-edge-08-1g.xrent.cloud",
           "full:sub.prekey.ru"
         ],
         "skipFallback": true,
@@ -189,6 +193,7 @@
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
           "full:blank.dnsforge.de",
+          "full:sub-edge-08-1g.xrent.cloud",
           "full:sub.prekey.ru"
         ],
         "skipFallback": true,
@@ -210,6 +215,7 @@
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
           "full:blank.dnsforge.de",
+          "full:sub-edge-08-1g.xrent.cloud",
           "full:sub.prekey.ru"
         ],
         "skipFallback": true,
@@ -231,6 +237,7 @@
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
           "full:blank.dnsforge.de",
+          "full:sub-edge-08-1g.xrent.cloud",
           "full:sub.prekey.ru"
         ],
         "skipFallback": true,
@@ -252,6 +259,7 @@
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
           "full:blank.dnsforge.de",
+          "full:sub-edge-08-1g.xrent.cloud",
           "full:sub.prekey.ru"
         ],
         "skipFallback": true,
@@ -273,6 +281,7 @@
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
           "full:blank.dnsforge.de",
+          "full:sub-edge-08-1g.xrent.cloud",
           "full:sub.prekey.ru"
         ],
         "skipFallback": true,
@@ -294,6 +303,7 @@
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
           "full:blank.dnsforge.de",
+          "full:sub-edge-08-1g.xrent.cloud",
           "full:sub.prekey.ru"
         ],
         "skipFallback": true,
@@ -315,6 +325,7 @@
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
           "full:blank.dnsforge.de",
+          "full:sub-edge-08-1g.xrent.cloud",
           "full:sub.prekey.ru"
         ],
         "skipFallback": true,
@@ -336,6 +347,7 @@
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
           "full:blank.dnsforge.de",
+          "full:sub-edge-08-1g.xrent.cloud",
           "full:sub.prekey.ru"
         ],
         "skipFallback": true,
@@ -357,6 +369,7 @@
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
           "full:blank.dnsforge.de",
+          "full:sub-edge-08-1g.xrent.cloud",
           "full:sub.prekey.ru"
         ],
         "skipFallback": true,
@@ -439,36 +452,34 @@
       "settings": {
         "vnext": [
           {
-            "address": "178.248.232.105",
-            "port": 55443,
+            "address": "66.90.90.11",
+            "port": 443,
             "users": [
               {
-                "id": "97fb756a-646a-4442-9120-4ec25961536b",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
+                "id": "2b10f340-9fe5-46c8-8440-55251f2fc32b",
+                "encryption": "none"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "raw",
+        "network": "xhttp",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
+          "tcpKeepAliveInterval": 60
         },
-        "rawSettings": {
-          "header": {
-            "type": "none"
-          }
+        "xhttpSettings": {
+          "path": "/ai",
+          "mode": "stream-one"
         },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "rutube.ru",
-          "fingerprint": "edge",
-          "publicKey": "UoWXZIbLDIDA1opu4ekUYLNWgci5gLgghMJ07ApYTGo",
-          "shortId": "228c1a2e913d1f05"
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "2b10f340.ferrin.uk",
+          "fingerprint": "firefox",
+          "alpn": [
+            "h2"
+          ]
         }
       }
     },
@@ -478,36 +489,31 @@
       "settings": {
         "vnext": [
           {
-            "address": "178.248.232.105",
-            "port": 55443,
+            "address": "66.90.90.11",
+            "port": 443,
             "users": [
               {
-                "id": "97fb756a-646a-4442-9120-4ec25961536b",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
+                "id": "2b10f340-9fe5-46c8-8440-55251f2fc32b",
+                "encryption": "none"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "raw",
+        "network": "xhttp",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
+          "tcpKeepAliveInterval": 60
         },
-        "rawSettings": {
-          "header": {
-            "type": "none"
-          }
+        "xhttpSettings": {
+          "path": "/ai",
+          "mode": "stream-one"
         },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "rutube.ru",
-          "fingerprint": "ios",
-          "publicKey": "UoWXZIbLDIDA1opu4ekUYLNWgci5gLgghMJ07ApYTGo",
-          "shortId": "228c1a2e913d1f05"
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "2b10f340.ferrin.uk",
+          "fingerprint": "edge"
         }
       }
     },
@@ -517,36 +523,34 @@
       "settings": {
         "vnext": [
           {
-            "address": "178.248.232.105",
-            "port": 55443,
+            "address": "66.90.90.11",
+            "port": 443,
             "users": [
               {
-                "id": "97fb756a-646a-4442-9120-4ec25961536b",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
+                "id": "2b10f340-9fe5-46c8-8440-55251f2fc32b",
+                "encryption": "none"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "raw",
+        "network": "xhttp",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
+          "tcpKeepAliveInterval": 60
         },
-        "rawSettings": {
-          "header": {
-            "type": "none"
-          }
+        "xhttpSettings": {
+          "path": "/ai",
+          "mode": "stream-one"
         },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "rutube.ru",
-          "fingerprint": "qq",
-          "publicKey": "UoWXZIbLDIDA1opu4ekUYLNWgci5gLgghMJ07ApYTGo",
-          "shortId": "228c1a2e913d1f05"
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "2b10f340.ferrin.uk",
+          "fingerprint": "android",
+          "alpn": [
+            "h2"
+          ]
         }
       }
     },
@@ -556,36 +560,34 @@
       "settings": {
         "vnext": [
           {
-            "address": "178.248.232.105",
-            "port": 55443,
+            "address": "66.90.90.11",
+            "port": 443,
             "users": [
               {
-                "id": "97fb756a-646a-4442-9120-4ec25961536b",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
+                "id": "2b10f340-9fe5-46c8-8440-55251f2fc32b",
+                "encryption": "none"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "raw",
+        "network": "xhttp",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
+          "tcpKeepAliveInterval": 60
         },
-        "rawSettings": {
-          "header": {
-            "type": "none"
-          }
+        "xhttpSettings": {
+          "path": "/ai",
+          "mode": "stream-one"
         },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "rutube.ru",
-          "fingerprint": "android",
-          "publicKey": "UoWXZIbLDIDA1opu4ekUYLNWgci5gLgghMJ07ApYTGo",
-          "shortId": "228c1a2e913d1f05"
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "2b10f340.ferrin.uk",
+          "fingerprint": "ios",
+          "alpn": [
+            "h2"
+          ]
         }
       }
     },
@@ -595,36 +597,34 @@
       "settings": {
         "vnext": [
           {
-            "address": "178.248.232.105",
-            "port": 55443,
+            "address": "66.90.90.11",
+            "port": 443,
             "users": [
               {
-                "id": "97fb756a-646a-4442-9120-4ec25961536b",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
+                "id": "2b10f340-9fe5-46c8-8440-55251f2fc32b",
+                "encryption": "none"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "raw",
+        "network": "xhttp",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
+          "tcpKeepAliveInterval": 60
         },
-        "rawSettings": {
-          "header": {
-            "type": "none"
-          }
+        "xhttpSettings": {
+          "path": "/ai",
+          "mode": "stream-one"
         },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "rutube.ru",
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "2b10f340.ferrin.uk",
           "fingerprint": "safari",
-          "publicKey": "UoWXZIbLDIDA1opu4ekUYLNWgci5gLgghMJ07ApYTGo",
-          "shortId": "228c1a2e913d1f05"
+          "alpn": [
+            "h2"
+          ]
         }
       }
     },
@@ -658,10 +658,7 @@
         "security": "tls",
         "tlsSettings": {
           "serverName": "2b10f340.ferrin.uk",
-          "fingerprint": "android",
-          "alpn": [
-            "h2"
-          ]
+          "fingerprint": "firefox"
         }
       }
     },
@@ -695,10 +692,7 @@
         "security": "tls",
         "tlsSettings": {
           "serverName": "2b10f340.ferrin.uk",
-          "fingerprint": "edge",
-          "alpn": [
-            "h2"
-          ]
+          "fingerprint": "ios"
         }
       }
     },
@@ -732,10 +726,7 @@
         "security": "tls",
         "tlsSettings": {
           "serverName": "2b10f340.ferrin.uk",
-          "fingerprint": "ios",
-          "alpn": [
-            "h2"
-          ]
+          "fingerprint": "qq"
         }
       }
     },
@@ -769,7 +760,7 @@
         "security": "tls",
         "tlsSettings": {
           "serverName": "2b10f340.ferrin.uk",
-          "fingerprint": "safari",
+          "fingerprint": "edge",
           "alpn": [
             "h2"
           ]
@@ -816,11 +807,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "66.90.90.11",
+            "address": "66.90.91.162",
             "port": 443,
             "users": [
               {
-                "id": "2b10f340-9fe5-46c8-8440-55251f2fc32b",
+                "id": "b7090f8f-13e9-4171-9671-04c12f634397",
                 "encryption": "none"
               }
             ]
@@ -834,13 +825,16 @@
           "tcpKeepAliveInterval": 60
         },
         "xhttpSettings": {
-          "path": "/ai",
-          "mode": "stream-one"
+          "path": "/",
+          "mode": "auto"
         },
         "security": "tls",
         "tlsSettings": {
-          "serverName": "2b10f340.ferrin.uk",
-          "fingerprint": "edge"
+          "serverName": "b7090f8f.ferrin.uk",
+          "fingerprint": "chrome",
+          "alpn": [
+            "h2"
+          ]
         }
       }
     },
@@ -850,11 +844,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "66.90.90.11",
+            "address": "66.90.91.162",
             "port": 443,
             "users": [
               {
-                "id": "2b10f340-9fe5-46c8-8440-55251f2fc32b",
+                "id": "b7090f8f-13e9-4171-9671-04c12f634397",
                 "encryption": "none"
               }
             ]
@@ -868,13 +862,16 @@
           "tcpKeepAliveInterval": 60
         },
         "xhttpSettings": {
-          "path": "/ai",
-          "mode": "stream-one"
+          "path": "/",
+          "mode": "auto"
         },
         "security": "tls",
         "tlsSettings": {
-          "serverName": "2b10f340.ferrin.uk",
-          "fingerprint": "firefox"
+          "serverName": "b7090f8f.ferrin.uk",
+          "fingerprint": "firefox",
+          "alpn": [
+            "h2"
+          ]
         }
       }
     },
@@ -884,11 +881,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "66.90.90.11",
+            "address": "66.90.91.162",
             "port": 443,
             "users": [
               {
-                "id": "2b10f340-9fe5-46c8-8440-55251f2fc32b",
+                "id": "b7090f8f-13e9-4171-9671-04c12f634397",
                 "encryption": "none"
               }
             ]
@@ -902,13 +899,16 @@
           "tcpKeepAliveInterval": 60
         },
         "xhttpSettings": {
-          "path": "/ai",
-          "mode": "stream-one"
+          "path": "/",
+          "mode": "auto"
         },
         "security": "tls",
         "tlsSettings": {
-          "serverName": "2b10f340.ferrin.uk",
-          "fingerprint": "ios"
+          "serverName": "b7090f8f.ferrin.uk",
+          "fingerprint": "ios",
+          "alpn": [
+            "h2"
+          ]
         }
       }
     },
@@ -918,11 +918,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "66.90.90.11",
+            "address": "66.90.91.162",
             "port": 443,
             "users": [
               {
-                "id": "2b10f340-9fe5-46c8-8440-55251f2fc32b",
+                "id": "b7090f8f-13e9-4171-9671-04c12f634397",
                 "encryption": "none"
               }
             ]
@@ -936,13 +936,16 @@
           "tcpKeepAliveInterval": 60
         },
         "xhttpSettings": {
-          "path": "/ai",
-          "mode": "stream-one"
+          "path": "/",
+          "mode": "auto"
         },
         "security": "tls",
         "tlsSettings": {
-          "serverName": "2b10f340.ferrin.uk",
-          "fingerprint": "qq"
+          "serverName": "b7090f8f.ferrin.uk",
+          "fingerprint": "safari",
+          "alpn": [
+            "h2"
+          ]
         }
       }
     },
@@ -952,11 +955,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "66.90.90.11",
+            "address": "66.90.91.162",
             "port": 443,
             "users": [
               {
-                "id": "2b10f340-9fe5-46c8-8440-55251f2fc32b",
+                "id": "b7090f8f-13e9-4171-9671-04c12f634397",
                 "encryption": "none"
               }
             ]
@@ -970,13 +973,13 @@
           "tcpKeepAliveInterval": 60
         },
         "xhttpSettings": {
-          "path": "/ai",
-          "mode": "stream-one"
+          "path": "/",
+          "mode": "auto"
         },
         "security": "tls",
         "tlsSettings": {
-          "serverName": "2b10f340.ferrin.uk",
-          "fingerprint": "safari"
+          "serverName": "b7090f8f.ferrin.uk",
+          "fingerprint": "android"
         }
       }
     },
@@ -986,11 +989,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "66.90.90.11",
+            "address": "66.90.91.162",
             "port": 443,
             "users": [
               {
-                "id": "2b10f340-9fe5-46c8-8440-55251f2fc32b",
+                "id": "b7090f8f-13e9-4171-9671-04c12f634397",
                 "encryption": "none"
               }
             ]
@@ -1004,16 +1007,13 @@
           "tcpKeepAliveInterval": 60
         },
         "xhttpSettings": {
-          "path": "/ai",
-          "mode": "stream-one"
+          "path": "/",
+          "mode": "auto"
         },
         "security": "tls",
         "tlsSettings": {
-          "serverName": "2b10f340.ferrin.uk",
-          "fingerprint": "firefox",
-          "alpn": [
-            "h2"
-          ]
+          "serverName": "b7090f8f.ferrin.uk",
+          "fingerprint": "edge"
         }
       }
     },
@@ -1047,10 +1047,7 @@
         "security": "tls",
         "tlsSettings": {
           "serverName": "b7090f8f.ferrin.uk",
-          "fingerprint": "ios",
-          "alpn": [
-            "h2"
-          ]
+          "fingerprint": "ios"
         }
       }
     },
@@ -1121,10 +1118,7 @@
         "security": "tls",
         "tlsSettings": {
           "serverName": "b7090f8f.ferrin.uk",
-          "fingerprint": "safari",
-          "alpn": [
-            "h2"
-          ]
+          "fingerprint": "firefox"
         }
       }
     },
@@ -1158,7 +1152,7 @@
         "security": "tls",
         "tlsSettings": {
           "serverName": "b7090f8f.ferrin.uk",
-          "fingerprint": "android"
+          "fingerprint": "safari"
         }
       }
     },
@@ -1168,31 +1162,36 @@
       "settings": {
         "vnext": [
           {
-            "address": "66.90.91.162",
+            "address": "45.154.186.202",
             "port": 443,
             "users": [
               {
-                "id": "b7090f8f-13e9-4171-9671-04c12f634397",
-                "encryption": "none"
+                "id": "9848dba3-cfe5-4000-9fd7-47df1d95c7fd",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "xhttp",
+        "network": "raw",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
         },
-        "xhttpSettings": {
-          "path": "/",
-          "mode": "auto"
+        "rawSettings": {
+          "header": {
+            "type": "none"
+          }
         },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "b7090f8f.ferrin.uk",
-          "fingerprint": "chrome"
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "gta6stats.cloud",
+          "fingerprint": "chrome",
+          "publicKey": "08UhVIse823k1_ZeduUu3pC7cQyL4Hhd0scU9yEVbgU",
+          "shortId": "783deebdb6f7a532"
         }
       }
     },
@@ -1202,31 +1201,36 @@
       "settings": {
         "vnext": [
           {
-            "address": "66.90.91.162",
+            "address": "45.154.186.202",
             "port": 443,
             "users": [
               {
-                "id": "b7090f8f-13e9-4171-9671-04c12f634397",
-                "encryption": "none"
+                "id": "9848dba3-cfe5-4000-9fd7-47df1d95c7fd",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "xhttp",
+        "network": "raw",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
         },
-        "xhttpSettings": {
-          "path": "/",
-          "mode": "auto"
+        "rawSettings": {
+          "header": {
+            "type": "none"
+          }
         },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "b7090f8f.ferrin.uk",
-          "fingerprint": "ios"
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "gta6stats.cloud",
+          "fingerprint": "edge",
+          "publicKey": "08UhVIse823k1_ZeduUu3pC7cQyL4Hhd0scU9yEVbgU",
+          "shortId": "783deebdb6f7a532"
         }
       }
     },
@@ -1236,34 +1240,36 @@
       "settings": {
         "vnext": [
           {
-            "address": "66.90.91.162",
+            "address": "45.154.186.202",
             "port": 443,
             "users": [
               {
-                "id": "b7090f8f-13e9-4171-9671-04c12f634397",
-                "encryption": "none"
+                "id": "9848dba3-cfe5-4000-9fd7-47df1d95c7fd",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "xhttp",
+        "network": "raw",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
         },
-        "xhttpSettings": {
-          "path": "/",
-          "mode": "auto"
+        "rawSettings": {
+          "header": {
+            "type": "none"
+          }
         },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "b7090f8f.ferrin.uk",
-          "fingerprint": "chrome",
-          "alpn": [
-            "h2"
-          ]
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "gta6stats.cloud",
+          "fingerprint": "firefox",
+          "publicKey": "08UhVIse823k1_ZeduUu3pC7cQyL4Hhd0scU9yEVbgU",
+          "shortId": "783deebdb6f7a532"
         }
       }
     },
@@ -1273,34 +1279,36 @@
       "settings": {
         "vnext": [
           {
-            "address": "66.90.91.162",
+            "address": "45.154.186.202",
             "port": 443,
             "users": [
               {
-                "id": "b7090f8f-13e9-4171-9671-04c12f634397",
-                "encryption": "none"
+                "id": "9848dba3-cfe5-4000-9fd7-47df1d95c7fd",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "xhttp",
+        "network": "raw",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
         },
-        "xhttpSettings": {
-          "path": "/",
-          "mode": "auto"
+        "rawSettings": {
+          "header": {
+            "type": "none"
+          }
         },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "b7090f8f.ferrin.uk",
-          "fingerprint": "firefox",
-          "alpn": [
-            "h2"
-          ]
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "gta6stats.cloud",
+          "fingerprint": "ios",
+          "publicKey": "08UhVIse823k1_ZeduUu3pC7cQyL4Hhd0scU9yEVbgU",
+          "shortId": "783deebdb6f7a532"
         }
       }
     },
@@ -1310,31 +1318,36 @@
       "settings": {
         "vnext": [
           {
-            "address": "66.90.91.162",
+            "address": "45.154.186.202",
             "port": 443,
             "users": [
               {
-                "id": "b7090f8f-13e9-4171-9671-04c12f634397",
-                "encryption": "none"
+                "id": "9848dba3-cfe5-4000-9fd7-47df1d95c7fd",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "xhttp",
+        "network": "raw",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
         },
-        "xhttpSettings": {
-          "path": "/",
-          "mode": "auto"
+        "rawSettings": {
+          "header": {
+            "type": "none"
+          }
         },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "b7090f8f.ferrin.uk",
-          "fingerprint": "edge"
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "gta6stats.cloud",
+          "fingerprint": "qq",
+          "publicKey": "08UhVIse823k1_ZeduUu3pC7cQyL4Hhd0scU9yEVbgU",
+          "shortId": "783deebdb6f7a532"
         }
       }
     },
@@ -1344,36 +1357,202 @@
       "settings": {
         "vnext": [
           {
-            "address": "66.90.91.162",
-            "port": 443,
+            "address": "sub-edge-08-1g.xrent.cloud",
+            "port": 10488,
             "users": [
               {
-                "id": "b7090f8f-13e9-4171-9671-04c12f634397",
-                "encryption": "none"
+                "id": "8ebff5e8-9826-4d9a-874e-8c72277cbbe1",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "xhttp",
+        "network": "raw",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
         },
-        "xhttpSettings": {
-          "path": "/",
-          "mode": "auto"
+        "rawSettings": {
+          "header": {
+            "type": "none"
+          }
         },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "b7090f8f.ferrin.uk",
-          "fingerprint": "firefox"
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "ligastavok.ru",
+          "fingerprint": "android",
+          "publicKey": "kDEc42JBZxig3BrLD3V1ofs3oJZk15-ANWN-rM0JW10",
+          "shortId": "f28145401b4f633a",
+          "spiderX": "/"
         }
       }
     },
     {
       "tag": "igareck-node-027",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "sub-edge-08-1g.xrent.cloud",
+            "port": 10488,
+            "users": [
+              {
+                "id": "8ebff5e8-9826-4d9a-874e-8c72277cbbe1",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "raw",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
+        },
+        "rawSettings": {
+          "header": {
+            "type": "none"
+          }
+        },
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "ligastavok.ru",
+          "fingerprint": "chrome",
+          "publicKey": "kDEc42JBZxig3BrLD3V1ofs3oJZk15-ANWN-rM0JW10",
+          "shortId": "f28145401b4f633a",
+          "spiderX": "/"
+        }
+      }
+    },
+    {
+      "tag": "igareck-node-028",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "sub-edge-08-1g.xrent.cloud",
+            "port": 10488,
+            "users": [
+              {
+                "id": "8ebff5e8-9826-4d9a-874e-8c72277cbbe1",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "raw",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
+        },
+        "rawSettings": {
+          "header": {
+            "type": "none"
+          }
+        },
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "ligastavok.ru",
+          "fingerprint": "ios",
+          "publicKey": "kDEc42JBZxig3BrLD3V1ofs3oJZk15-ANWN-rM0JW10",
+          "shortId": "f28145401b4f633a",
+          "spiderX": "/"
+        }
+      }
+    },
+    {
+      "tag": "igareck-node-029",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "sub-edge-08-1g.xrent.cloud",
+            "port": 10488,
+            "users": [
+              {
+                "id": "8ebff5e8-9826-4d9a-874e-8c72277cbbe1",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "raw",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
+        },
+        "rawSettings": {
+          "header": {
+            "type": "none"
+          }
+        },
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "ligastavok.ru",
+          "fingerprint": "qq",
+          "publicKey": "kDEc42JBZxig3BrLD3V1ofs3oJZk15-ANWN-rM0JW10",
+          "shortId": "f28145401b4f633a",
+          "spiderX": "/"
+        }
+      }
+    },
+    {
+      "tag": "igareck-node-030",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "sub-edge-08-1g.xrent.cloud",
+            "port": 10488,
+            "users": [
+              {
+                "id": "8ebff5e8-9826-4d9a-874e-8c72277cbbe1",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "raw",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
+        },
+        "rawSettings": {
+          "header": {
+            "type": "none"
+          }
+        },
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "ligastavok.ru",
+          "fingerprint": "safari",
+          "publicKey": "kDEc42JBZxig3BrLD3V1ofs3oJZk15-ANWN-rM0JW10",
+          "shortId": "f28145401b4f633a",
+          "spiderX": "/"
+        }
+      }
+    },
+    {
+      "tag": "igareck-node-031",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -1405,12 +1584,12 @@
         "security": "tls",
         "tlsSettings": {
           "serverName": "sub.prekey.ru",
-          "fingerprint": "android"
+          "fingerprint": "edge"
         }
       }
     },
     {
-      "tag": "igareck-node-028",
+      "tag": "igareck-node-032",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -1447,44 +1626,7 @@
       }
     },
     {
-      "tag": "igareck-node-029",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "sub.prekey.ru",
-            "port": 443,
-            "users": [
-              {
-                "id": "32c77d10-bb4e-4603-a90d-bda9338b7c0e",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "ws",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
-        },
-        "wsSettings": {
-          "path": "/prekey-connect",
-          "headers": {
-            "Host": "sub.prekey.ru"
-          }
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "sub.prekey.ru",
-          "fingerprint": "edge"
-        }
-      }
-    },
-    {
-      "tag": "igareck-node-030",
+      "tag": "igareck-node-033",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -1521,7 +1663,44 @@
       }
     },
     {
-      "tag": "igareck-node-031",
+      "tag": "igareck-node-034",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "sub.prekey.ru",
+            "port": 443,
+            "users": [
+              {
+                "id": "32c77d10-bb4e-4603-a90d-bda9338b7c0e",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "ws",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
+        },
+        "wsSettings": {
+          "path": "/prekey-connect",
+          "headers": {
+            "Host": "sub.prekey.ru"
+          }
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "sub.prekey.ru",
+          "fingerprint": "ios"
+        }
+      }
+    },
+    {
+      "tag": "igareck-node-035",
       "protocol": "vless",
       "settings": {
         "vnext": [
