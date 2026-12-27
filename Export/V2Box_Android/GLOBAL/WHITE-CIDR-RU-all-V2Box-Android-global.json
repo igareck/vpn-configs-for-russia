@@ -58,7 +58,8 @@
           "full:localhost",
           "domain:local",
           "domain:lan",
-          "regexp:^[^.]+$"
+          "regexp:^[^.]+$",
+          "full:rrr.game-boy.space"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -114,7 +115,8 @@
           "full:doh.dns4all.eu",
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
-          "full:blank.dnsforge.de"
+          "full:blank.dnsforge.de",
+          "full:rrr.game-boy.space"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -134,7 +136,8 @@
           "full:doh.dns4all.eu",
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
-          "full:blank.dnsforge.de"
+          "full:blank.dnsforge.de",
+          "full:rrr.game-boy.space"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -154,7 +157,8 @@
           "full:doh.dns4all.eu",
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
-          "full:blank.dnsforge.de"
+          "full:blank.dnsforge.de",
+          "full:rrr.game-boy.space"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -174,7 +178,8 @@
           "full:doh.dns4all.eu",
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
-          "full:blank.dnsforge.de"
+          "full:blank.dnsforge.de",
+          "full:rrr.game-boy.space"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -194,7 +199,8 @@
           "full:doh.dns4all.eu",
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
-          "full:blank.dnsforge.de"
+          "full:blank.dnsforge.de",
+          "full:rrr.game-boy.space"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -214,7 +220,8 @@
           "full:doh.dns4all.eu",
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
-          "full:blank.dnsforge.de"
+          "full:blank.dnsforge.de",
+          "full:rrr.game-boy.space"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -234,7 +241,8 @@
           "full:doh.dns4all.eu",
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
-          "full:blank.dnsforge.de"
+          "full:blank.dnsforge.de",
+          "full:rrr.game-boy.space"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -254,7 +262,8 @@
           "full:doh.dns4all.eu",
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
-          "full:blank.dnsforge.de"
+          "full:blank.dnsforge.de",
+          "full:rrr.game-boy.space"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -274,7 +283,8 @@
           "full:doh.dns4all.eu",
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
-          "full:blank.dnsforge.de"
+          "full:blank.dnsforge.de",
+          "full:rrr.game-boy.space"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -294,7 +304,8 @@
           "full:doh.dns4all.eu",
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
-          "full:blank.dnsforge.de"
+          "full:blank.dnsforge.de",
+          "full:rrr.game-boy.space"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -314,7 +325,8 @@
           "full:doh.dns4all.eu",
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
-          "full:blank.dnsforge.de"
+          "full:blank.dnsforge.de",
+          "full:rrr.game-boy.space"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -334,7 +346,8 @@
           "full:doh.dns4all.eu",
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
-          "full:blank.dnsforge.de"
+          "full:blank.dnsforge.de",
+          "full:rrr.game-boy.space"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -424,11 +437,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "176.108.243.97",
-            "port": 9881,
+            "address": "79.137.192.68",
+            "port": 443,
             "users": [
               {
-                "id": "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124",
+                "id": "91a840e8-f33e-42f4-8d82-1612ec893581",
                 "encryption": "none"
               }
             ]
@@ -436,21 +449,32 @@
         ]
       },
       "streamSettings": {
-        "network": "grpc",
+        "network": "xhttp",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
           "tcpKeepAliveInterval": 60
         },
-        "grpcSettings": {
-          "serviceName": "grpc-tunnel",
-          "multiMode": true
+        "xhttpSettings": {
+          "path": "/cdn/8ca25a",
+          "mode": "auto",
+          "extra": {
+            "xmux": {
+              "cMaxReuseTimes": "0",
+              "maxConnections": "1",
+              "hKeepAlivePeriod": 15,
+              "hMaxRequestTimes": "300-600",
+              "hMaxReusableSecs": "900-1800"
+            },
+            "noSSEHeader": true,
+            "uplinkHTTPMethod": "POST",
+            "uplinkDataPlacement": "body",
+            "scStreamUpServerSecs": "60-180"
+          }
         },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "dl.google.com",
-          "fingerprint": "chrome",
-          "publicKey": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
-          "shortId": "aabb"
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "de.bimbum.online",
+          "fingerprint": "android"
         }
       }
     },
@@ -460,11 +484,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "176.108.243.97",
-            "port": 9881,
+            "address": "79.137.192.68",
+            "port": 443,
             "users": [
               {
-                "id": "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124",
+                "id": "91a840e8-f33e-42f4-8d82-1612ec893581",
                 "encryption": "none"
               }
             ]
@@ -472,21 +496,32 @@
         ]
       },
       "streamSettings": {
-        "network": "grpc",
+        "network": "xhttp",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
           "tcpKeepAliveInterval": 60
         },
-        "grpcSettings": {
-          "serviceName": "grpc-tunnel",
-          "multiMode": true
+        "xhttpSettings": {
+          "path": "/cdn/8ca25a",
+          "mode": "auto",
+          "extra": {
+            "xmux": {
+              "cMaxReuseTimes": "0",
+              "maxConnections": "1",
+              "hKeepAlivePeriod": 15,
+              "hMaxRequestTimes": "300-600",
+              "hMaxReusableSecs": "900-1800"
+            },
+            "noSSEHeader": true,
+            "uplinkHTTPMethod": "POST",
+            "uplinkDataPlacement": "body",
+            "scStreamUpServerSecs": "60-180"
+          }
         },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "dl.google.com",
-          "fingerprint": "android",
-          "publicKey": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
-          "shortId": "aabb"
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "de.bimbum.online",
+          "fingerprint": "chrome"
         }
       }
     },
@@ -496,11 +531,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "176.108.243.97",
-            "port": 9881,
+            "address": "79.137.192.68",
+            "port": 443,
             "users": [
               {
-                "id": "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124",
+                "id": "91a840e8-f33e-42f4-8d82-1612ec893581",
                 "encryption": "none"
               }
             ]
@@ -508,21 +543,32 @@
         ]
       },
       "streamSettings": {
-        "network": "grpc",
+        "network": "xhttp",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
           "tcpKeepAliveInterval": 60
         },
-        "grpcSettings": {
-          "serviceName": "grpc-tunnel",
-          "multiMode": true
+        "xhttpSettings": {
+          "path": "/cdn/8ca25a",
+          "mode": "auto",
+          "extra": {
+            "xmux": {
+              "cMaxReuseTimes": "0",
+              "maxConnections": "1",
+              "hKeepAlivePeriod": 15,
+              "hMaxRequestTimes": "300-600",
+              "hMaxReusableSecs": "900-1800"
+            },
+            "noSSEHeader": true,
+            "uplinkHTTPMethod": "POST",
+            "uplinkDataPlacement": "body",
+            "scStreamUpServerSecs": "60-180"
+          }
         },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "dl.google.com",
-          "fingerprint": "edge",
-          "publicKey": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
-          "shortId": "aabb"
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "de.bimbum.online",
+          "fingerprint": "firefox"
         }
       }
     },
@@ -532,11 +578,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "176.108.243.97",
-            "port": 9881,
+            "address": "79.137.192.68",
+            "port": 443,
             "users": [
               {
-                "id": "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124",
+                "id": "91a840e8-f33e-42f4-8d82-1612ec893581",
                 "encryption": "none"
               }
             ]
@@ -544,21 +590,32 @@
         ]
       },
       "streamSettings": {
-        "network": "grpc",
+        "network": "xhttp",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
           "tcpKeepAliveInterval": 60
         },
-        "grpcSettings": {
-          "serviceName": "grpc-tunnel",
-          "multiMode": true
+        "xhttpSettings": {
+          "path": "/cdn/8ca25a",
+          "mode": "auto",
+          "extra": {
+            "xmux": {
+              "cMaxReuseTimes": "0",
+              "maxConnections": "1",
+              "hKeepAlivePeriod": 15,
+              "hMaxRequestTimes": "300-600",
+              "hMaxReusableSecs": "900-1800"
+            },
+            "noSSEHeader": true,
+            "uplinkHTTPMethod": "POST",
+            "uplinkDataPlacement": "body",
+            "scStreamUpServerSecs": "60-180"
+          }
         },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "dl.google.com",
-          "fingerprint": "ios",
-          "publicKey": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
-          "shortId": "aabb"
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "de.bimbum.online",
+          "fingerprint": "qq"
         }
       }
     },
@@ -568,11 +625,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "176.108.243.97",
-            "port": 9881,
+            "address": "79.137.192.68",
+            "port": 443,
             "users": [
               {
-                "id": "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124",
+                "id": "91a840e8-f33e-42f4-8d82-1612ec893581",
                 "encryption": "none"
               }
             ]
@@ -580,21 +637,507 @@
         ]
       },
       "streamSettings": {
-        "network": "grpc",
+        "network": "xhttp",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
           "tcpKeepAliveInterval": 60
         },
-        "grpcSettings": {
-          "serviceName": "grpc-tunnel",
-          "multiMode": true
+        "xhttpSettings": {
+          "path": "/cdn/8ca25a",
+          "mode": "auto",
+          "extra": {
+            "xmux": {
+              "cMaxReuseTimes": "0",
+              "maxConnections": "1",
+              "hKeepAlivePeriod": 15,
+              "hMaxRequestTimes": "300-600",
+              "hMaxReusableSecs": "900-1800"
+            },
+            "noSSEHeader": true,
+            "uplinkHTTPMethod": "POST",
+            "uplinkDataPlacement": "body",
+            "scStreamUpServerSecs": "60-180"
+          }
         },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "dl.google.com",
-          "fingerprint": "qq",
-          "publicKey": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
-          "shortId": "aabb"
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "de.bimbum.online",
+          "fingerprint": "safari"
+        }
+      }
+    },
+    {
+      "tag": "igareck-node-006",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "79.137.192.241",
+            "port": 443,
+            "users": [
+              {
+                "id": "91a840e8-f33e-42f4-8d82-1612ec893581",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "xhttp",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60
+        },
+        "xhttpSettings": {
+          "path": "/data/31d3c3",
+          "mode": "auto",
+          "extra": {
+            "xmux": {
+              "cMaxReuseTimes": "0",
+              "maxConnections": "1",
+              "hKeepAlivePeriod": 15,
+              "hMaxRequestTimes": "300-600",
+              "hMaxReusableSecs": "900-1800"
+            },
+            "noSSEHeader": true,
+            "uplinkHTTPMethod": "POST",
+            "uplinkDataPlacement": "body",
+            "scStreamUpServerSecs": "60-180"
+          }
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "fr.sdssv-vid.online",
+          "fingerprint": "android"
+        }
+      }
+    },
+    {
+      "tag": "igareck-node-007",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "79.137.192.241",
+            "port": 443,
+            "users": [
+              {
+                "id": "91a840e8-f33e-42f4-8d82-1612ec893581",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "xhttp",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60
+        },
+        "xhttpSettings": {
+          "path": "/data/31d3c3",
+          "mode": "auto",
+          "extra": {
+            "xmux": {
+              "cMaxReuseTimes": "0",
+              "maxConnections": "1",
+              "hKeepAlivePeriod": 15,
+              "hMaxRequestTimes": "300-600",
+              "hMaxReusableSecs": "900-1800"
+            },
+            "noSSEHeader": true,
+            "uplinkHTTPMethod": "POST",
+            "uplinkDataPlacement": "body",
+            "scStreamUpServerSecs": "60-180"
+          }
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "fr.sdssv-vid.online",
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "tag": "igareck-node-008",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "79.137.192.241",
+            "port": 443,
+            "users": [
+              {
+                "id": "91a840e8-f33e-42f4-8d82-1612ec893581",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "xhttp",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60
+        },
+        "xhttpSettings": {
+          "path": "/data/31d3c3",
+          "mode": "auto",
+          "extra": {
+            "xmux": {
+              "cMaxReuseTimes": "0",
+              "maxConnections": "1",
+              "hKeepAlivePeriod": 15,
+              "hMaxRequestTimes": "300-600",
+              "hMaxReusableSecs": "900-1800"
+            },
+            "noSSEHeader": true,
+            "uplinkHTTPMethod": "POST",
+            "uplinkDataPlacement": "body",
+            "scStreamUpServerSecs": "60-180"
+          }
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "fr.sdssv-vid.online",
+          "fingerprint": "ios"
+        }
+      }
+    },
+    {
+      "tag": "igareck-node-009",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "79.137.192.241",
+            "port": 443,
+            "users": [
+              {
+                "id": "91a840e8-f33e-42f4-8d82-1612ec893581",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "xhttp",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60
+        },
+        "xhttpSettings": {
+          "path": "/data/31d3c3",
+          "mode": "auto",
+          "extra": {
+            "xmux": {
+              "cMaxReuseTimes": "0",
+              "maxConnections": "1",
+              "hKeepAlivePeriod": 15,
+              "hMaxRequestTimes": "300-600",
+              "hMaxReusableSecs": "900-1800"
+            },
+            "noSSEHeader": true,
+            "uplinkHTTPMethod": "POST",
+            "uplinkDataPlacement": "body",
+            "scStreamUpServerSecs": "60-180"
+          }
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "fr.sdssv-vid.online",
+          "fingerprint": "qq"
+        }
+      }
+    },
+    {
+      "tag": "igareck-node-010",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "79.137.192.241",
+            "port": 443,
+            "users": [
+              {
+                "id": "91a840e8-f33e-42f4-8d82-1612ec893581",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "xhttp",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60
+        },
+        "xhttpSettings": {
+          "path": "/data/31d3c3",
+          "mode": "auto",
+          "extra": {
+            "xmux": {
+              "cMaxReuseTimes": "0",
+              "maxConnections": "1",
+              "hKeepAlivePeriod": 15,
+              "hMaxRequestTimes": "300-600",
+              "hMaxReusableSecs": "900-1800"
+            },
+            "noSSEHeader": true,
+            "uplinkHTTPMethod": "POST",
+            "uplinkDataPlacement": "body",
+            "scStreamUpServerSecs": "60-180"
+          }
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "fr.sdssv-vid.online",
+          "fingerprint": "safari"
+        }
+      }
+    },
+    {
+      "tag": "igareck-node-011",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "rrr.game-boy.space",
+            "port": 443,
+            "users": [
+              {
+                "id": "91a840e8-f33e-42f4-8d82-1612ec893581",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "xhttp",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60
+        },
+        "xhttpSettings": {
+          "path": "/media/e1c76c",
+          "host": "rrr.game-boy.space",
+          "mode": "auto",
+          "extra": {
+            "xmux": {
+              "cMaxReuseTimes": "0",
+              "maxConnections": "1",
+              "hKeepAlivePeriod": 30,
+              "hMaxRequestTimes": "300-600",
+              "hMaxReusableSecs": "120-300"
+            },
+            "noSSEHeader": true,
+            "uplinkHTTPMethod": "POST",
+            "uplinkDataPlacement": "body",
+            "scStreamUpServerSecs": "60-180"
+          }
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "rrr.game-boy.space",
+          "fingerprint": "android"
+        }
+      }
+    },
+    {
+      "tag": "igareck-node-012",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "rrr.game-boy.space",
+            "port": 443,
+            "users": [
+              {
+                "id": "91a840e8-f33e-42f4-8d82-1612ec893581",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "xhttp",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60
+        },
+        "xhttpSettings": {
+          "path": "/media/e1c76c",
+          "host": "rrr.game-boy.space",
+          "mode": "auto",
+          "extra": {
+            "xmux": {
+              "cMaxReuseTimes": "0",
+              "maxConnections": "1",
+              "hKeepAlivePeriod": 30,
+              "hMaxRequestTimes": "300-600",
+              "hMaxReusableSecs": "120-300"
+            },
+            "noSSEHeader": true,
+            "uplinkHTTPMethod": "POST",
+            "uplinkDataPlacement": "body",
+            "scStreamUpServerSecs": "60-180"
+          }
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "rrr.game-boy.space",
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "igareck-node-013",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "rrr.game-boy.space",
+            "port": 443,
+            "users": [
+              {
+                "id": "91a840e8-f33e-42f4-8d82-1612ec893581",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "xhttp",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60
+        },
+        "xhttpSettings": {
+          "path": "/media/e1c76c",
+          "host": "rrr.game-boy.space",
+          "mode": "auto",
+          "extra": {
+            "xmux": {
+              "cMaxReuseTimes": "0",
+              "maxConnections": "1",
+              "hKeepAlivePeriod": 30,
+              "hMaxRequestTimes": "300-600",
+              "hMaxReusableSecs": "120-300"
+            },
+            "noSSEHeader": true,
+            "uplinkHTTPMethod": "POST",
+            "uplinkDataPlacement": "body",
+            "scStreamUpServerSecs": "60-180"
+          }
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "rrr.game-boy.space",
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "tag": "igareck-node-014",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "rrr.game-boy.space",
+            "port": 443,
+            "users": [
+              {
+                "id": "91a840e8-f33e-42f4-8d82-1612ec893581",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "xhttp",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60
+        },
+        "xhttpSettings": {
+          "path": "/media/e1c76c",
+          "host": "rrr.game-boy.space",
+          "mode": "auto",
+          "extra": {
+            "xmux": {
+              "cMaxReuseTimes": "0",
+              "maxConnections": "1",
+              "hKeepAlivePeriod": 30,
+              "hMaxRequestTimes": "300-600",
+              "hMaxReusableSecs": "120-300"
+            },
+            "noSSEHeader": true,
+            "uplinkHTTPMethod": "POST",
+            "uplinkDataPlacement": "body",
+            "scStreamUpServerSecs": "60-180"
+          }
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "rrr.game-boy.space",
+          "fingerprint": "qq"
+        }
+      }
+    },
+    {
+      "tag": "igareck-node-015",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "rrr.game-boy.space",
+            "port": 443,
+            "users": [
+              {
+                "id": "91a840e8-f33e-42f4-8d82-1612ec893581",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "xhttp",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60
+        },
+        "xhttpSettings": {
+          "path": "/media/e1c76c",
+          "host": "rrr.game-boy.space",
+          "mode": "auto",
+          "extra": {
+            "xmux": {
+              "cMaxReuseTimes": "0",
+              "maxConnections": "1",
+              "hKeepAlivePeriod": 30,
+              "hMaxRequestTimes": "300-600",
+              "hMaxReusableSecs": "120-300"
+            },
+            "noSSEHeader": true,
+            "uplinkHTTPMethod": "POST",
+            "uplinkDataPlacement": "body",
+            "scStreamUpServerSecs": "60-180"
+          }
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "rrr.game-boy.space",
+          "fingerprint": "safari"
         }
       }
     },
