@@ -58,8 +58,7 @@
           "full:localhost",
           "domain:local",
           "domain:lan",
-          "regexp:^[^.]+$",
-          "full:anycast-download.msemse.ru"
+          "regexp:^[^.]+$"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -115,8 +114,7 @@
           "full:doh.dns4all.eu",
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
-          "full:blank.dnsforge.de",
-          "full:anycast-download.msemse.ru"
+          "full:blank.dnsforge.de"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -136,8 +134,7 @@
           "full:doh.dns4all.eu",
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
-          "full:blank.dnsforge.de",
-          "full:anycast-download.msemse.ru"
+          "full:blank.dnsforge.de"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -157,8 +154,7 @@
           "full:doh.dns4all.eu",
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
-          "full:blank.dnsforge.de",
-          "full:anycast-download.msemse.ru"
+          "full:blank.dnsforge.de"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -178,8 +174,7 @@
           "full:doh.dns4all.eu",
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
-          "full:blank.dnsforge.de",
-          "full:anycast-download.msemse.ru"
+          "full:blank.dnsforge.de"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -199,8 +194,7 @@
           "full:doh.dns4all.eu",
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
-          "full:blank.dnsforge.de",
-          "full:anycast-download.msemse.ru"
+          "full:blank.dnsforge.de"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -220,8 +214,7 @@
           "full:doh.dns4all.eu",
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
-          "full:blank.dnsforge.de",
-          "full:anycast-download.msemse.ru"
+          "full:blank.dnsforge.de"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -241,8 +234,7 @@
           "full:doh.dns4all.eu",
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
-          "full:blank.dnsforge.de",
-          "full:anycast-download.msemse.ru"
+          "full:blank.dnsforge.de"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -262,8 +254,7 @@
           "full:doh.dns4all.eu",
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
-          "full:blank.dnsforge.de",
-          "full:anycast-download.msemse.ru"
+          "full:blank.dnsforge.de"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -283,8 +274,7 @@
           "full:doh.dns4all.eu",
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
-          "full:blank.dnsforge.de",
-          "full:anycast-download.msemse.ru"
+          "full:blank.dnsforge.de"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -304,8 +294,7 @@
           "full:doh.dns4all.eu",
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
-          "full:blank.dnsforge.de",
-          "full:anycast-download.msemse.ru"
+          "full:blank.dnsforge.de"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -325,8 +314,7 @@
           "full:doh.dns4all.eu",
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
-          "full:blank.dnsforge.de",
-          "full:anycast-download.msemse.ru"
+          "full:blank.dnsforge.de"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -346,8 +334,7 @@
           "full:doh.dns4all.eu",
           "full:wikimedia-dns.org",
           "full:dns.hostux.net",
-          "full:blank.dnsforge.de",
-          "full:anycast-download.msemse.ru"
+          "full:blank.dnsforge.de"
         ],
         "skipFallback": true,
         "queryStrategy": "UseIPv4",
@@ -437,11 +424,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "176.12.64.26",
+            "address": "31.177.111.141",
             "port": 443,
             "users": [
               {
-                "id": "b861eb48-3d30-45d9-8466-25b1ae5cafc8",
+                "id": "f1cdc512-1061-4f94-86f7-cac1870f5b9b",
                 "encryption": "none"
               }
             ]
@@ -449,22 +436,23 @@
         ]
       },
       "streamSettings": {
-        "network": "xhttp",
+        "network": "ws",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
         },
-        "xhttpSettings": {
-          "path": "/api/v2/live",
-          "host": "d.acc-msk-02.antiope.link",
-          "mode": "stream-one"
+        "wsSettings": {
+          "path": "/service/events/404a24ab3a2c/",
+          "headers": {
+            "Host": "31.177.111.141"
+          }
         },
         "security": "tls",
         "tlsSettings": {
-          "serverName": "d.acc-msk-02.antiope.link",
-          "fingerprint": "safari",
+          "serverName": "31.177.111.141",
+          "fingerprint": "chrome",
           "alpn": [
-            "h2",
             "http/1.1"
           ]
         }
@@ -476,11 +464,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "176.12.64.26",
+            "address": "31.177.111.141",
             "port": 443,
             "users": [
               {
-                "id": "b861eb48-3d30-45d9-8466-25b1ae5cafc8",
+                "id": "f1cdc512-1061-4f94-86f7-cac1870f5b9b",
                 "encryption": "none"
               }
             ]
@@ -488,22 +476,23 @@
         ]
       },
       "streamSettings": {
-        "network": "xhttp",
+        "network": "ws",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
         },
-        "xhttpSettings": {
-          "path": "/api/v2/live",
-          "host": "d.acc-msk-02.antiope.link",
-          "mode": "stream-one"
+        "wsSettings": {
+          "path": "/service/events/404a24ab3a2c/",
+          "headers": {
+            "Host": "31.177.111.141"
+          }
         },
         "security": "tls",
         "tlsSettings": {
-          "serverName": "d.acc-msk-02.antiope.link",
-          "fingerprint": "android",
+          "serverName": "31.177.111.141",
+          "fingerprint": "edge",
           "alpn": [
-            "h2",
             "http/1.1"
           ]
         }
@@ -515,11 +504,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "176.12.64.26",
+            "address": "31.177.111.141",
             "port": 443,
             "users": [
               {
-                "id": "b861eb48-3d30-45d9-8466-25b1ae5cafc8",
+                "id": "f1cdc512-1061-4f94-86f7-cac1870f5b9b",
                 "encryption": "none"
               }
             ]
@@ -527,22 +516,23 @@
         ]
       },
       "streamSettings": {
-        "network": "xhttp",
+        "network": "ws",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
         },
-        "xhttpSettings": {
-          "path": "/api/v2/live",
-          "host": "d.acc-msk-02.antiope.link",
-          "mode": "stream-one"
+        "wsSettings": {
+          "path": "/service/events/404a24ab3a2c/",
+          "headers": {
+            "Host": "31.177.111.141"
+          }
         },
         "security": "tls",
         "tlsSettings": {
-          "serverName": "d.acc-msk-02.antiope.link",
+          "serverName": "31.177.111.141",
           "fingerprint": "firefox",
           "alpn": [
-            "h2",
             "http/1.1"
           ]
         }
@@ -554,11 +544,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "176.12.64.26",
+            "address": "31.177.111.141",
             "port": 443,
             "users": [
               {
-                "id": "b861eb48-3d30-45d9-8466-25b1ae5cafc8",
+                "id": "f1cdc512-1061-4f94-86f7-cac1870f5b9b",
                 "encryption": "none"
               }
             ]
@@ -566,22 +556,23 @@
         ]
       },
       "streamSettings": {
-        "network": "xhttp",
+        "network": "ws",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
         },
-        "xhttpSettings": {
-          "path": "/api/v2/live",
-          "host": "d.acc-msk-02.antiope.link",
-          "mode": "stream-one"
+        "wsSettings": {
+          "path": "/service/events/404a24ab3a2c/",
+          "headers": {
+            "Host": "31.177.111.141"
+          }
         },
         "security": "tls",
         "tlsSettings": {
-          "serverName": "d.acc-msk-02.antiope.link",
+          "serverName": "31.177.111.141",
           "fingerprint": "ios",
           "alpn": [
-            "h2",
             "http/1.1"
           ]
         }
@@ -593,11 +584,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "176.12.64.26",
+            "address": "31.177.111.141",
             "port": 443,
             "users": [
               {
-                "id": "b861eb48-3d30-45d9-8466-25b1ae5cafc8",
+                "id": "f1cdc512-1061-4f94-86f7-cac1870f5b9b",
                 "encryption": "none"
               }
             ]
@@ -605,22 +596,23 @@
         ]
       },
       "streamSettings": {
-        "network": "xhttp",
+        "network": "ws",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
+          "tcpKeepAliveInterval": 60,
+          "dialerProxy": "fragment"
         },
-        "xhttpSettings": {
-          "path": "/api/v2/live",
-          "host": "d.acc-msk-02.antiope.link",
-          "mode": "stream-one"
+        "wsSettings": {
+          "path": "/service/events/404a24ab3a2c/",
+          "headers": {
+            "Host": "31.177.111.141"
+          }
         },
         "security": "tls",
         "tlsSettings": {
-          "serverName": "d.acc-msk-02.antiope.link",
-          "fingerprint": "qq",
+          "serverName": "31.177.111.141",
+          "fingerprint": "safari",
           "alpn": [
-            "h2",
             "http/1.1"
           ]
         }
@@ -632,36 +624,33 @@
       "settings": {
         "vnext": [
           {
-            "address": "anycast-download.msemse.ru",
-            "port": 9443,
+            "address": "176.108.243.97",
+            "port": 9881,
             "users": [
               {
-                "id": "06285b43-b428-4512-9e49-715154406d4a",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
+                "id": "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124",
+                "encryption": "none"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "raw",
+        "network": "grpc",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
+          "tcpKeepAliveInterval": 60
         },
-        "rawSettings": {
-          "header": {
-            "type": "none"
-          }
+        "grpcSettings": {
+          "serviceName": "grpc-tunnel",
+          "multiMode": true
         },
         "security": "reality",
         "realitySettings": {
-          "serverName": "anycast-download.msemse.ru",
+          "serverName": "dl.google.com",
           "fingerprint": "android",
-          "publicKey": "HfpiduQNQra-tG0600hSq2zybaoEqoRa64chL_xxzHY",
-          "shortId": "089727d3"
+          "publicKey": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
+          "shortId": "aabb"
         }
       }
     },
@@ -671,36 +660,33 @@
       "settings": {
         "vnext": [
           {
-            "address": "anycast-download.msemse.ru",
-            "port": 9443,
+            "address": "176.108.243.97",
+            "port": 9881,
             "users": [
               {
-                "id": "06285b43-b428-4512-9e49-715154406d4a",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
+                "id": "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124",
+                "encryption": "none"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "raw",
+        "network": "grpc",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
+          "tcpKeepAliveInterval": 60
         },
-        "rawSettings": {
-          "header": {
-            "type": "none"
-          }
+        "grpcSettings": {
+          "serviceName": "grpc-tunnel",
+          "multiMode": true
         },
         "security": "reality",
         "realitySettings": {
-          "serverName": "anycast-download.msemse.ru",
-          "fingerprint": "chrome",
-          "publicKey": "HfpiduQNQra-tG0600hSq2zybaoEqoRa64chL_xxzHY",
-          "shortId": "089727d3"
+          "serverName": "dl.google.com",
+          "fingerprint": "edge",
+          "publicKey": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
+          "shortId": "aabb"
         }
       }
     },
@@ -710,36 +696,33 @@
       "settings": {
         "vnext": [
           {
-            "address": "anycast-download.msemse.ru",
-            "port": 9443,
+            "address": "176.108.243.97",
+            "port": 9881,
             "users": [
               {
-                "id": "06285b43-b428-4512-9e49-715154406d4a",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
+                "id": "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124",
+                "encryption": "none"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "raw",
+        "network": "grpc",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
+          "tcpKeepAliveInterval": 60
         },
-        "rawSettings": {
-          "header": {
-            "type": "none"
-          }
+        "grpcSettings": {
+          "serviceName": "grpc-tunnel",
+          "multiMode": true
         },
         "security": "reality",
         "realitySettings": {
-          "serverName": "anycast-download.msemse.ru",
-          "fingerprint": "edge",
-          "publicKey": "HfpiduQNQra-tG0600hSq2zybaoEqoRa64chL_xxzHY",
-          "shortId": "089727d3"
+          "serverName": "dl.google.com",
+          "fingerprint": "firefox",
+          "publicKey": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
+          "shortId": "aabb"
         }
       }
     },
@@ -749,36 +732,33 @@
       "settings": {
         "vnext": [
           {
-            "address": "anycast-download.msemse.ru",
-            "port": 9443,
+            "address": "176.108.243.97",
+            "port": 9881,
             "users": [
               {
-                "id": "06285b43-b428-4512-9e49-715154406d4a",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
+                "id": "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124",
+                "encryption": "none"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "raw",
+        "network": "grpc",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
+          "tcpKeepAliveInterval": 60
         },
-        "rawSettings": {
-          "header": {
-            "type": "none"
-          }
+        "grpcSettings": {
+          "serviceName": "grpc-tunnel",
+          "multiMode": true
         },
         "security": "reality",
         "realitySettings": {
-          "serverName": "anycast-download.msemse.ru",
-          "fingerprint": "firefox",
-          "publicKey": "HfpiduQNQra-tG0600hSq2zybaoEqoRa64chL_xxzHY",
-          "shortId": "089727d3"
+          "serverName": "dl.google.com",
+          "fingerprint": "ios",
+          "publicKey": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
+          "shortId": "aabb"
         }
       }
     },
@@ -788,36 +768,33 @@
       "settings": {
         "vnext": [
           {
-            "address": "anycast-download.msemse.ru",
-            "port": 9443,
+            "address": "176.108.243.97",
+            "port": 9881,
             "users": [
               {
-                "id": "06285b43-b428-4512-9e49-715154406d4a",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
+                "id": "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124",
+                "encryption": "none"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "raw",
+        "network": "grpc",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
+          "tcpKeepAliveInterval": 60
         },
-        "rawSettings": {
-          "header": {
-            "type": "none"
-          }
+        "grpcSettings": {
+          "serviceName": "grpc-tunnel",
+          "multiMode": true
         },
         "security": "reality",
         "realitySettings": {
-          "serverName": "anycast-download.msemse.ru",
-          "fingerprint": "ios",
-          "publicKey": "HfpiduQNQra-tG0600hSq2zybaoEqoRa64chL_xxzHY",
-          "shortId": "089727d3"
+          "serverName": "dl.google.com",
+          "fingerprint": "qq",
+          "publicKey": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
+          "shortId": "aabb"
         }
       }
     },
@@ -827,36 +804,34 @@
       "settings": {
         "vnext": [
           {
-            "address": "anycast-download.msemse.ru",
-            "port": 9443,
+            "address": "194.87.144.254",
+            "port": 20463,
             "users": [
               {
-                "id": "06285b43-b428-4512-9e49-715154406d4a",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
+                "id": "805d681d-4f05-41eb-a0af-7c37a433505b",
+                "encryption": "none"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "raw",
+        "network": "grpc",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
+          "tcpKeepAliveInterval": 60
         },
-        "rawSettings": {
-          "header": {
-            "type": "none"
-          }
+        "grpcSettings": {
+          "serviceName": "d82ce242de",
+          "multiMode": false
         },
         "security": "reality",
         "realitySettings": {
-          "serverName": "anycast-download.msemse.ru",
+          "serverName": "skills.0x.no",
           "fingerprint": "android",
-          "publicKey": "HfpiduQNQra-tG0600hSq2zybaoEqoRa64chL_xxzHY",
-          "shortId": "089727d3"
+          "publicKey": "aR89MATaMfe7ijGpzVOnxJew3DRWLxt13OXmdQsKsXU",
+          "shortId": "ec8fbc6ab71c3221",
+          "spiderX": "/addeabbcc7e051e"
         }
       }
     },
@@ -866,36 +841,34 @@
       "settings": {
         "vnext": [
           {
-            "address": "anycast-download.msemse.ru",
-            "port": 9443,
+            "address": "194.87.144.254",
+            "port": 20463,
             "users": [
               {
-                "id": "06285b43-b428-4512-9e49-715154406d4a",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
+                "id": "805d681d-4f05-41eb-a0af-7c37a433505b",
+                "encryption": "none"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "raw",
+        "network": "grpc",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
+          "tcpKeepAliveInterval": 60
         },
-        "rawSettings": {
-          "header": {
-            "type": "none"
-          }
+        "grpcSettings": {
+          "serviceName": "d82ce242de",
+          "multiMode": false
         },
         "security": "reality",
         "realitySettings": {
-          "serverName": "anycast-download.msemse.ru",
-          "fingerprint": "firefox",
-          "publicKey": "HfpiduQNQra-tG0600hSq2zybaoEqoRa64chL_xxzHY",
-          "shortId": "089727d3"
+          "serverName": "skills.0x.no",
+          "fingerprint": "chrome",
+          "publicKey": "aR89MATaMfe7ijGpzVOnxJew3DRWLxt13OXmdQsKsXU",
+          "shortId": "ec8fbc6ab71c3221",
+          "spiderX": "/addeabbcc7e051e"
         }
       }
     },
@@ -905,36 +878,34 @@
       "settings": {
         "vnext": [
           {
-            "address": "anycast-download.msemse.ru",
-            "port": 9443,
+            "address": "194.87.144.254",
+            "port": 20463,
             "users": [
               {
-                "id": "06285b43-b428-4512-9e49-715154406d4a",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
+                "id": "805d681d-4f05-41eb-a0af-7c37a433505b",
+                "encryption": "none"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "raw",
+        "network": "grpc",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
+          "tcpKeepAliveInterval": 60
         },
-        "rawSettings": {
-          "header": {
-            "type": "none"
-          }
+        "grpcSettings": {
+          "serviceName": "d82ce242de",
+          "multiMode": false
         },
         "security": "reality",
         "realitySettings": {
-          "serverName": "anycast-download.msemse.ru",
-          "fingerprint": "ios",
-          "publicKey": "HfpiduQNQra-tG0600hSq2zybaoEqoRa64chL_xxzHY",
-          "shortId": "089727d3"
+          "serverName": "skills.0x.no",
+          "fingerprint": "edge",
+          "publicKey": "aR89MATaMfe7ijGpzVOnxJew3DRWLxt13OXmdQsKsXU",
+          "shortId": "ec8fbc6ab71c3221",
+          "spiderX": "/addeabbcc7e051e"
         }
       }
     },
@@ -944,36 +915,34 @@
       "settings": {
         "vnext": [
           {
-            "address": "anycast-download.msemse.ru",
-            "port": 9443,
+            "address": "194.87.144.254",
+            "port": 20463,
             "users": [
               {
-                "id": "06285b43-b428-4512-9e49-715154406d4a",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
+                "id": "805d681d-4f05-41eb-a0af-7c37a433505b",
+                "encryption": "none"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "raw",
+        "network": "grpc",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
+          "tcpKeepAliveInterval": 60
         },
-        "rawSettings": {
-          "header": {
-            "type": "none"
-          }
+        "grpcSettings": {
+          "serviceName": "d82ce242de",
+          "multiMode": false
         },
         "security": "reality",
         "realitySettings": {
-          "serverName": "anycast-download.msemse.ru",
-          "fingerprint": "qq",
-          "publicKey": "HfpiduQNQra-tG0600hSq2zybaoEqoRa64chL_xxzHY",
-          "shortId": "089727d3"
+          "serverName": "skills.0x.no",
+          "fingerprint": "firefox",
+          "publicKey": "aR89MATaMfe7ijGpzVOnxJew3DRWLxt13OXmdQsKsXU",
+          "shortId": "ec8fbc6ab71c3221",
+          "spiderX": "/addeabbcc7e051e"
         }
       }
     },
@@ -983,36 +952,34 @@
       "settings": {
         "vnext": [
           {
-            "address": "anycast-download.msemse.ru",
-            "port": 9443,
+            "address": "194.87.144.254",
+            "port": 20463,
             "users": [
               {
-                "id": "06285b43-b428-4512-9e49-715154406d4a",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
+                "id": "805d681d-4f05-41eb-a0af-7c37a433505b",
+                "encryption": "none"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "raw",
+        "network": "grpc",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60,
-          "dialerProxy": "fragment"
+          "tcpKeepAliveInterval": 60
         },
-        "rawSettings": {
-          "header": {
-            "type": "none"
-          }
+        "grpcSettings": {
+          "serviceName": "d82ce242de",
+          "multiMode": false
         },
         "security": "reality",
         "realitySettings": {
-          "serverName": "anycast-download.msemse.ru",
-          "fingerprint": "safari",
-          "publicKey": "HfpiduQNQra-tG0600hSq2zybaoEqoRa64chL_xxzHY",
-          "shortId": "089727d3"
+          "serverName": "skills.0x.no",
+          "fingerprint": "qq",
+          "publicKey": "aR89MATaMfe7ijGpzVOnxJew3DRWLxt13OXmdQsKsXU",
+          "shortId": "ec8fbc6ab71c3221",
+          "spiderX": "/addeabbcc7e051e"
         }
       }
     },
